@@ -1,0 +1,61 @@
+{
+  "summaries": {
+    "parent": {
+      "model": "parent_sinegru",
+      "parameter_count": 56540,
+      "first_energy_per_site": 0.01578074336051941,
+      "final_energy_per_site": -0.5000183486938476,
+      "best_single_row_energy_per_site": -0.5166176605224609,
+      "best_single_row_step": 401,
+      "best_single_row_energy_std_per_site": 0.1802789306640625,
+      "best_10_step_mean_energy_per_site": -0.5011772499084474,
+      "best_10_step_mean_end_step": 407,
+      "last_10_mean_energy_per_site": -0.49972172927856445,
+      "last_20_mean_energy_per_site": -0.49968139266967776,
+      "last_50_mean_energy_per_site": -0.4994587516784668,
+      "last_50_sd_across_correlated_steps": 0.0004255243077769589,
+      "training_seconds": 157.9671390336007,
+      "training_wall_seconds": 158.54993087984622,
+      "wall_seconds": 161.01297994609922,
+      "first_step_seconds": 82.50437624100596,
+      "post_trace_mean_step_seconds": 0.15122798154828604,
+      "post_trace_median_step_seconds": 0.15068839211016893,
+      "post_trace_steps_per_second": 6.612532877592543
+    },
+    "wav": {
+      "model": "parameter_matched_morlet_wavgru",
+      "parameter_count": 56540,
+      "first_energy_per_site": 0.1509147834777832,
+      "final_energy_per_site": -0.4994023132324219,
+      "best_single_row_energy_per_site": -0.5130302810668945,
+      "best_single_row_step": 179,
+      "best_single_row_energy_std_per_site": 0.13471126556396484,
+      "best_10_step_mean_energy_per_site": -0.5012164878845214,
+      "best_10_step_mean_end_step": 179,
+      "last_10_mean_energy_per_site": -0.4998238296508789,
+      "last_20_mean_energy_per_site": -0.49985637664794924,
+      "last_50_mean_energy_per_site": -0.4997351470947266,
+      "last_50_sd_across_correlated_steps": 0.0005394210633583656,
+      "training_seconds": 233.06171610299498,
+      "training_wall_seconds": 233.66268332116306,
+      "wall_seconds": 236.33077651448548,
+      "first_step_seconds": 106.3517975974828,
+      "post_trace_mean_step_seconds": 0.253927692395816,
+      "post_trace_median_step_seconds": 0.2565127955749631,
+      "post_trace_steps_per_second": 3.9381289632689045
+    }
+  },
+  "comparison": {
+    "primary_metric": "last_10_mean_energy_per_site",
+    "lower_is_better": true,
+    "independent_seed_count_per_model": 1,
+    "wav_minus_parent_last_10": -0.0001021003723144509,
+    "wav_minus_parent_last_50": -0.00027639541625978925,
+    "wav_minus_parent_final": 0.0006160354614257457,
+    "training_time_ratio_wav_over_parent": 1.4753810034720016,
+    "post_trace_mean_step_time_ratio_wav_over_parent": 1.6791052144985392,
+    "parameter_difference": 0,
+    "inferential_statistics_performed": false,
+    "source_hashes_verified": true
+  }
+}

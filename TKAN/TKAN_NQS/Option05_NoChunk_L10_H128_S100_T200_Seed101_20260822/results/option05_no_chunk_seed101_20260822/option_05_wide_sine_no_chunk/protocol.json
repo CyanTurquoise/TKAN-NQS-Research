@@ -1,0 +1,59 @@
+{
+  "experiment": "option05_no_chunk_l10_h128_s100_t200_seed101",
+  "arm_id": "option_05_wide_sine_no_chunk",
+  "model_option_id": "option_05_wide_sine",
+  "structural_config": {
+    "name": "shallow_sine_k5_a4_d8_g8",
+    "units": 128,
+    "sub_kan_input_dim": 4,
+    "sub_kan_output_dim": 8,
+    "branch_specs": [
+      {
+        "kind": "sine",
+        "grid_size": 8
+      },
+      {
+        "kind": "sine",
+        "grid_size": 8
+      },
+      {
+        "kind": "sine",
+        "grid_size": 8
+      },
+      {
+        "kind": "sine",
+        "grid_size": 8
+      },
+      {
+        "kind": "sine",
+        "grid_size": 8
+      }
+    ],
+    "independent_projection_initializers": false,
+    "phase_head": "dense"
+  },
+  "lattice_size": 10,
+  "num_spins": 100,
+  "num_bonds": 200,
+  "boundary_condition": "periodic",
+  "hamiltonian": "square_heisenberg",
+  "j1": 1.0,
+  "j2": 0.0,
+  "units": 128,
+  "samples_per_step": 100,
+  "steps": 200,
+  "learning_rate": 0.0005,
+  "optimizer": "Adam",
+  "seed": 101,
+  "local_energy_batching": "all_samples_all_bonds",
+  "connected_configurations_per_update": 20000,
+  "print_every": 1,
+  "parameter_count": 57828,
+  "evaluation_performed": false,
+  "source_dependencies": {
+    "TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/model.py": "62718326d926b8a4d0ac18d10d23f82313e4f7534ba7e8eacbbc1e6479d2c1e8",
+    "TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/experimental_tkan.py": "1493c6d06c0fca75d5f54ce052468661591540fb5263b6fe540f048bc2cf949c",
+    "TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/results/l10_h128_s100_t200_seed101_20260820/option_05_wide_sine/training.csv": "a74af770bf280253f475645864bfad2b52f0c9f1b5b6f4f6de8fa22c5ef14d7c",
+    "TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/results/l10_h128_s100_t200_seed101_20260820/option_05_wide_sine/result.json": "514e9b9dbcc5e8f5d6ee06541e464ec50f785033be480d34082af12e8bedf942"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "arm_id": "z2_5branch_layernorm",
+  "best_energy_per_site": -0.526584243774414,
+  "boundary_condition": "periodic",
+  "checkpoint": "results/z2ekan_ablations_l10_h128_s100_t500_seeds101_103_20260825/z2_5branch_layernorm/seed_102/checkpoint/model",
+  "connected_configuration_shape_after_reshape": [
+    20000,
+    100
+  ],
+  "connected_configuration_shape_before_reshape": [
+    100,
+    200,
+    100
+  ],
+  "connected_configurations_per_step": 20000,
+  "effective_parameter_count": 28824,
+  "evaluation_performed": false,
+  "experiment": "z2ekan_ablations_l10_h128_s100_t500_seeds101_103_20260825",
+  "final_energy_per_site": -0.5170675659179688,
+  "final_minus_first_energy_per_site": -1.015779914855957,
+  "first_energy_per_site": 0.49871234893798827,
+  "first_step_diagnostics": {
+    "clipped_gradient_l2": 4.198973655700684,
+    "energy_imaginary_per_site": -0.0034741660952568054,
+    "energy_per_site": 0.49871234893798827,
+    "energy_std_per_site": 0.002839077413082123,
+    "gradient_max_abs": 0.4871383011341095,
+    "loss": -0.24555480480194092,
+    "mean_abs_centered_local_energy_per_site": 0.002256087064743042,
+    "mean_log_probability": -69.3105697631836,
+    "parameter_update_l2": 0.11887999624013901,
+    "raw_gradient_l2": 4.198973655700684,
+    "sample_mean_abs_magnetization": 0.07360000163316727,
+    "sample_mean_spin": 0.012400000356137753,
+    "step_seconds": 11.29661038517952
+  },
+  "first_step_seconds": 11.29661038517952,
+  "gradient_clipping": {
+    "maximum": 10.0,
+    "method": "elementwise_clip_by_value",
+    "minimum": -10.0
+  },
+  "grid_update_steps": [],
+  "grid_update_variant": "fixed_uniform_grid",
+  "hamiltonian": "square_j1_heisenberg",
+  "j1": 1.0,
+  "j2": 0.0,
+  "lattice_size": 10,
+  "learning_rate": 0.0005,
+  "local_energy_batching": "all_samples_all_bonds",
+  "local_energy_model_calls_per_step": 1,
+  "model_class": "AblationZ2TKANNQS",
+  "num_bonds": 200,
+  "num_spins": 100,
+  "optimizer": "Adam",
+  "paired_unit": "seed",
+  "parameter_count": 57648,
+  "post_trace_mean_step_seconds": 0.751221245147273,
+  "primary_metric": "trailing_10_mean_energy_per_site",
+  "print_every": 1,
+  "run_policy": "fresh_process_serial_execution_on_visible_gpu_0",
+  "runtime_environment": {
+    "cuda_visible_devices": "0",
+    "keras": "3.14.0",
+    "logical_gpus": [
+      "/device:GPU:0"
+    ],
+    "physical_gpus": [
+      "/physical_device:GPU:0"
+    ],
+    "python": "3.12.3",
+    "tensorflow": "2.21.0"
+  },
+  "sample_calls_per_step": 1,
+  "samples_per_step": 100,
+  "seed": 102,
+  "source_dependencies": {
+    "official_implementation": {
+      "commit": "5608595e771131375499787d5d35533a1778e69a",
+      "license": "MIT",
+      "repository": "https://github.com/hulx2002/EKAN"
+    },
+    "paper": {
+      "arxiv_id": "2410.00435v4",
+      "arxiv_url": "https://arxiv.org/abs/2410.00435v4",
+      "published_url": "https://proceedings.mlr.press/v267/hu25w.html",
+      "title": "Incorporating Arbitrary Matrix Group Equivariance into KANs"
+    },
+    "source_manifest_sha256": "6d050348e5a65a32f85156c20447d36d439c1d4779b6045aeed7904003a41122",
+    "verified_external_inputs": {
+      "TKAN/Env/TKANQS/lib/python3.12/site-packages/keras_efficient_kan/__init__.py": "19e033ff20fc5c33e8806ced04eacb7d9d1487f1c606c40f36ac8967ae3f5e1f",
+      "TKAN/Env/TKANQS/lib/python3.12/site-packages/keras_efficient_kan/kan.py": "af8a42bc137441184b367b783609a3fd065d101fe6f191f5a3e73ad00a42f69e",
+      "TKAN/OriginalModel/tkan/__init__.py": "73d89e363d211f7b241483ab397c07e16a9f41d956d19e5119a75e96092ed716",
+      "TKAN/OriginalModel/tkan/tkan.py": "91117202c836552eb6393f56e6c496d42b0ec492e1cc1c3770e642de47516316",
+      "TKAN/TKAN_NQS/EKAN_Z2_Option05_NoChunk_L10_H128_S100_T200_Seeds101_103_20260824/ekan_tf.py": "f8ef1fa4a338a88becd629be011f9797d40eb5ef8c4ec4677bb0f5b12264c744",
+      "TKAN/TKAN_NQS/EKAN_Z2_Option05_NoChunk_L10_H128_S100_T200_Seeds101_103_20260824/z2_ekan.py": "50408b2b64d9dfe7bc4642a03b47ec1adcf017760db4783c2e7615b28e40d4a5",
+      "TKAN/TKAN_NQS/OneDSnakeTKAN/model.py": "5feadae5d227e17731b59660d031bf99bfa6d54e38be0092562d4e081bbdc359"
+    },
+    "verified_isolated_runtime_files": {
+      "ablation_model.py": "60405ebb8acf234642edf028089c0a0d1c5021f4d97406ea4f94116e41cb3367",
+      "analyze_results.py": "50a2534906e2f4316561aac61f2ae39602ea1130aeb8ef0593cacc96ccec9b70",
+      "physics.py": "aa648758a464131274b031e9d284382f5b17b4d38611e12a7e48401bcb93c791",
+      "protocol.py": "22954193403c3772a0cc2c4e4101c1fe5f92f3e1ca9f5a87b8ad59d510e1a033",
+      "run_experiment.py": "5240696bbce26cb9d00c3ca821512a98c52da689d71e77fee0126b40ad46d122",
+      "scripts/run_all_serial.sh": "165028a1c22cc3c7112cd8f9cb7e00d9750b42fb8abe608ed17b44024c512285",
+      "train.py": "22adf9a5b7f9429ddea9706183b7b18bc4915367f19db4aed0f26cca265b69cf"
+    }
+  },
+  "steps": 500,
+  "structural_config": {
+    "branch_count": 5,
+    "branch_input_dimension": 4,
+    "branch_output_dimension": 8,
+    "branch_transform": "z2_ekan_gated_bspline_plus_silu",
+    "ekan_grid_epsilon": 1.0,
+    "ekan_grid_size": 3,
+    "ekan_spline_order": 3,
+    "initialization": "standard",
+    "normalization": "z2_pair_layernorm",
+    "phase_convention": "learned",
+    "symmetry_group": "Z2",
+    "symmetry_scope": "full_global_spin_flip",
+    "units": 128
+  },
+  "trailing_10_mean_energy_per_site": -0.5152790756225586,
+  "trainable_variable_devices": [
+    "/job:localhost/replica:0/task:0/device:GPU:0"
+  ],
+  "training_rows": 500,
+  "training_seconds": 386.1560117136687,
+  "units": 128,
+  "wall_seconds": 387.7769229989499
+}

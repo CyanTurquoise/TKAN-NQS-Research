@@ -1,0 +1,179 @@
+{
+  "experiment": "wide_bspline_full_z2_l10_h128_s100_t500_seed101_no_chunk_20260826",
+  "model": "wide_bspline_full_global_spin_flip_z2",
+  "model_option_id": "option_02_wide_spline",
+  "derived_copy_on_write": true,
+  "parent_source_modified": false,
+  "structural_config": {
+    "units": 128,
+    "branch_count": 5,
+    "branch_input_dimension": 4,
+    "branch_output_dimension": 8,
+    "branch_transform": "pair_equivariant_kanlinear",
+    "spline_grid_size": 3,
+    "spline_orders": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "normalization": "trainable_pair_tied_layernorm",
+    "base_activation": "relu",
+    "branch_output": "projected_base_path_plus_projected_spline_path",
+    "independent_projection_initializers": false,
+    "scan": "unchanged_one_dimensional_snake",
+    "probability_head": "z2_projected_dense",
+    "phase_head": "z2_projected_dense",
+    "forget_bias_initial_value": 1.0,
+    "grid_policy": "fixed_pair_tied_uniform_grid"
+  },
+  "symmetry": {
+    "group": "Z2",
+    "nonidentity_configuration_action": "s_i -> 1 - s_i at every fixed site",
+    "site_permutation": false,
+    "feature_representation": "adjacent_pair_regular_representation",
+    "scope": "full_model",
+    "character": 1,
+    "enforcement": "forward_time_Reynolds_projection",
+    "projected_maps": [
+      "LayerNorm gamma and beta plus fixed pair-tied grid rows",
+      "KANLinear ReLU base kernels and biases",
+      "every basis-slot A-to-D spline kernel",
+      "main input and recurrent gate kernels and gate bias",
+      "branch input and state kernels",
+      "branch output and state coefficients",
+      "branch aggregation kernel and bias",
+      "probability and phase heads"
+    ]
+  },
+  "lattice_size": 10,
+  "num_spins": 100,
+  "num_bonds": 200,
+  "boundary_condition": "periodic",
+  "hamiltonian": "square_nearest_neighbour_af_heisenberg",
+  "j1": 1.0,
+  "j2": 0.0,
+  "units": 128,
+  "samples_per_step": 100,
+  "steps": 500,
+  "learning_rate": 0.0005,
+  "learning_rate_schedule": "constant",
+  "optimizer": "Adam",
+  "gradient_clip": [
+    -10.0,
+    10.0
+  ],
+  "seed": 101,
+  "local_energy_batching": "all_samples_all_bonds",
+  "connected_configuration_shape_before_reshape": [
+    100,
+    200,
+    100
+  ],
+  "connected_configuration_shape_after_reshape": [
+    20000,
+    100
+  ],
+  "connected_configurations_per_step": 20000,
+  "chunking": false,
+  "grid_update_steps": [],
+  "raw_parameter_count": 57388,
+  "effective_parameter_count": 28694,
+  "parent_raw_parameter_count": 57388,
+  "use_complex": true,
+  "internal_global_spin_flip_z2": true,
+  "global_spin_flip_z2": true,
+  "apply_marshall_sign": false,
+  "h_symmetries_u1": false,
+  "l_symmetries_c4v": false,
+  "spatial_parity": false,
+  "legacy_spin_parity": false,
+  "spin_parity_orbit_averaging": false,
+  "evaluation_performed": false,
+  "primary_metric": "last_10_mean_energy_per_site",
+  "paired_interpretation": "The exact Z2 constraint reduces effective degrees of freedom from 57,388 to 28,694; this is structure-matched but not effective-capacity-matched.",
+  "parent_reference_last_10_energy_per_site": -0.49932738113403313,
+  "energy_row_semantics": "row k is sampled before optimizer update k; row 500 is after 499 updates",
+  "failure_policy": "no_retry_no_resume_no_repair_no_fallback",
+  "source_dependencies": {
+    "TKAN/Env/TKANQS/lib/python3.12/site-packages/keras_efficient_kan/kan.py": {
+      "sha256": "af8a42bc137441184b367b783609a3fd065d101fe6f191f5a3e73ad00a42f69e",
+      "role": "immutable installed KANLinear equations",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/experimental_tkan.py": {
+      "sha256": "1493c6d06c0fca75d5f54ce052468661591540fb5263b6fe540f048bc2cf949c",
+      "role": "immutable parent wide TKAN cell and branch selection",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/model.py": {
+      "sha256": "62718326d926b8a4d0ac18d10d23f82313e4f7534ba7e8eacbbc1e6479d2c1e8",
+      "role": "immutable option-2 snake NQS and configuration",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/BSpline_vs_SineKAN_L10_H128_S100_T500_Seed101_NoChunk_20260825/protocol.py": {
+      "sha256": "c984ae1ff0b808a0eb41ca220f2928fc19a2ae5d3fb942d282e9d02c53632418",
+      "role": "immutable matched wide-B-spline parent protocol",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/BSpline_vs_SineKAN_L10_H128_S100_T500_Seed101_NoChunk_20260825/results/bspline_vs_sinekan_l10_h128_s100_t500_seed101_no_chunk_20260825/wide_bspline/training.csv": {
+      "sha256": "9a000e879e35ce799b69b2722e66bfc55df09d8287725f6f5961c26a994b4f53",
+      "role": "locked wide-B-spline parent trajectory",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/BSpline_vs_SineKAN_L10_H128_S100_T500_Seed101_NoChunk_20260825/results/bspline_vs_sinekan_l10_h128_s100_t500_seed101_no_chunk_20260825/wide_bspline/result.json": {
+      "sha256": "c80d5a1cc894ee5d9b13f27c2d0964f4a4570a4f4cfc71150d5b37a1bcac61b2",
+      "role": "locked wide-B-spline parent result",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/physics.py": {
+      "sha256": "9d0ec0574343009f7d5b2b611c3260cebdf102ea903fe7dcfb174fa9aa9c560c",
+      "role": "immutable full-batch periodic Heisenberg local energy",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/train.py": {
+      "sha256": "8f132462fab4807f8d89840e9bcc0d6cc229d94492f6575ce7b96a549e9ad169",
+      "role": "immutable full-batch VMC update",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/WideBSpline_FullZ2_L10_H128_S100_T500_Seed101_NoChunk_20260826/z2_bspline_model.py": {
+      "sha256": "e59e8f7e82cab650bf17fae99869223b1b481a62edb47c54be2457c8bb40b655",
+      "role": "executed full-Z2 wide B-spline model",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/WideBSpline_FullZ2_L10_H128_S100_T500_Seed101_NoChunk_20260826/protocol.py": {
+      "sha256": "3d1785ea35a8456346e5613e977098142b331edb3cc382ff5542d42df759cbc3",
+      "role": "executed locked protocol",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/WideBSpline_FullZ2_L10_H128_S100_T500_Seed101_NoChunk_20260826/run_experiment.py": {
+      "sha256": "f252d1a0c87ca895a3ab7f94ecfb69a12cfda5068edabc2a4b10c696421220d1",
+      "role": "executed full-batch runner",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/WideBSpline_FullZ2_L10_H128_S100_T500_Seed101_NoChunk_20260826/LITERATURE_RATIONALE.md": {
+      "sha256": "91927128e54e046ac32ca05d220de29e4b5a8662a3e81b7537861c48514d9f2d",
+      "role": "symmetry and transfer boundary",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/WideBSpline_FullZ2_L10_H128_S100_T500_Seed101_NoChunk_20260826/README.md": {
+      "sha256": "2eada113c6e95950e37226b4ed9861c0635342a3c06678786b309d0b19cc4202",
+      "role": "experiment contract and verification guide",
+      "verification": "recorded_at_launch"
+    }
+  },
+  "started_at": "2026-08-26T05:06:23.238496+08:00",
+  "python_version": "3.12.3",
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.14.0",
+  "cuda_visible_devices": "1",
+  "visible_gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "print_every": 10,
+  "preflight_symmetry_errors": {
+    "max_global_flip_log_probability_error": 0.0,
+    "max_global_flip_complex_log_psi_error": 7.62939453125e-06
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "validated_arms": [
+    "exact_moss",
+    "tkan_memory_only",
+    "kan_output_only",
+    "full_hybrid"
+  ],
+  "rows_per_arm": 500,
+  "initial_tensor_pairing": true,
+  "anchor_manual_equivalence_tolerance": 1e-06,
+  "chunking": false,
+  "fresh_evaluation_samples_per_arm": 2000,
+  "inferential_statistics_performed": false
+}

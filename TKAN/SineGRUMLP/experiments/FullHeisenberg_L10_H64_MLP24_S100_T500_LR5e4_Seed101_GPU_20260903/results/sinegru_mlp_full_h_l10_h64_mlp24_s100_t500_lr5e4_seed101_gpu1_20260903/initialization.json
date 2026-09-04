@@ -1,0 +1,161 @@
+{
+  "shared_tensors": {
+    "candidate_hidden_kernel": {
+      "shape": [
+        256,
+        64
+      ],
+      "max_abs_error": 0.0,
+      "mlp_sha256": "38dcd3fedbf267627da61a327518eb714f657072b7ec7e0ec3ce5b7e2c186db0",
+      "sinegru_sha256": "38dcd3fedbf267627da61a327518eb714f657072b7ec7e0ec3ce5b7e2c186db0"
+    },
+    "update_hidden_kernel": {
+      "shape": [
+        256,
+        64
+      ],
+      "max_abs_error": 0.0,
+      "mlp_sha256": "703d127ffe81a6dccd17487f10610e74a7b9867a62478774f203227d5b0824b0",
+      "sinegru_sha256": "703d127ffe81a6dccd17487f10610e74a7b9867a62478774f203227d5b0824b0"
+    },
+    "candidate_bias": {
+      "shape": [
+        64
+      ],
+      "max_abs_error": 0.0,
+      "mlp_sha256": "f27fd87dac137ca3773f086a629f2ca82377054da789006cfd3521f196071f9a",
+      "sinegru_sha256": "f27fd87dac137ca3773f086a629f2ca82377054da789006cfd3521f196071f9a"
+    },
+    "update_bias": {
+      "shape": [
+        64
+      ],
+      "max_abs_error": 0.0,
+      "mlp_sha256": "b8572c2391f99206b3454e6d4c1823d07106292692d385c6aaf9ff74e5b8136a",
+      "sinegru_sha256": "b8572c2391f99206b3454e6d4c1823d07106292692d385c6aaf9ff74e5b8136a"
+    },
+    "merge_kernel": {
+      "shape": [
+        256,
+        64
+      ],
+      "max_abs_error": 0.0,
+      "mlp_sha256": "2f8ece3e0a71489a43c7624cc68f3f6a65de17c9ef5271997663d47d7fea51d6",
+      "sinegru_sha256": "2f8ece3e0a71489a43c7624cc68f3f6a65de17c9ef5271997663d47d7fea51d6"
+    },
+    "branch_spin_kernel": {
+      "shape": [
+        5,
+        8,
+        4
+      ],
+      "max_abs_error": 0.0,
+      "mlp_sha256": "81a1a21b6dd706f6b10953b6f4001e1b2746150155d216fc3c3c1d14d23abfa6",
+      "sinegru_sha256": "81a1a21b6dd706f6b10953b6f4001e1b2746150155d216fc3c3c1d14d23abfa6"
+    },
+    "branch_state_kernel": {
+      "shape": [
+        5,
+        8,
+        4
+      ],
+      "max_abs_error": 0.0,
+      "mlp_sha256": "75910b2fd8bff982ff389a30ec8b451b3714e77e5bf788905771af5bb964b066",
+      "sinegru_sha256": "75910b2fd8bff982ff389a30ec8b451b3714e77e5bf788905771af5bb964b066"
+    },
+    "branch_state_coefficients": {
+      "shape": [
+        5,
+        16
+      ],
+      "max_abs_error": 0.0,
+      "mlp_sha256": "6d1e43f598e2e8160638f284a6b1450e05b86f21b06519687fd4398f5d4b7688",
+      "sinegru_sha256": "6d1e43f598e2e8160638f284a6b1450e05b86f21b06519687fd4398f5d4b7688"
+    },
+    "candidate_spin_weight": {
+      "shape": [
+        40,
+        64
+      ],
+      "max_abs_error": 0.0,
+      "mlp_sha256": "33310de3e2b49e264d049b35f5f21f14682a06a74b44a7ae096f43a39f3f5d9d",
+      "sinegru_sha256": "33310de3e2b49e264d049b35f5f21f14682a06a74b44a7ae096f43a39f3f5d9d"
+    },
+    "update_spin_weight": {
+      "shape": [
+        40,
+        64
+      ],
+      "max_abs_error": 0.0,
+      "mlp_sha256": "e65364e2a90b0d31a7f9529bf10d0b5e1824b29a2e5ccbfa2892cb769199bf06",
+      "sinegru_sha256": "e65364e2a90b0d31a7f9529bf10d0b5e1824b29a2e5ccbfa2892cb769199bf06"
+    },
+    "amplitude_head_kernel": {
+      "shape": [
+        64,
+        2
+      ],
+      "max_abs_error": 0.0,
+      "mlp_sha256": "316bd6af108af6f30bc599b930e07e6a16100f90470ca02dec549a64eb034c28",
+      "sinegru_sha256": "316bd6af108af6f30bc599b930e07e6a16100f90470ca02dec549a64eb034c28"
+    },
+    "amplitude_head_bias": {
+      "shape": [
+        2
+      ],
+      "max_abs_error": 0.0,
+      "mlp_sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "sinegru_sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    },
+    "phase_head_kernel": {
+      "shape": [
+        64,
+        2
+      ],
+      "max_abs_error": 0.0,
+      "mlp_sha256": "c9e3637faa325f15335c965d13296d2d5461c30c53d9fd4cfaabcc1b697032f5",
+      "sinegru_sha256": "c9e3637faa325f15335c965d13296d2d5461c30c53d9fd4cfaabcc1b697032f5"
+    },
+    "phase_head_bias": {
+      "shape": [
+        2
+      ],
+      "max_abs_error": 0.0,
+      "mlp_sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "sinegru_sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    }
+  },
+  "branch_comparison": {
+    "probe_shape": [
+      16,
+      4
+    ],
+    "mlp_output_shape": [
+      16,
+      5,
+      8
+    ],
+    "sinekan_output_shape": [
+      16,
+      5,
+      8
+    ],
+    "mlp_output_rms": 0.5056030750274658,
+    "sinekan_output_rms": 0.7807563543319702,
+    "mlp_trainable_parameters_per_branch": [
+      296,
+      296,
+      296,
+      296,
+      296
+    ],
+    "sinekan_trainable_parameters_per_branch": [
+      296,
+      296,
+      296,
+      296,
+      296
+    ]
+  },
+  "all_shared_tensors_bitwise_equal": true
+}

@@ -1,0 +1,8 @@
+{
+  "option_05_protocol": "/path/to/local-home/\u684c\u9762/TKAN/TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/results/l10_h128_s100_t200_seed101_20260820/option_05_wide_sine/protocol.json",
+  "option_05_curve": "/path/to/local-home/\u684c\u9762/TKAN/TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/results/l10_h128_s100_t200_seed101_20260820/option_05_wide_sine/training.csv",
+  "option_05_result": "/path/to/local-home/\u684c\u9762/TKAN/TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/results/l10_h128_s100_t200_seed101_20260820/option_05_wide_sine/result.json",
+  "moss_h70_protocol": "/path/to/local-home/\u684c\u9762/TKAN/TKAN/TKAN_NQS/MossSquareBaseline_L10_H70_S100_T200_Seed101_NoChunk/results/l10_h70_s100_t200_seed101_20260821_024306/protocol.json",
+  "moss_h70_curve": "/path/to/local-home/\u684c\u9762/TKAN/TKAN/TKAN_NQS/MossSquareBaseline_L10_H70_S100_T200_Seed101_NoChunk/results/l10_h70_s100_t200_seed101_20260821_024306/training.csv",
+  "moss_h70_result": "/path/to/local-home/\u684c\u9762/TKAN/TKAN/TKAN_NQS/MossSquareBaseline_L10_H70_S100_T200_Seed101_NoChunk/results/l10_h70_s100_t200_seed101_20260821_024306/result.json"
+}

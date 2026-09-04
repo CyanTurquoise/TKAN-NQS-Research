@@ -1,0 +1,40 @@
+{
+  "primary_metric": "final 10000-sample energy per site at g=0",
+  "lower_is_better": true,
+  "seed_count_per_method": 1,
+  "seed": 991,
+  "baseline_energy_per_site": -0.619049269580841,
+  "baseline_mc_stderr_per_site": 0.00041625516727194866,
+  "pinn_g0_energy_per_site": -0.4588114619255066,
+  "pinn_g0_mc_stderr_per_site": 0.0005492591888897984,
+  "baseline_real_energy_std_per_site": 0.04162551672719487,
+  "pinn_g0_real_energy_std_per_site": 0.05492591888897984,
+  "pinn_minus_baseline_energy_per_site": 0.16023780765533446,
+  "pinn_minus_baseline_mc_95ci": [
+    0.15888703625848835,
+    0.16158857905218058
+  ],
+  "relative_energy_delta_percent": 25.884499914494956,
+  "seed_level_inference": "blocked: one trained seed per method",
+  "pinn_g05_energy_per_site": -0.2989993691444397,
+  "baseline_parameters": 199428,
+  "pinn_parameters": 234805,
+  "baseline_stage_seconds": 721.4827287197113,
+  "pinn_wall_seconds": 1795.3332357406616,
+  "pinn_training_resources": {
+    "cuda_max_memory_allocated_bytes": 26531631616,
+    "cuda_max_memory_reserved_bytes": 27531411456
+  },
+  "baseline_probability_parameterization": "clipped_softmax",
+  "baseline_phase_parameterization": "pi_times_softsign",
+  "pinn_probability_parameterization": "log_softmax",
+  "pinn_phase_parameterization": "linear_phase_head",
+  "shared_seed991_rnn_and_head_tensors_exactly_equal": true,
+  "tensorflow_fixed_loss_and_18_gradients_match": true,
+  "pinn_initial_variance_residual_per_site": 0.024512769654393196,
+  "pinn_final_variance_residual_per_site": 0.2326543629169464,
+  "pinn_variance_residual_final_over_initial": 9.491149559888674,
+  "pinn_initial_gradient_residual_per_site": 0.01855386793613434,
+  "pinn_final_gradient_residual_per_site": 0.1697309911251068,
+  "pinn_gradient_residual_final_over_initial": 9.14801116992697
+}

@@ -1,0 +1,18 @@
+{
+  "softmax": {
+    "sr_last10_delta_vs_adam": 0.34625963211059574,
+    "minsr_last10_delta_vs_adam": 0.34600646591186524,
+    "sr_minus_minsr_last10": 0.00025316619873047563,
+    "sr_time_ratio_vs_adam": 2.2866735254973665,
+    "minsr_time_ratio_vs_adam": 1.9847251296521513,
+    "sr_time_ratio_vs_minsr": 1.1521361277358015
+  },
+  "modulus": {
+    "sr_last10_delta_vs_adam": 0.5049418258666993,
+    "minsr_last10_delta_vs_adam": 0.5054848732948304,
+    "sr_minus_minsr_last10": -0.000543047428131091,
+    "sr_time_ratio_vs_adam": 2.188115464235989,
+    "minsr_time_ratio_vs_adam": 1.9293038483988336,
+    "sr_time_ratio_vs_minsr": 1.1341476699235054
+  }
+}

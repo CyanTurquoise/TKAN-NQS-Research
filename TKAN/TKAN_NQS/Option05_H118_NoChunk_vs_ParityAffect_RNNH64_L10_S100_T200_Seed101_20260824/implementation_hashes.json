@@ -1,0 +1,8 @@
+{
+  "protocol.py": "0488ec0164a2ceb255089801f22bc5afeb1f1d8f59b94450d673d773345e5eaf",
+  "verify_sources.py": "d6a49f9e3125eca5259a5e7da604d869e34f894d24ab153ddea058169639c84b",
+  "run_arm.py": "78e32603208d7589d0def8cf9d0ceaf63a90eb42865d1cabf6b0d89ab2f011b9",
+  "compare_results.py": "8a17a3bf1ebfc778dad60bed5c473ae1eb611d0cd3ab620eed96a927be46abd1",
+  "scripts/run_serial.sh": "237ba2b2e0908f94e9d79149597e7f69cf545da2fb30d74127fc9b6fdbafff77",
+  "tests/test_comparison.py": "1b52630a6a12c610413e6d7d05b5d3d3ef573fb3e0776b62bd284a22a49927de"
+}

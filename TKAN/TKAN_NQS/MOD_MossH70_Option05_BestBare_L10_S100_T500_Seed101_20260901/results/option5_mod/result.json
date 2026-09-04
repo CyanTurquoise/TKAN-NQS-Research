@@ -1,0 +1,163 @@
+{
+  "experiment": "exact_mod_moss_h70_option05_best_bare_l10_s100_t500_seed101_20260901",
+  "arm_id": "option5_mod",
+  "model": "option05_wide_sine_exact_mod",
+  "source_model_modified": false,
+  "isolated_change": {
+    "location": "two-class autoregressive conditional probability map",
+    "baseline": "softmax(r)",
+    "variant": "r^2 / sum_k(r_k^2)",
+    "trainable_parameters_added": 0,
+    "denominator_epsilon": null,
+    "probability_floor": null,
+    "probability_clipping": false,
+    "automatic_nan_repair": false,
+    "softmax_mod_mixture": false,
+    "unchanged": [
+      "parent recurrent architecture and all state routing",
+      "parent trainable parameter shapes and initial values",
+      "complex phase path",
+      "Hamiltonian and local-energy implementation",
+      "Adam optimizer learning rate and gradient clipping",
+      "sampling count step count seed and symmetry settings"
+    ]
+  },
+  "paper_source": {
+    "title": "Entanglement and optimization within autoregressive neural quantum states",
+    "doi": "10.1103/t2cg-kr7y",
+    "equation": "Eq. (10)",
+    "transfer_boundary": "paper VMC evidence is preliminary, SR-based, initialization-dependent, and explicitly model-dependent"
+  },
+  "lattice_size": 10,
+  "num_spins": 100,
+  "num_bonds": 200,
+  "boundary_condition": "periodic",
+  "hamiltonian": "square_nearest_neighbour_af_heisenberg",
+  "j1": 1.0,
+  "j2": 0.0,
+  "units": 128,
+  "samples_per_step": 100,
+  "steps": 500,
+  "learning_rate": 0.0005,
+  "learning_rate_schedule": "constant",
+  "optimizer": "Adam",
+  "gradient_clip": [
+    -10.0,
+    10.0
+  ],
+  "seed": 101,
+  "local_energy_batching": "all samples and all 200 bonds",
+  "connected_configurations_per_step": 20000,
+  "chunking": false,
+  "parameter_count": 57828,
+  "parent_last_10_energy_per_site": -0.5744965286254883,
+  "parent_training_seconds": 93.33902939409018,
+  "use_complex": true,
+  "apply_marshall_sign": false,
+  "h_symmetries_u1": false,
+  "l_symmetries_c4v": false,
+  "spin_parity": false,
+  "global_spin_flip_z2": false,
+  "evaluation_performed": false,
+  "primary_metric": "last_10_mean_energy_per_site",
+  "energy_row_semantics": "row k is sampled before optimizer update k; row 500 is after 499 updates",
+  "statistical_unit": "independent seeded training run",
+  "independent_seed_count": 1,
+  "source_dependencies": {
+    "TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/model.py": {
+      "sha256": "62718326d926b8a4d0ac18d10d23f82313e4f7534ba7e8eacbbc1e6479d2c1e8",
+      "role": "unchanged locked parent dependency",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/experimental_tkan.py": {
+      "sha256": "1493c6d06c0fca75d5f54ce052468661591540fb5263b6fe540f048bc2cf949c",
+      "role": "unchanged locked parent dependency",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/physics.py": {
+      "sha256": "9d0ec0574343009f7d5b2b611c3260cebdf102ea903fe7dcfb174fa9aa9c560c",
+      "role": "unchanged locked parent dependency",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/train.py": {
+      "sha256": "8f132462fab4807f8d89840e9bcc0d6cc229d94492f6575ce7b96a549e9ad169",
+      "role": "unchanged locked parent dependency",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/BSpline_vs_SineKAN_L10_H128_S100_T500_Seed101_NoChunk_20260825/results/bspline_vs_sinekan_l10_h128_s100_t500_seed101_no_chunk_20260825/wide_sinekan/training.csv": {
+      "sha256": "63199380384f99e0a85e6e2da9bbc442f960ef539f40025ef8ca5d7b6d318049",
+      "role": "locked softmax parent training artifact",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/BSpline_vs_SineKAN_L10_H128_S100_T500_Seed101_NoChunk_20260825/results/bspline_vs_sinekan_l10_h128_s100_t500_seed101_no_chunk_20260825/wide_sinekan/result.json": {
+      "sha256": "ce5363cd5c96c09f3af51d21b1008aeee4b5b586050876fc2adaa8fe501fa7ff",
+      "role": "locked softmax parent result artifact",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/MOD_MossH70_Option05_BestBare_L10_S100_T500_Seed101_20260901/tkan_modulus_models.py": {
+      "sha256": "85d953cd6a087ea62ce6b77fc3dbe41ad8426a0cfd0c8d014d09a6d8487d528f",
+      "role": "executed exact-MOD TKAN model",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/MOD_MossH70_Option05_BestBare_L10_S100_T500_Seed101_20260901/protocol.py": {
+      "sha256": "04c2c4822fbe13d4e6e36a929799ba3757afdcae520c717ebe73327ba1e5a986",
+      "role": "executed locked comparison protocol",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/MOD_MossH70_Option05_BestBare_L10_S100_T500_Seed101_20260901/run_tkan_arm.py": {
+      "sha256": "743011cd40c83363df4b69dca3f069f679f92660256271baeccc2fbb9aadb029",
+      "role": "executed full-batch TKAN runner",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/MOD_MossH70_Option05_BestBare_L10_S100_T500_Seed101_20260901/PAPER_SCOPE.md": {
+      "sha256": "d424540e8635b8caf55821091b6df3879dbb3250affca57c1084f7236541e4e6",
+      "role": "paper equation and transfer boundary",
+      "verification": "recorded_at_launch"
+    }
+  },
+  "started_at": "2026-09-01T19:47:45.003521+08:00",
+  "python_version": "3.12.3",
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.14.0",
+  "cuda_visible_devices": "0",
+  "visible_gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "print_every": 10,
+  "training_rows": 500,
+  "preflight_sample_shape": [
+    2,
+    100
+  ],
+  "first_energy_per_site": 0.4703114700317383,
+  "final_energy_per_site": -0.49699619293212893,
+  "best_energy_per_site": -0.5400669860839844,
+  "best_energy_step": 76,
+  "last_10_mean_energy_per_site": -0.4979337348937988,
+  "last_20_mean_energy_per_site": -0.49834514999389645,
+  "last_50_energy_std_per_site": 0.004746799735482705,
+  "largest_positive_energy_jump_per_site": 0.187276668548584,
+  "largest_positive_energy_jump_step": 8,
+  "final_minus_first_energy_per_site": -0.9673076629638673,
+  "delta_last_10_vs_parent_per_site": 0.0765627937316895,
+  "final_sampled_entropy_proxy_nats": 1.669276475906372,
+  "last_10_mean_sampled_entropy_proxy_nats": 1.5054760217666625,
+  "training_seconds": 94.19048286322504,
+  "training_wall_seconds": null,
+  "first_step_seconds": 4.335386600345373,
+  "post_trace_median_step_seconds": 0.17881858069449663,
+  "wall_seconds": null,
+  "finished_at": null,
+  "checkpoint": "results/option5_mod/checkpoint/model",
+  "trainable_variable_devices": [
+    "/physical_device:GPU:0"
+  ],
+  "post_run_finalization": {
+    "status": "training_and_checkpoint_complete_result_reconstructed",
+    "reason": "the original runner raised AttributeError while reading the Keras Variable device after saving the checkpoint",
+    "trajectory_rerun": false,
+    "training_wall_time_recoverable": false,
+    "finalized_at": "2026-09-01T19:50:32.738168+08:00",
+    "finalizer_sha256": "0d2a69589c5424ff1d744a38aeea7393cce7232819a1560c952a37f8b2360856"
+  }
+}

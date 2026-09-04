@@ -1,0 +1,126 @@
+{
+  "experiment": "residual_added_l10_h64_a4_d8_g8_s100_t500_lr5e4_seed101_gpu_20260829",
+  "model": "PeriodicResidualAddedSineGRUNQS",
+  "source_model_modified": false,
+  "parent_model": "PeriodicSineGRUNQS",
+  "isolated_change": {
+    "candidate_affine_spin_kernel": [
+      8,
+      64
+    ],
+    "update_affine_spin_kernel": [
+      8,
+      64
+    ],
+    "initializer": "zeros",
+    "trainable_parameters_added": 1024,
+    "existing_biases_reused": true
+  },
+  "lattice_size": 10,
+  "num_spins": 100,
+  "boundary_condition": "periodic",
+  "hamiltonian": "square_nearest_neighbour_af_heisenberg",
+  "j": 1.0,
+  "num_bonds": 200,
+  "hidden_units": 64,
+  "branch_input_dim": 4,
+  "branch_output_dim": 8,
+  "grid_size": 8,
+  "num_branches": 5,
+  "samples_per_step": 100,
+  "steps": 500,
+  "learning_rate": 0.0005,
+  "learning_rate_schedule": "constant",
+  "optimizer": "Adam",
+  "gradient_clip": null,
+  "seed": 101,
+  "parameter_count": 57564,
+  "use_complex": true,
+  "apply_marshall_sign": false,
+  "h_symmetries_u1": false,
+  "l_symmetries_c4v": false,
+  "spin_parity": false,
+  "local_energy_batching": "all_samples_all_bonds",
+  "connected_configurations_per_step": 20000,
+  "probability_clipping": false,
+  "evaluation_performed": false,
+  "energy_row_semantics": "row k is sampled before optimizer update k; the final row is before the final update and the checkpoint is after it",
+  "source_dependencies": {
+    "SineGRU/ResidualAdded/model.py": "f0cedfc42f9ce31dbb98b7ccec29c27a343025174296f363855a2bd1cd4c4977",
+    "SineGRU/ResidualAdded/nqs.py": "169ea400b6f0088687c19d1bd2f5a708e146c24b7aecfac3f6f87b6828703555",
+    "experiment/physics.py": "c47e84d5b8fbb3e47ac90aae2fcd60a028327d81c6896031319ddbaf777c0c35",
+    "experiment/train.py": "0b4bca89de76fb929d41887e003189f2615c20817946d002c7ee544ccc603529",
+    "experiment/protocol.py": "0f4828efae038a66d5ea99c208407cf5f0cc36c4b11c2a8553598e0f0399e5b2",
+    "experiment/run_experiment.py": "1378b6c3e44f35318922a1b5e44d8d1b15b15adca6c4a4074d3def9269a5fbc0"
+  },
+  "started_at": "2026-08-29T21:12:08.855136+08:00",
+  "command": [
+    "run_experiment.py",
+    "--lattice-size",
+    "10",
+    "--samples",
+    "100",
+    "--steps",
+    "500",
+    "--learning-rate",
+    "0.0005",
+    "--seed",
+    "101",
+    "--print-every",
+    "10",
+    "--output",
+    "results/residual_added_l10_h64_a4_d8_g8_s100_t500_lr5e4_seed101_gpu1_20260829"
+  ],
+  "python_version": "3.12.3",
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.14.0",
+  "cuda_visible_devices": "1",
+  "visible_physical_gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "visible_logical_gpus": [
+    "/device:GPU:0"
+  ],
+  "gpu_details": {
+    "compute_capability": [
+      8,
+      9
+    ],
+    "device_name": "NVIDIA GeForce RTX 4090 D"
+  },
+  "gpu_probe_device": "/job:localhost/replica:0/task:0/device:GPU:0",
+  "gpu_probe_sum": 134217728.0,
+  "print_every": 10,
+  "training_rows": 500,
+  "preflight_sample_shape": [
+    2,
+    100
+  ],
+  "preflight_log_probability_shape": [
+    2
+  ],
+  "preflight_log_amplitude_shape": [
+    2
+  ],
+  "first_energy_per_site": 0.01578074336051941,
+  "final_energy_per_site": -0.49960105895996093,
+  "best_energy_per_site": -0.5147605895996094,
+  "best_energy_step": 231,
+  "last_10_mean_energy_per_site": -0.4995709037780761,
+  "last_20_mean_energy_per_site": -0.4996149024963378,
+  "last_50_mean_energy_per_site": -0.4996104850769043,
+  "final_minus_first_energy_per_site": -0.5153818023204804,
+  "training_seconds": 165.7801053794101,
+  "training_wall_seconds": 166.31870664842427,
+  "setup_seconds": 2.489811256993562,
+  "first_step_seconds": 87.00145744811743,
+  "post_trace_mean_step_seconds": 0.15787304194647828,
+  "post_trace_median_step_seconds": 0.15738572273403406,
+  "post_trace_steps_per_second": 6.3342036592860325,
+  "wall_seconds": 169.76856773532927,
+  "finished_at": "2026-08-29T21:14:58.623716+08:00",
+  "checkpoint": "results/residual_added_l10_h64_a4_d8_g8_s100_t500_lr5e4_seed101_gpu1_20260829/checkpoint/model",
+  "trainable_variable_devices": [
+    "/job:localhost/replica:0/task:0/device:GPU:0"
+  ]
+}

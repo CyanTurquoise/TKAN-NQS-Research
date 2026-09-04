@@ -1,0 +1,81 @@
+{
+  "comparison": {
+    "native_kan": {
+      "label": "Native KAN",
+      "last_10_training_energy_per_site": -0.5448197135925293,
+      "first_energy_per_site": 0.4947511672973633,
+      "total_energy_per_site_mean": -0.548141360282898,
+      "total_energy_per_site_mc_se": 0.0008877493873630123,
+      "diagonal_energy_per_site_mean": -0.39320501685142517,
+      "off_diagonal_energy_per_site_mean": -0.15493634343147278,
+      "exact_neel_fraction": 0.017,
+      "unique_fraction": 0.9625,
+      "largest_configuration_fraction": 0.0095,
+      "collision_effective_support": 1502.629601803155,
+      "mean_conditional_entropy_nats": 0.17228910326957703,
+      "mean_max_conditional_probability": 0.9550694823265076,
+      "mean_connected_ratio_magnitude": 0.1891838014125824,
+      "median_connected_ratio_magnitude": 0.057103585451841354,
+      "mean_connected_phase_cosine": -0.3214368522167206
+    },
+    "matched_mlp": {
+      "label": "Matched MLP",
+      "last_10_training_energy_per_site": -0.11830136013031005,
+      "first_energy_per_site": 0.4952080535888672,
+      "total_energy_per_site_mean": -0.11830781400203705,
+      "total_energy_per_site_mc_se": 0.0010500026311359022,
+      "diagonal_energy_per_site_mean": -0.06752000749111176,
+      "off_diagonal_energy_per_site_mean": -0.05078781023621559,
+      "exact_neel_fraction": 0.0,
+      "unique_fraction": 1.0,
+      "largest_configuration_fraction": 0.0005,
+      "collision_effective_support": 1999.9999999999995,
+      "mean_conditional_entropy_nats": 0.5846073031425476,
+      "mean_max_conditional_probability": 0.6902820467948914,
+      "mean_connected_ratio_magnitude": 0.7228013277053833,
+      "median_connected_ratio_magnitude": 0.6350163817405701,
+      "mean_connected_phase_cosine": -0.10100666433572769
+    }
+  },
+  "deltas": {
+    "fresh_total_energy_mlp_minus_kan": 0.4298335462808609,
+    "fresh_diagonal_energy_mlp_minus_kan": 0.3256850093603134,
+    "fresh_off_diagonal_energy_mlp_minus_kan": 0.10414853319525719,
+    "exact_neel_fraction_mlp_minus_kan": -0.017,
+    "unique_fraction_mlp_minus_kan": 0.03749999999999998
+  },
+  "component_mc_se": {
+    "native_kan": {
+      "total": 0.0008877493413293953,
+      "diagonal": 0.001118375702106021,
+      "off_diagonal": 0.0008327385056545061
+    },
+    "matched_mlp": {
+      "total": 0.0010500026263722507,
+      "diagonal": 0.0007072658461582688,
+      "off_diagonal": 0.0008054528332788772
+    }
+  },
+  "initialization_summary": {
+    "all_shared_tensors_bitwise_equal": true,
+    "shared_tensor_groups": 12,
+    "probe_shape": [
+      32,
+      2
+    ],
+    "mlp_output_shape": [
+      32,
+      2
+    ],
+    "kan_output_shape": [
+      32,
+      2
+    ],
+    "mlp_output_rms": 0.9101972579956055,
+    "kan_output_rms": 0.708956778049469,
+    "mlp_trainable_parameters": 34,
+    "kan_trainable_parameters": 34,
+    "mlp_nontrainable_parameters": 0,
+    "kan_nontrainable_parameters": 20
+  }
+}

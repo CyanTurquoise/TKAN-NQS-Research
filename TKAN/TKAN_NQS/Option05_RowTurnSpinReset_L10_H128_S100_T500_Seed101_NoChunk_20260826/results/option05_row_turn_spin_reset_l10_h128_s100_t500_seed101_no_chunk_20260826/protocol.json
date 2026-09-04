@@ -1,0 +1,146 @@
+{
+  "experiment": "option05_row_turn_spin_reset_l10_h128_s100_t500_seed101_no_chunk_20260826",
+  "model": "option05_upper_spin_branches_row_turn_horizontal_spin_zero",
+  "source_model_modified": false,
+  "isolated_change": {
+    "location": "previous-spin input at indices 10,20,...,90",
+    "baseline": "the coincident upper site is also passed as previous chain spin",
+    "variant": "zero the unavailable horizontal spin while retaining the separate upper-spin branch input",
+    "trainable_parameters_added": 0,
+    "initial_function": "differs only at nine later-row starts",
+    "unchanged": [
+      "all weights",
+      "vertical hidden and upper-spin branch frontiers",
+      "cell equations and heads"
+    ]
+  },
+  "lattice_size": 10,
+  "num_spins": 100,
+  "num_bonds": 200,
+  "boundary_condition": "periodic",
+  "hamiltonian": "square_nearest_neighbour_af_heisenberg",
+  "j1": 1.0,
+  "j2": 0.0,
+  "units": 128,
+  "samples_per_step": 100,
+  "steps": 500,
+  "learning_rate": 0.0005,
+  "learning_rate_schedule": "constant",
+  "optimizer": "Adam",
+  "gradient_clip": [
+    -10.0,
+    10.0
+  ],
+  "seed": 101,
+  "local_energy_batching": "all_samples_all_bonds",
+  "connected_configurations_per_step": 20000,
+  "chunking": false,
+  "parameter_count": 60430,
+  "moss_parameter_count": 60344,
+  "parameter_difference_vs_moss": 86,
+  "use_complex": true,
+  "apply_marshall_sign": false,
+  "h_symmetries_u1": false,
+  "l_symmetries_c4v": false,
+  "spin_parity": false,
+  "global_spin_flip_z2": false,
+  "evaluation_performed": false,
+  "primary_metric": "last_10_mean_energy_per_site",
+  "advance_gate": {
+    "beat_previous_winner": -0.6378002243041992,
+    "complete_stage1_beat_moss": -0.6533686981201171,
+    "direction": "lower_is_better"
+  },
+  "energy_row_semantics": "row k is sampled before optimizer update k; row 500 is after 499 updates",
+  "source_dependencies": {
+    "TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/model.py": {
+      "sha256": "62718326d926b8a4d0ac18d10d23f82313e4f7534ba7e8eacbbc1e6479d2c1e8",
+      "role": "unchanged parent snake NQS and Option-5 model",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/experimental_tkan.py": {
+      "sha256": "1493c6d06c0fca75d5f54ce052468661591540fb5263b6fe540f048bc2cf949c",
+      "role": "unchanged parent TKAN cell and SineKAN branches",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ContextAwareKANBranches_L10_H128_S100_T500_Seed101_NoChunk_20260825/context_branch_model.py": {
+      "sha256": "8f461d26746e649963faecfe271cd6f1c58f6bb40aff349a905192f90568ae06",
+      "role": "unchanged previous-winner model",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_KANCandidateCoupling_L10_H128_S100_T500_Seed101_NoChunk_20260825/kan_candidate_model.py": {
+      "sha256": "9bc086ca42b051b309b55abcbbc2963457e7e59a3df228d795f808ad52b895e6",
+      "role": "unchanged scalar-coupling winner source",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_KANCellWriteResidual_L10_H128_S100_T500_Seed101_NoChunk_20260825/cell_write_model.py": {
+      "sha256": "f4304d6b06ef203ab1d1574ca27d31ba0dc16e3b8d4124d64ada5c285034ef20",
+      "role": "unchanged signed-cell-write winner source",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_DirectionalVerticalSpinBranches_L10_H128_S100_T500_Seed101_NoChunk_20260825/vertical_spin_branch_model.py": {
+      "sha256": "a9aebaa0fcbedb7308de17fa9c2c2ded274f14135541cae949b032be3380f5f8",
+      "role": "unchanged upper-spin branch winner source",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/physics.py": {
+      "sha256": "9d0ec0574343009f7d5b2b611c3260cebdf102ea903fe7dcfb174fa9aa9c560c",
+      "role": "unchanged full-batch Heisenberg local energy",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/train.py": {
+      "sha256": "8f132462fab4807f8d89840e9bcc0d6cc229d94492f6575ce7b96a549e9ad169",
+      "role": "unchanged full-batch VMC update",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_DirectionalVerticalSpinBranches_L10_H128_S100_T500_Seed101_NoChunk_20260825/results/option05_directional_vertical_spin_branches_l10_h128_s100_t500_seed101_no_chunk_20260825/training.csv": {
+      "sha256": "72735fa82dada40830813a557d6fc7cda911882bdccde072337ef3aa436c4a3f",
+      "role": "locked upper-spin branch winner trajectory",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_DirectionalVerticalSpinBranches_L10_H128_S100_T500_Seed101_NoChunk_20260825/results/option05_directional_vertical_spin_branches_l10_h128_s100_t500_seed101_no_chunk_20260825/result.json": {
+      "sha256": "44114cbcc21776e8b841a321a618e13274044ddd370fd72154037c48fb9cd264",
+      "role": "locked upper-spin branch winner result",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/MossSquareBaseline_L10_H70_S100_T200_Seed101_NoChunk/results/l10_h70_s100_t500_seed101_bare_no_marshall_20260825/training.csv": {
+      "sha256": "ff618237868a66a3ed8722ad74edd7854a8f52f8dae0352dc7d0f6a4f4644275",
+      "role": "locked bare Moss trajectory",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/MossSquareBaseline_L10_H70_S100_T200_Seed101_NoChunk/results/l10_h70_s100_t500_seed101_bare_no_marshall_20260825/result.json": {
+      "sha256": "18e977b3a4523ed9437478acb09eb116384d5f23187039c8e6ae32b30a5f7db5",
+      "role": "locked bare Moss result",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_RowTurnSpinReset_L10_H128_S100_T500_Seed101_NoChunk_20260826/row_turn_spin_model.py": {
+      "sha256": "1dd682c5c4c5f566377423fcdb3809975335fcb58492dc5912b746a8c9680312",
+      "role": "executed row-turn spin-reset model",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/Option05_RowTurnSpinReset_L10_H128_S100_T500_Seed101_NoChunk_20260826/protocol.py": {
+      "sha256": "5b54e23f3c679eb9303a725d9a9b7bc70b8c8807b8e92075950910cc60244fbe",
+      "role": "executed locked protocol",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/Option05_RowTurnSpinReset_L10_H128_S100_T500_Seed101_NoChunk_20260826/run_experiment.py": {
+      "sha256": "f81d185cd82bc28e66c0e72174c2f6b9125738d7af545fbb785ac87f83d6416a",
+      "role": "executed full-batch runner",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/Option05_RowTurnSpinReset_L10_H128_S100_T500_Seed101_NoChunk_20260826/LITERATURE_RATIONALE.md": {
+      "sha256": "d794e69ff0f22a592fc67e05237e3d47e6a821bd692aba633a762c53f0187e5f",
+      "role": "verified literature and transfer boundaries",
+      "verification": "recorded_at_launch"
+    }
+  },
+  "started_at": "2026-08-26T00:30:38.087504+08:00",
+  "python_version": "3.12.3",
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.14.0",
+  "cuda_visible_devices": "1",
+  "visible_gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "print_every": 10
+}

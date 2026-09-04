@@ -1,0 +1,717 @@
+TY  - UNPD
+TI  - TKAN: Temporal Kolmogorov-Arnold Networks
+AU  - Rémi Genet
+AU  - Hugo Inzirillo
+PY  - 2024
+JO  - arXiv (Cornell University)
+DO  - 10.48550/arxiv.2405.07344
+UR  - https://doi.org/10.48550/arxiv.2405.07344
+AB  - Recurrent Neural Networks (RNNs) have revolutionized many areas of machine learning, particularly in natural language and data sequence processing. Long Short-Term Memory (LSTM) has demonstrated its ability to capture long-term dependencies in sequential data. Inspired by the Kolmogorov-Arnold Networks (KANs) a promising alternatives to Multi-Layer Perceptrons (MLPs), we proposed a new neural networks architecture inspired by KAN and the LSTM, the Temporal Kolomogorov-Arnold Networks (TKANs). TKANs combined the strenght of both networks, it is composed of Recurring Kolmogorov-Arnold Networks (RKANs) Layers embedding memory management. This innovation enables us to perform multi-step time series forecasting with enhanced accuracy and efficiency. By addressing the limitations of traditional models in handling complex sequential patterns, the TKAN architecture offers significant potential for advancements in fields requiring more than one step ahead forecasting.
+N1  - RCS=10; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - Lightweight posterior construction for gravitational-wave catalogs with the Kolmogorov-Arnold network
+AU  - W. M. Liu
+AU  - Yiming Dong
+AU  - Ziming Wang
+AU  - Lijing Shao
+PY  - 2025
+JO  - Physical review. D/Physical review. D.
+DO  - 10.1103/7rcs-pz1c
+UR  - https://doi.org/10.1103/7rcs-pz1c
+AB  - Neural density estimation has seen widespread applications in the gravitational-wave (GW) data analysis, which enables real-time parameter estimation for compact binary coalescences and enhances rapid inference for subsequent analysis such as population inference. In this work, we explore the application of using the Kolmogorov-Arnold network (KAN) to construct efficient and interpretable neural density estimators for lightweight posterior construction of GW catalogs. By replacing conventional activation functions with learnable splines, KAN achieves superior interpretability, higher accuracy, and greater parameter efficiency on related scientific tasks. Leveraging this feature, we propose a KAN-based neural density estimator, which ingests megabyte-scale GW posterior samples and compresses them into model weights of tens of kilobytes. Subsequently, analytic expressions requiring only several kilobytes can be further distilled from these neural network weights with minimal accuracy trade-off. In practice, GW posterior samples with fidelity can be regenerated rapidly using the model weights or analytic expressions for subsequent analysis. Our lightweight posterior construction strategy is expected to facilitate user-level data storage and transmission, paving a path for efficient analysis of numerous GW events in the next-generation GW detectors.
+N1  - RCS=9; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - Kolmogorov–Arnold recurrent network for short term load forecasting across diverse consumers
+AU  - Muhammad Umair Danish
+AU  - Katarina Grolinger
+PY  - 2024
+JO  - Energy Reports
+DO  - 10.1016/j.egyr.2024.12.038
+UR  - https://doi.org/10.1016/j.egyr.2024.12.038
+AB  - Load forecasting plays a crucial role in energy management, directly impacting grid stability, operational efficiency, cost reduction, and environmental sustainability. Traditional Vanilla Recurrent Neural Networks (RNNs) face issues such as vanishing and exploding gradients, whereas sophisticated RNNs such as Long Short-Term Memory Networks (LSTMs) have shown considerable success in this domain. However, these models often struggle to accurately capture complex and sudden variations in energy consumption, and their applicability is typically limited to specific consumer types, such as offices or schools. To address these challenges, this paper proposes the Kolmogorov–Arnold Recurrent Network (KARN), a novel load forecasting approach that combines the flexibility of Kolmogorov–Arnold Networks with RNN’s temporal modeling capabilities. KARN utilizes learnable temporal spline functions and edge-based activations to better model non-linear relationships in load data, making it adaptable across a diverse range of consumer types. The proposed KARN model was rigorously evaluated on a variety of real-world datasets, including student residences, detached homes, a home with electric vehicle charging, a townhouse, and industrial buildings. Across all these consumer categories, KARN consistently outperformed traditional Vanilla RNNs, while it surpassed LSTM and Gated Recurrent Units (GRUs) in six buildings. The results demonstrate KARN’s superior accuracy and applicability, making it a promising tool for enhancing load forecasting in diverse energy management scenarios.
+N1  - RCS=8; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - Kolmogorov–Arnold Networks for Reduced-Order Modeling in Unsteady Aerodynamics and Aeroelasticity
+AU  - Yuchen Zhang
+AU  - Han Tang
+AU  - Lianyi Wei
+AU  - Guannan Zheng
+AU  - Guowei Yang
+PY  - 2025
+JO  - Applied Sciences
+DO  - 10.3390/app15115820
+UR  - https://doi.org/10.3390/app15115820
+AB  - Kolmogorov–Arnold Networks (KANs) are a recent development in machine learning, offering strong functional representation capabilities, enhanced interpretability, and reduced parameter complexity. Leveraging these advantages, this paper proposes a KAN-based reduced-order model (ROM) for unsteady aerodynamics and aeroelasticity. To effectively capture temporal dependencies inherent in nonlinear unsteady flow phenomena, an architecture termed Kolmogorov–Arnold Gated Recurrent Network (KAGRN) is introduced. By incorporating a recurrent structure and a gating mechanism, the proposed model effectively captures time-delay effects and enables the selective control and preservation of long-term temporal dependencies. This architecture provides high predictive accuracy, good generalization capability, and fast prediction speed. The performance of the model is evaluated using simulations of the NACA (National Advisory Committee for Aeronautics) 64A010 airfoil undergoing harmonic motion and limit cycle oscillations in transonic flow conditions. Results demonstrate that the proposed model can not only accurately and efficiently predict unsteady aerodynamic coefficients, but also effectively capture nonlinear aeroelastic responses.
+N1  - RCS=8; discovery_path=n/a
+ER  -
+
+TY  - UNPD
+TI  - AR-KAN: Autoregressive-Weight-Enhanced Kolmogorov-Arnold Network for Time Series Forecasting
+AU  - Chen Zeng
+AU  - Tao Xu
+AU  - Qiao Wang
+PY  - 2025
+JO  - arXiv (Cornell University)
+DO  - 10.48550/arxiv.2509.02967
+UR  - https://doi.org/10.48550/arxiv.2509.02967
+AB  - Traditional neural networks struggle to capture the spectral structure of complex signals. Fourier neural networks (FNNs) attempt to address this by embedding Fourier series components, yet many real-world signals are almost-periodic with non-commensurate frequencies, posing additional challenges. Building on prior work showing that ARIMA outperforms large language models (LLMs) for time series forecasting, we extend the comparison to neural predictors and find that ARIMA still maintains a clear advantage. Inspired by this finding, we propose the Autoregressive-Weight-Enhanced Kolmogorov-Arnold Network (AR-KAN). Based in the Universal Myopic Mapping Theorem, it integrates a pre-trained AR module for temporal memory with a KAN for nonlinear representation. We prove that the AR module preserves essential temporal features while reducing redundancy, and that the upper bound of the approximation error for AR-KAN is smaller than that for KAN in a probabilistic sense. Experimental results also demonstrate that AR-KAN delivers exceptional performance compared to existing models, both on synthetic almost-periodic functions and real-world datasets. These results highlight AR-KAN as a robust and effective framework for time series forecasting. Our code is available at https://github.com/ChenZeng001/AR-KAN.
+N1  - RCS=8; discovery_path=n/a
+ER  -
+
+TY  - UNPD
+TI  - Generative Quantum-inspired Kolmogorov-Arnold Eigensolver
+AU  - Yu-Cheng Lin
+AU  - Yu‐Chao Hsu
+AU  - I-Shan Tsai
+AU  - Chun-Hua Lin
+AU  - K. C. Peng
+AU  - Jiun-Cheng Jiang
+AU  - Yun-Yuan Wang
+AU  - Tzung-Chi Huang
+AU  - Tai-Yue Li
+AU  - Kuan-Cheng Chen
+AU  - Samuel Yen-Chi Chen
+AU  - Nan-Yow Chen
+PY  - 2026
+JO  - arXiv (Cornell University)
+DO  - 10.48550/arxiv.2605.04604
+UR  - https://doi.org/10.48550/arxiv.2605.04604
+AB  - High-performance computing (HPC) is increasingly important for scalable quantum chemistry workflows that couple classical generative models, quantum circuit simulation, and selected configuration interaction postprocessing. We present the generative quantum-inspired Kolmogorov-Arnold eigensolver (GQKAE), a parameter-efficient extension of the generative quantum eigensolver (GQE) for quantum chemistry. GQKAE replaces the parameter-heavy feed-forward network components in GPT-style generative eigensolvers with hybrid quantum-inspired Kolmogorov-Arnold network modules, forming a compact HQKANsformer backbone. The method preserves autoregressive operator selection and the quantum-selected configuration interaction evaluation pipeline, while using single-qubit DatA Re-Uploading ActivatioN modules to provide expressive nonlinear mappings. Numerical benchmarks on H4, N2, LiH, C2H6, H2O, and the H2O dimer show that GQKAE achieves chemical accuracy comparable to the GPT-based GQE architecture, while reducing trainable parameters and memory by approximately 66% and improving wall-time performance. For strongly correlated systems such as N2 and LiH, GQKAE also improves convergence behavior and final energy errors. These results indicate that quantum-inspired Kolmogorov-Arnold networks can reduce classical-side overhead while preserving circuit-generation quality, offering a scalable route for HPC-quantum co-design on near-term quantum platforms.
+N1  - RCS=8; discovery_path=n/a
+ER  -
+
+TY  - UNPD
+TI  - KAN: Kolmogorov-Arnold Networks
+AU  - Ziming Liu
+AU  - Yixuan Wang
+AU  - Sachin Vaidya
+AU  - Fabian Ruehle
+AU  - James Halverson
+AU  - Marin Soljačić
+AU  - Thomas Y. Hou
+AU  - Max Tegmark
+PY  - 2024
+JO  - arXiv (Cornell University)
+DO  - 10.48550/arxiv.2404.19756
+UR  - https://doi.org/10.48550/arxiv.2404.19756
+AB  - Inspired by the Kolmogorov-Arnold representation theorem, we propose Kolmogorov-Arnold Networks (KANs) as promising alternatives to Multi-Layer Perceptrons (MLPs). While MLPs have fixed activation functions on nodes ("neurons"), KANs have learnable activation functions on edges ("weights"). KANs have no linear weights at all -- every weight parameter is replaced by a univariate function parametrized as a spline. We show that this seemingly simple change makes KANs outperform MLPs in terms of accuracy and interpretability. For accuracy, much smaller KANs can achieve comparable or better accuracy than much larger MLPs in data fitting and PDE solving. Theoretically and empirically, KANs possess faster neural scaling laws than MLPs. For interpretability, KANs can be intuitively visualized and can easily interact with human users. Through two examples in mathematics and physics, KANs are shown to be useful collaborators helping scientists (re)discover mathematical and physical laws. In summary, KANs are promising alternatives for MLPs, opening opportunities for further improving today's deep learning models which rely heavily on MLPs.
+N1  - RCS=7; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - SOH-KLSTM: A hybrid Kolmogorov-Arnold Network and LSTM model for enhanced Lithium-ion battery Health Monitoring
+AU  - Imen Jarraya
+AU  - Safa Ben Atitallah
+AU  - Fatimah Alahmed
+AU  - Mohamed Abdelkader
+AU  - Maha Driss
+AU  - Fatma Abdelhadi
+AU  - Anis Koubâa
+PY  - 2025
+JO  - Journal of Energy Storage
+DO  - 10.1016/j.est.2025.116541
+UR  - https://doi.org/10.1016/j.est.2025.116541
+AB  - Accurate and reliable State Of Health (SOH) estimation for Lithium (Li) batteries is critical to ensure the longevity, safety, and optimal performance of applications like electric vehicles, unmanned aerial vehicles , consumer electronics, and renewable energy storage systems . Conventional SOH estimation techniques fail to represent the non-linear and temporal aspects of battery degradation effectively. In this study, we propose a novel SOH prediction framework (SOH-KLSTM) using Kolmogorov-Arnold Network (KAN)-Integrated Candidate Cell State in LSTM for Li batteries Health Monitoring. This hybrid approach combines the ability of LSTM to learn long-term dependencies for accurate time series predictions with KAN’s non-linear approximation capabilities to effectively capture complex degradation behaviors in Lithium batteries . KAN addresses LSTM’s limitations in handling non-smooth approximations and memory decay over extended sequences. The combination of LSTM and KAN ensures that the model accurately depicts both the time-dependent changes and the complicated non-linearities of battery degradation. Experimental validation was performed on several subsets from the NASA Prognostics Center of Excellence (PCoE) dataset, which includes Li-ion battery data collected during hundreds of charge–discharge cycles under various operating conditions. The proposed model achieved a Root Mean Square Error (RMSE) of 0.001682 in the NASA B0005 subset, significantly outperforming the LSTM-only model, which achieved an RMSE of 0.058334. This corresponds to a 97.12% reduction in prediction error, reflecting the superior predictive performance of our proposed model, with an accuracy approximately 35 times greater than that of the LSTM model alone. The results of additional NASA PCoE subsets further highlight the superior performance and computational efficiency of the model, positioning it as a promising solution for real-time battery health monitoring and management systems.
+N1  - RCS=7; discovery_path=n/a
+ER  -
+
+TY  - UNPD
+TI  - Complementary Matrix-Gated QKAN Fast-Weight Programmers for Quantum Dynamics Forecasting
+AU  - K. C. Peng
+AU  - Samuel Yen-Chi Chen
+AU  - Jiun-Cheng Jiang
+AU  - Chen-Yu Liu
+AU  - En-Jui Kuo
+AU  - Yun-Yuan Wang
+AU  - Tzung-Chi Huang
+AU  - Prayag Tiwari
+AU  - Chi-Sheng Chen
+AU  - Chun-Hua Lin
+AU  - Yu‐Chao Hsu
+AU  - Tai-Yue Li
+AU  - Saif Al-Kuwari
+AU  - Simon See
+AU  - Kuan-Cheng Chen
+AU  - Nan-Yow Chen
+AU  - Hsi-Sheng Goan
+PY  - 2026
+JO  - arXiv (Cornell University)
+AB  - Sequence models must decide what to write into memory and what to retain. In quantum and quantum-inspired sequence learning, nonlinear recurrent updates often require repeated circuit evaluations and sequential backpropagation through time, making long contexts costly. Gated fast-weight programmers (FWPs) based on quantum-inspired Kolmogorov-Arnold networks (QKANs) alleviate this bottleneck by storing context in time-varying fast parameters. However, their scalar gate applies one retention-write balance to every fast-state coordinate, forcing all parameters to share a memory timescale. We introduce Self-Modulating QKAN-based FWPs, which replace this broadcast gate with low-rank-generated element-wise modulation of the new-proposal branch, a bounded old-state branch, or both. We further propose Complementary Matrix Gating (CMG), which uses one sigmoid matrix gate to retain the old state and its complement to write the new proposal. CMG provides coordinate-wise memory control while preserving the bounded convex update and affine prefix-scan structure of scalar gating, at the modulation-head cost of a single-branch rule. We compare four self-modulating rules with scalar gating across four FWP architectures combining classical and QKAN-based slow and fast programmers. Across seven single-step forecasting benchmarks and five sequence lengths, CMG gives the most consistent improvements for architectures whose fast programmer incorporates a QKAN-based module. In direct multi-step forecasting of Jaynes-Cummings and transmon-resonator dynamics simulated with CUDA-Q Dynamics, CMG models maintain mean-squared errors on the order of 0.001 or lower across forecasting horizons of 4, 8, and 16 steps, while improving on their scalar-gated counterparts by at least 91.2%. These results establish coordinate-wise complementary modulation as a stable and effective update for QKAN-based FWPs.
+N1  - RCS=7; discovery_path=n/a
+ER  -
+
+TY  - UNPD
+TI  - Kolmogorov-Arnold Reservoir Computing
+AU  - Juntian Huang
+AU  - Jürgen Kurths
+AU  - Ying Tang
+PY  - 2026
+JO  - arXiv (Cornell University)
+AB  - Reservoir computing offers a lightweight framework for forecasting dynamical systems but may struggle to capture long-range dependencies due to limited representational capacity. Conventional reservoir computing recurrently uses fixed reservoirs with hyperparameter sensitivity, while the next generation reservoir computing removes recurrence at the cost of rapidly growing feature dimensions. Here, we develop Kolmogorov-Arnold Reservoir Computing (KARC), which replaces reservoirs with explicit basis-function expansions inspired by the Kolmogorov-Arnold representation theorem. We rigorously show that KARC is a lightweight design of Kolmogorov-Arnold networks (KANs), preserving the potential expressive capacity of KANs while admitting efficient closed-form training of reservoir computing. At comparable cost, KARC outperforms existing reservoir computing methods on challenging benchmarks including partial differential equations. It can also be integrated with generative diffusion models for facilitating text-to-image generation. This work thus establishes a principled bridge between reservoir computing and KANs, yielding a unified framework for efficient dynamical forecasting and generative modeling.
+N1  - RCS=7; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - A study of the applicability of the Kolmogorov–Arnold network architecture for time series forecasting
+AU  - Oleg V. Maleev
+AU  - Olga Kovaleva
+PY  - 2025
+JO  - St. Petersburg State Polytechnical University Journal
+DO  - 10.18721/jcstcs.18402
+UR  - https://doi.org/10.18721/jcstcs.18402
+AB  - The recently proposed Kolmogorov–Arnold Network (KAN) architecture emerges as a promising alternative to traditional neural networks based on the Multilayer Perceptron (MLP). By leveraging the Kolmogorov–Arnold representation theorem, KAN represents multidimensional functions as combinations of univariate functions, thereby offering potentially higher accuracy and model interpretability through its inherently simpler structure. This paper investigates the applicability of KAN to time series forecasting using the well-known hourly electricity consumption dataset as a benchmark. Meteorological observation data are selected as an additional testbed. A comparative analysis is conducted between KAN networks and traditional MLPs, as well as implementations of recurrent architectures based on KAN (TKAN variants) versus established designs such as Long Short-Term Memory (LSTM) and Gated Recurrent Units (GRU). Experimental results demonstrate the superiority of the KAN architecture over MLPs in temporal prediction tasks. The proposed recurrent architecture, TKAN1, achieves the highest coefficient of determination (R2 = 0.3483) among TKAN variants, with a Root Mean Squared Error (RMSE) of 0.1010 in energy demand forecasting.
+N1  - RCS=7; discovery_path=n/a
+ER  -
+
+TY  - UNPD
+TI  - Federated Temporal Kolmogorov-Arnold Networks for Private Low-Power Wearable Health Monitoring
+AU  - Muhammad Imran Khalid
+AU  - Sohaib Saleem
+AU  - Ghulam Ali
+AU  - Tamim Alkhalifah
+PY  - 2026
+JO  - Research Square
+DO  - 10.21203/rs.3.rs-9853327/v1
+UR  - https://doi.org/10.21203/rs.3.rs-9853327/v1
+N1  - RCS=7; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - QKAN-LSTM: Quantum-Inspired Kolmogorov–Arnold Long Short-Term Memory
+AU  - Yu‐Chao Hsu
+AU  - Jiun-Cheng Jiang
+AU  - Chun-Hua Lin
+AU  - K. C. Peng
+AU  - Nan-Yow Chen
+AU  - Samuel Yen-Chi Chen
+AU  - En-Jui Kuo
+AU  - Hsi-Sheng Goan
+PY  - 2026
+DO  - 10.1109/qcnc69040.2026.00107
+UR  - https://doi.org/10.1109/qcnc69040.2026.00107
+N1  - RCS=7; discovery_path=n/a
+ER  -
+
+TY  - UNPD
+TI  - Deep State Space Recurrent Neural Networks for Time Series Forecasting
+AU  - Hugo Inzirillo
+PY  - 2024
+JO  - arXiv (Cornell University)
+DO  - 10.48550/arxiv.2407.15236
+UR  - https://doi.org/10.48550/arxiv.2407.15236
+AB  - We explore various neural network architectures for modeling the dynamics of the cryptocurrency market. Traditional linear models often fall short in accurately capturing the unique and complex dynamics of this market. In contrast, Deep Neural Networks (DNNs) have demonstrated considerable proficiency in time series forecasting. This papers introduces novel neural network framework that blend the principles of econometric state space models with the dynamic capabilities of Recurrent Neural Networks (RNNs). We propose state space models using Long Short Term Memory (LSTM), Gated Residual Units (GRU) and Temporal Kolmogorov-Arnold Networks (TKANs). According to the results, TKANs, inspired by Kolmogorov-Arnold Networks (KANs) and LSTM, demonstrate promising outcomes.
+N1  - RCS=6; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - Physics-informed time series analysis with Kolmogorov-Arnold networks under Ehrenfest constraints
+AU  - Abhijit Sen
+AU  - I. V. Lukin
+AU  - Kurt Jacobs
+AU  - L. Kaplan
+AU  - Andrii Sotnikov
+AU  - Denys I. Bondar
+PY  - 2026
+JO  - Physical Review Research
+DO  - 10.1103/84vm-tvzm
+UR  - https://doi.org/10.1103/84vm-tvzm
+AB  - The prediction of quantum dynamical responses lies at the heart of modern physics. Yet, modeling these time-dependent behaviors remains a formidable challenge because quantum systems evolve in high-dimensional Hilbert spaces, often rendering traditional numerical methods computationally prohibitive. While large language models have achieved remarkable success in sequential prediction, quantum dynamics presents a fundamentally different challenge: forecasting the entire temporal evolution of quantum systems rather than merely the next element in a sequence. Existing neural architectures such as recurrent and convolutional networks often require vast training datasets and suffer from spurious oscillations that compromise physical interpretability. In this work, we introduce an approach: Kolmogorov-Arnold networks (KANs) augmented with physics-informed loss functions that enforce the Ehrenfest theorems. Our method achieves superior accuracy with significantly less training data: It requires only 5.4 % of the samples (200) compared to temporal convolution networks (3700). We further introduce the chain of KANs, an architecture that embeds temporal causality directly into the model design, making it particularly well suited for time series modeling. Our results demonstrate that physics-informed KANs offer a compelling advantage over conventional black-box models, maintaining both mathematical rigor and physical consistency while dramatically reducing data requirements.
+N1  - RCS=6; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - Reliable plateau livestock monitoring in complex environments via RGBT fusion tracking: a case study in Guide County, Qinghai Province
+AU  - Zhitong Zhang
+AU  - Yongpeng Sun
+AU  - Quanqin Shao
+AU  - Qi Wang
+AU  - Dongyue Ren
+AU  - Chaofan Shao
+AU  - Jianbo Shen
+AU  - Xinshe Zhang
+AU  - Junxiang Zhang
+AU  - Peng Shen
+AU  - Wei Luo
+PY  - 2026
+JO  - Scientific Reports
+DO  - 10.1038/s41598-026-64858-1
+UR  - https://doi.org/10.1038/s41598-026-64858-1
+AB  - Precision livestock farming requires robust, non-contact monitoring in high-altitude pastures, where dense herds, target occlusion, illumination variation, and temporary degradation of either visible or thermal imagery complicate multi-object tracking. This study presents a UAV-based RGBT tracking framework for plateau livestock in Guide County, Qinghai Province. Because the field imagery contains animals with cattle-like and yak-like visual characteristics and no species-level labels were assigned, the monitoring target is defined as plateau livestock and the self-collected benchmark is referred to as the Guide-Livestock dataset. The framework combines a parameter-efficient Parallel Adaptive Residual Network (PARN) inserted into a frozen ResNet-50 backbone, dual-stream RGB and thermal encoding, staged detection and joint Transformer decoders, a KAN-GRU long-term memory with temporal prediction, StrongSORT-based association, and modal dropout for sensor degradation. On Guide-Livestock, the full model achieved HOTA = 71.5%, MOTA = 87.6%, IDF1 = 82.3%, AssA = 70.8%, and 58 FPS. On the public RGBT234 benchmark, it achieved HOTA = 65.3%, MOTA = 82.3%, IDF1 = 81.4%, AssA = 65.4%, and 53 FPS. Controlled ablations show that PARN alone improves HOTA, IDF1, and AssA by 3.2, 3.3, and 3.4 percentage points, respectively, while KAN-GRU improves the same metrics by 3.8, 5.0, and 4.0 points over the no-memory baseline. The results demonstrate the potential of RGBT fusion and long-term temporal modeling for real-time monitoring of free-ranging plateau livestock under occlusion, low illumination, and partial modality failure.
+N1  - RCS=6; discovery_path=n/a
+ER  -
+
+TY  - UNPD
+TI  - MVG-KAN: Multi-View Geo-Wind Guided KAN for PM$_{2.5}$ Forecasting
+AU  - Cheng Huang
+AU  - Muyao Guan
+AU  - Jairus Yougui Railey
+AU  - Ning Xu
+AU  - Honghui Xu
+AU  - Changjiang Zhang
+AU  - Zhen Zhang
+AU  - Shiqing Zhang
+AU  - Cong Bai
+PY  - 2026
+JO  - arXiv (Cornell University)
+AB  - Accurate short-term PM$_{2.5}$ forecasting is important for public health protection, air-quality early warning, and urban environmental management. However, PM$_{2.5}$ variation is driven by multiple coupled factors, including stable periodic changes induced by human activities and meteorological regularity, station-specific short-term concentration evolution, and meteorology-driven pollutant dispersion among monitoring stations. Existing spatio-temporal forecasting methods may capture station relationships to some extent, but distance-only, correlation-based, or purely adaptive graphs are often insufficient to comprehensively represent these heterogeneous factors, especially wind-direction-dependent pollutant transport. To address this problem, we propose a Multi-View Geo-Wind Guided KAN model for PM$_{2.5}$ forecasting, named \textbf{MVG-KAN}, which models station-level PM$_{2.5}$ evolution from three complementary views: local periodic regularity, station-wise residual temporal dynamics, and meteorological-environment-guided spatial dispersion. Specifically, the periodic-residual forecasting backbone first separates stable daily and weekly patterns from non-periodic residual variations. A Geo-Wind Graph is constructed by combining geographic distance decay with wind-direction- and wind-speed-aware transport, providing a lightweight physically motivated directed spatial prior for residual propagation among stations. In addition, a temporal Kolmogorov-Arnold network (TKAN) residual head is then introduced to learn station-wise nonlinear autoregressive correction from de-periodized PM$_{2.5}$ residuals and historical multi-pollutant sequences, thereby enhancing the modeling of local residual inertia and pollutant co-variation.
+N1  - RCS=6; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - KANWhisper: leveraging learnable activation functions for interpretable and efficient arabic automatic speech recognition
+AU  - Ezzaldeen Mahyoub Naji Saeed
+AU  - Belal Al-sellami
+AU  - Mohammed Tawfik
+AU  - Ahmad A. M. Abushariah
+PY  - 2026
+JO  - Scientific Reports
+DO  - 10.1038/s41598-026-55863-5
+UR  - https://doi.org/10.1038/s41598-026-55863-5
+AB  - Automatic speech recognition (ASR) for Arabic poses persistent challenges due to morphological complexity, dialectal diversity, and limited annotated resources. While transformer-based models such as OpenAI's Whisper have achieved strong baselines through transfer learning, their feed-forward sub-layers universally employ Multi-Layer Perceptrons (MLPs) with fixed activation functions, constraining both expressiveness and interpretability. This paper introduces KANWhisper, the first application of Kolmogorov-Arnold Networks (KANs) to automatic speech recognition. By replacing the MLP feed-forward layers in Whisper's encoder and decoder with KAN layers featuring learnable B-spline activation functions, KANWhisper simultaneously enhances recognition accuracy and provides intrinsic model interpretability. Extensive experiments on the Common Voice Arabic dataset demonstrate that KANWhisper achieves a word error rate (WER) of 8.02% and character error rate (CER) of 2.78%, outperforming standard Whisper fine-tuning (8.61% WER), LoRA-adapted Whisper (8.10% WER), wav2vec2 XLSR-53 (11.50% WER), and SeamlessM4T v2-Large (13.20% WER), while using 16M fewer parameters (228M vs. 244M). Analysis of the learned activation functions reveals hierarchical specialization: lower encoder layers retain GELU-like activations for generic acoustic processing, while higher layers develop novel transformations that capture Arabic-specific phonological phenomena including emphatic consonant distinctions. Phoneme-level evaluation demonstrates a 33.3% relative reduction in error rates for Arabic confusable emphatic consonant pairs. Layer-wise representation probing confirms that KAN-enhanced representations encode emphatic distinctions with up to 8 percentage points higher accuracy than MLP baselines. These findings establish Kolmogorov-Arnold Networks as a viable and advantageous paradigm for speech recognition in morphologically complex languages, opening new avenues for interpretable, parameter-efficient, and accurate Arabic ASR.
+N1  - RCS=6; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - Temporal Kolmogorov-Arnold Networks for River Water Salinity Forecasting
+AU  - Gia Bao Nguyen
+AU  - Nguyen Anh Pham
+AU  - Viet Hang Duong
+PY  - 2025
+DO  - 10.1109/rivf68649.2025.11365248
+UR  - https://doi.org/10.1109/rivf68649.2025.11365248
+AB  - River water salinity is driven by multiple interacting factors, including tidal variations, rainfall, and upstream discharge. Accurately quantifying these influences remains challenging, as conventional forecasting methods often struggle to capture the nonlinear and dynamic dependencies inherent. This study introduces a time series prediction model based on the Temporal Kolmogorov-Arnold Network (TKAN), which integrates the nonlinear approximation capacity of Kolmogorov-Arnold Networks with the temporal modeling strengths of recurrent architectures. The proposed model was trained on real-world datasets collected from the Saigon River and benchmarked against Long ShortTerm Memory (LSTM), Temporal Convolutional Network (TCN), and Gated Recurrent Units (GRU) networks. Experimental results confirm TKAN's ability to capture complex temporal patterns, underscoring its potential for reliable river salinity forecasting.
+N1  - RCS=6; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - Wave height nowcasting on moving vessels using adaptive feature selection and KAN-enhanced BiLSTM
+AU  - Zeping Liu
+AU  - Guoyou Shi
+AU  - Jiaqi Li
+AU  - Hui Yang
+AU  - Tao Wu
+AU  - Jiao Liu
+PY  - 2026
+JO  - Applied Ocean Research
+DO  - 10.1016/j.apor.2026.105200
+UR  - https://doi.org/10.1016/j.apor.2026.105200
+AB  - Accurate short-term nowcasting of significant wave height (SWH) is important for ship safety and onboard operational decision-making on moving vessels. Compared with traditional buoy observations, which are sparsely deployed, shipborne wave radars provide continuous data for moving vessels. However, platform motion and Doppler effects introduce non-stationarity and spatiotemporal coupling, posing challenges for traditional modeling. To address this challenge, this study proposes a wave height nowcasting framework that combines adaptive feature selection with a KAN-enhanced BiLSTM model. Specifically, an adaptive dynamic maximal information coefficient (AD-MIC) method is used to identify informative features under changing sea states, while Fourier-based KAN modules are embedded into BiLSTM cells and output layer to enhance nonlinear temporal modeling. Experiments on real shipborne observational data show that the adaptive feature selection strategy improves feature-selection effectiveness, reducing RMSE by 62.4% relative to conventional MIC-based selection, and that the overall framework consistently outperforms representative baselines across multiple short-term nowcasting horizons, achieving RMSE reductions of 17.7% to 40.1% over the best-performing baseline. These results demonstrate that the proposed framework is effective and robust for short-term wave height nowcasting on moving vessels.
+N1  - RCS=6; discovery_path=n/a
+ER  -
+
+TY  - UNPD
+TI  - LGU-SLAM: Learnable Gaussian Uncertainty Matching with Deformable Correlation Sampling for Deep Visual SLAM
+AU  - Yucheng Huang
+AU  - Luping Ji
+AU  - Liu, Hudong
+AU  - Mao Ye
+PY  - 2024
+JO  - arXiv (Cornell University)
+DO  - 10.48550/arxiv.2410.23231
+UR  - https://doi.org/10.48550/arxiv.2410.23231
+AB  - Deep visual Simultaneous Localization and Mapping (SLAM) techniques, e.g., DROID, have made significant advancements by leveraging deep visual odometry on dense flow fields. In general, they heavily rely on global visual similarity matching. However, the ambiguous similarity interference in uncertain regions could often lead to excessive noise in correspondences, ultimately misleading SLAM in geometric modeling. To address this issue, we propose a Learnable Gaussian Uncertainty (LGU) matching. It mainly focuses on precise correspondence construction. In our scheme, a learnable 2D Gaussian uncertainty model is designed to associate matching-frame pairs. It could generate input-dependent Gaussian distributions for each correspondence map. Additionally, a multi-scale deformable correlation sampling strategy is devised to adaptively fine-tune the sampling of each direction by a priori look-up ranges, enabling reliable correlation construction. Furthermore, a KAN-bias GRU component is adopted to improve a temporal iterative enhancement for accomplishing sophisticated spatio-temporal modeling with limited parameters. The extensive experiments on real-world and synthetic datasets are conducted to validate the effectiveness and superiority of our method.
+N1  - RCS=6; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - A Survey on Kolmogorov-Arnold Network
+AU  - Shriyank Somvanshi
+AU  - Syed Aaqib Javed
+AU  - Md Monzurul Islam
+AU  - Diwas Pandit
+AU  - Subasish Das
+PY  - 2025
+JO  - ACM Computing Surveys
+DO  - 10.1145/3743128
+UR  - https://doi.org/10.1145/3743128
+AB  - This review study explores the theoretical foundations, evolution, applications, and future potential of Kolmogorov–Arnold Networks (KAN), a neural network model inspired by the Kolmogorov–Arnold representation theorem. KANs set themselves apart from traditional neural networks by employing learnable, spline-parameterized functions rather than fixed activation functions, allowing for flexible and interpretable representations of high-dimensional functions. The review explores Kan’s architectural strengths, including adaptive edge-based activation functions that enhance parameter efficiency and scalability across varied applications such as time series forecasting, computational biomedicine, and graph learning. Key advancements including Temporal-KAN (T-KAN), FastKAN, and Partial Differential Equation (PDE) KAN illustrate KAN’s growing applicability in dynamic environments, significantly improving interpretability, computational efficiency, and adaptability for complex function approximation tasks. Moreover, the article discusses KANs integration with other architectures, such as convolutional, recurrent, and transformer-based models, showcasing its versatility in complementing established neural networks for tasks that require hybrid approaches. Despite its strengths, KAN faces computational challenges in high-dimensional and noisy data settings, sparking continued research into optimization strategies, regularization techniques, and hybrid models. This article highlights KANs expanding role in modern neural architectures and outlines future directions to enhance its computational efficiency, interpretability, and scalability in data-intensive applications.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - UNPD
+TI  - Kolmogorov-Arnold Networks (KANs) for Time Series Analysis
+AU  - Cristian J. Vaca-Rubio
+AU  - Blanco, Luis
+AU  - Roberto Pereira
+AU  - Màrius Caus
+PY  - 2024
+JO  - arXiv (Cornell University)
+DO  - 10.48550/arxiv.2405.08790
+UR  - https://doi.org/10.48550/arxiv.2405.08790
+AB  - This paper introduces a novel application of Kolmogorov-Arnold Networks (KANs) to time series forecasting, leveraging their adaptive activation functions for enhanced predictive modeling. Inspired by the Kolmogorov-Arnold representation theorem, KANs replace traditional linear weights with spline-parametrized univariate functions, allowing them to learn activation patterns dynamically. We demonstrate that KANs outperforms conventional Multi-Layer Perceptrons (MLPs) in a real-world satellite traffic forecasting task, providing more accurate results with considerably fewer number of learnable parameters. We also provide an ablation study of KAN-specific parameters impact on performance. The proposed approach opens new avenues for adaptive forecasting models, emphasizing the potential of KANs as a powerful tool in predictive analytics.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - UNPD
+TI  - Abnormality Detection in Time-Series Bio-Signals using Kolmogorov-Arnold Networks (KANs) Based Models for Resource-Constrained Devices
+AU  - Zhaojing Huang
+AU  - Jiashuo Cui
+AU  - Leping Yu
+AU  - Luis Fernando Herbozo Contreras
+AU  - Girish Dwivedi
+AU  - Omid Kavehei
+PY  - 2024
+JO  - medRxiv
+DO  - 10.1101/2024.06.04.24308428
+UR  - https://doi.org/10.1101/2024.06.04.24308428
+AB  - Abstract This study investigates Kolmogorov–Arnold Networks (KANs) for biosignal analysis, using electrocardiogram signals as a case study. KANs provide flexibility and require few parameters, making them suitable for wearable and edge devices. A simple KAN model with one hidden layer of 64 neurons was trained on the TNMG dataset and tested on the CPSC 2018 dataset, achieving an F1-score of 0.75 and AUROC of 0.95 on TNMG, and an F1-score of 0.62 and AUROC of 0.84 on CPSC. The model also showed robustness to missing channels, maintaining reasonable performance with only a single ECG lead. Compared with traditional Multi-Layer Perceptrons (MLPs) and Neural Circuit Policies (NCPs), KANs demonstrated greater flexibility, adaptability, interpretability, and efficiency. Additionally, a shallow network (CKAN) that integrates a single Conv2dLSTM layer with a small set of KAN neurons, mirroring two architectures built with different NCP neurons for TinyML, achieved an F1-score of 0.84 and an AUROC of 0.97 on TNMG, and an F1-score of 0.72 and an AUROC of 0.92 on CPSC. Incorporating learnable sparsity, a key feature of NCP neurons, into KAN neurons surprisingly enhanced both performance and generalization. Even after pruning sparse weights, the model maintained strong performance, surpassing the counterpart without sparsity.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - UNPD
+TI  - Bio-xLSTM: Generative modeling, representation and in-context learning of biological and chemical sequences
+AU  - Niklas Schmidinger
+AU  - Lisa Schneckenreiter
+AU  - Philipp Seidl
+AU  - Johannes Schimunek
+AU  - Pieter-Jan Hoedt
+AU  - J. Brandstetter
+AU  - Andreas Mayr
+AU  - Sohvi Luukkonen
+AU  - Sepp Hochreiter
+AU  - Günter Klambauer
+PY  - 2024
+JO  - arXiv (Cornell University)
+DO  - 10.48550/arxiv.2411.04165
+UR  - https://doi.org/10.48550/arxiv.2411.04165
+AB  - Language models for biological and chemical sequences enable crucial applications such as drug discovery, protein engineering, and precision medicine. Currently, these language models are predominantly based on Transformer architectures. While Transformers have yielded impressive results, their quadratic runtime dependency on the sequence length complicates their use for long genomic sequences and in-context learning on proteins and chemical sequences. Recently, the recurrent xLSTM architecture has been shown to perform favorably compared to Transformers and modern state-space model (SSM) architectures in the natural language domain. Similar to SSMs, xLSTMs have a linear runtime dependency on the sequence length and allow for constant-memory decoding at inference time, which makes them prime candidates for modeling long-range dependencies in biological and chemical sequences. In this work, we tailor xLSTM towards these domains and propose a suite of architectural variants called Bio-xLSTM. Extensive experiments in three large domains, genomics, proteins, and chemistry, were performed to assess xLSTM's ability to model biological and chemical sequences. The results show that models based on Bio-xLSTM a) can serve as proficient generative models for DNA, protein, and chemical sequences, b) learn rich representations for those modalities, and c) can perform in-context learning for proteins and small molecules.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - UNPD
+TI  - A Survey on Kolmogorov-Arnold Network
+AU  - Shriyank Somvanshi
+AU  - Syed Aaqib Javed
+AU  - Md Majharul Islam
+AU  - Pandit, Diwas
+AU  - Subasish Das
+PY  - 2024
+JO  - arXiv (Cornell University)
+DO  - 10.48550/arxiv.2411.06078
+UR  - https://doi.org/10.48550/arxiv.2411.06078
+AB  - This systematic review explores the theoretical foundations, evolution, applications, and future potential of Kolmogorov-Arnold Networks (KAN), a neural network model inspired by the Kolmogorov-Arnold representation theorem. KANs distinguish themselves from traditional neural networks by using learnable, spline-parameterized functions instead of fixed activation functions, allowing for flexible and interpretable representations of high-dimensional functions. This review details KAN's architectural strengths, including adaptive edge-based activation functions that improve parameter efficiency and scalability in applications such as time series forecasting, computational biomedicine, and graph learning. Key advancements, including Temporal-KAN, FastKAN, and Partial Differential Equation (PDE) KAN, illustrate KAN's growing applicability in dynamic environments, enhancing interpretability, computational efficiency, and adaptability for complex function approximation tasks. Additionally, this paper discusses KAN's integration with other architectures, such as convolutional, recurrent, and transformer-based models, showcasing its versatility in complementing established neural networks for tasks requiring hybrid approaches. Despite its strengths, KAN faces computational challenges in high-dimensional and noisy data settings, motivating ongoing research into optimization strategies, regularization techniques, and hybrid models. This paper highlights KAN's role in modern neural architectures and outlines future directions to improve its computational efficiency, interpretability, and scalability in data-intensive applications.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - Explainable Predictive Maintenance of Marine Engines Using a Hybrid BiLSTM-Attention-Kolmogorov Arnold Network
+AU  - Alexandros Kalafatelis
+AU  - Georgios Levis
+AU  - Anastasios Giannopoulos
+AU  - Nikolaos Tsoulakos
+AU  - Panagiotis Trakadas
+PY  - 2025
+JO  - Journal of Marine Science and Engineering
+DO  - 10.3390/jmse14010032
+UR  - https://doi.org/10.3390/jmse14010032
+AB  - Predictive maintenance for marine engines requires forecasts that are both accurate and technically interpretable. This work introduces BEACON, a hybrid architecture that combines a bidirectional long short-term memory encoder with attention pooling, a Kolmogorov Arnold network and a lightweight multilayer perceptron for cylinder-level exhaust gas temperature forecasting, evaluated in both centralized and federated learning settings. On operational data from a bulk carrier, BEACON outperformed strong state-of-the-art baselines, achieving an RMSE of 0.5905, MAE of 0.4713 and R2 of approximately 0.95, while producing interpretable response curves and stable SHAP rankings across engine load regimes. A second contribution is the explicit evaluation of explanation stability in a federated learning setting, where BEACON maintained competitive accuracy and attained mean Spearman correlations above 0.8 between client-specific SHAP rankings, whereas baseline models exhibited substantially lower agreement. These results indicate that the proposed hybrid design provides an accurate and explanation-stable foundation for privacy-aware predictive maintenance of marine engines.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - Short-Term Road Traffic Flow Prediction Based on the KAN-CNN-BiLSTM Model with Spatio-Temporal Feature Integration
+AU  - Xiang Yang
+AU  - Yongliang Cheng
+AU  - Xiaolan Xie
+PY  - 2025
+JO  - Symmetry
+DO  - 10.3390/sym17111920
+UR  - https://doi.org/10.3390/sym17111920
+AB  - Short-term traffic flow prediction is a critical component of efficient management in Intelligent Transportation Systems (ITS), providing real-time travel guidance for commuters and supporting informed decision-making by transportation authorities. To address the current challenges of insufficient prediction accuracy and excessive reliance on time-series features, we propose a spatio-temporal feature-integrated short-term traffic flow prediction model named KAN-CNN-BiLSTM. In this model, traffic flow data from the target road segment and its two adjacent segments are jointly fed into the model to fully leverage spatio-temporal features for prediction. Subsequently, a Convolutional Neural Network (CNN) extracts spatial features from the combined traffic flow data. To overcome the limitation of traditional LSTMs, which can only process unidirectional time series, we introduce a bidirectional long short-term memory network (BiLSTM) with symmetric time series extraction capability. This enables simultaneous capture of historical and future traffic flow dependencies. Finally, we replace the conventional fully connected network with a Kolmogorov–Arnold network (KAN) to enhance the representation of complex nonlinear features. Experimental results using traffic flow data from the UK Highways Agency website demonstrate that the KAN-CNN-BiLSTM model outperforms existing mainstream methods, achieving superior prediction accuracy and minimal error. The model’s MAE, RMSE, MAPE, and R2 values are 27.4696, 40.3923, 8.65%, and 0.9615, respectively.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - Deep learning-based research on fault warning for marine dual fuel engines
+AU  - Lingkai Meng
+AU  - Huibing Gan
+AU  - Haisheng Liu
+AU  - Daoyi Lu
+PY  - 2025
+JO  - Brodogradnja
+DO  - 10.21278/brod76303
+UR  - https://doi.org/10.21278/brod76303
+AB  - Dual fuel engines are crucial for ensuring the safe navigation of ships. Predicting the working status of these engines can provide advanced knowledge of their condition and thereby guarantee safe navigation. In this study, a novel deep learning model, the CNN-BiLSTM-KAN, was designed to forecast exhaust gas temperature (EGT) in dual fuel engines operating in gas mode. The model integrated convolutional neural networks (CNN), bidirectional long short-term memory (BiLSTM) networks, and Kolmogorov-Arnold networks (KAN) to perform feature extraction from multi-dimensional time series data, autonomously identify temporal patterns within the data, and directly learn parameterized nonlinear activation functions, respectively. The results reveal that the model obtained a mean square error (MSE) of 0.000051, a root mean square error (RMSE) of 0.007135, a mean absolute error (MAE) of 0.003185, and a mean absolute percentage error (MAPE) of 0.000386. The proposed model demonstrated higher accuracy compared to other forecasting models. Additionally, residual value distribution curves and statistical process control methods were employed to set alarm thresholds for residuals. A sliding window approach was used to establish the alarm threshold for residual standard deviation, with an upper boundary of the residual threshold set at 0.15 and a lower boundary at -0.1. The upper boundary of the residual standard deviation was set at 0.343. Furthermore, the model was validated through a fault dataset. The findings suggest that this approach effectively achieved fault warnings for marine dual-fuel engines. This research provides new references for studies on fault prediction and health management of dual-fuel engines for ships.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - NewTalker: Exploring frequency domain for speech‐driven 3D facial animation with Mamba
+AU  - Weiran Niu
+AU  - Zan Wang
+AU  - Yi Li
+AU  - Tangtang Lou
+PY  - 2025
+JO  - IET Image Processing
+DO  - 10.1049/ipr2.70011
+UR  - https://doi.org/10.1049/ipr2.70011
+AB  - Abstract In the current field of speech‐driven 3D facial animation, transformer‐based methods are limited in practical applications due to their high computational complexity. A new model—NewTalker—is proposed, which has core modules consisting of the residual bidirectional Mamba (RBM) and the time–frequency domain Kolmogorov–Arnold networks (TFK). The RBM module incorporates the philosophy of Mamba, enhancing the model's predictive ability for sequence data by utilizing both past and future contextual information, thereby reducing the computational complexity. The TFK module integrates the temporal and frequency domain information of audio data through Kolmogorov–Arnold networks, allowing the model to generate 3D facial animations smoothly while learning more detailed features. Extensive experiments and user studies have shown that the proposed NewTalker significantly surpasses current mainstream algorithms in terms of animation quality and inference speed, achieving the state‐of‐the‐art level in this domain.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - UNPD
+TI  - Enhanced Photovoltaic Power Forecasting: An iTransformer and LSTM-Based Model Integrating Temporal and Covariate Interactions
+AU  - Guang Wu
+AU  - Yun Wang
+AU  - Qian Zhou
+AU  - Ziyang Zhang
+PY  - 2024
+JO  - arXiv (Cornell University)
+DO  - 10.48550/arxiv.2412.02302
+UR  - https://doi.org/10.48550/arxiv.2412.02302
+AB  - Accurate photovoltaic (PV) power forecasting is critical for integrating renewable energy sources into the grid, optimizing real-time energy management, and ensuring energy reliability amidst increasing demand. However, existing models often struggle with effectively capturing the complex relationships between target variables and covariates, as well as the interactions between temporal dynamics and multivariate data, leading to suboptimal forecasting accuracy. To address these challenges, we propose a novel model architecture that leverages the iTransformer for feature extraction from target variables and employs long short-term memory (LSTM) to extract features from covariates. A cross-attention mechanism is integrated to fuse the outputs of both models, followed by a Kolmogorov-Arnold network (KAN) mapping for enhanced representation. The effectiveness of the proposed model is validated using publicly available datasets from Australia, with experiments conducted across four seasons. Results demonstrate that the proposed model effectively capture seasonal variations in PV power generation and improve forecasting accuracy.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - Power quality improvement and energy management in hybrid microgrids using a dual-optimization approach
+AU  - S. Joshua Daniel
+AU  - M. Karpagam
+AU  - Aymen Flah
+AU  - Slim Ben Chaabane
+PY  - 2025
+JO  - Scientific Reports
+DO  - 10.1038/s41598-025-20001-0
+UR  - https://doi.org/10.1038/s41598-025-20001-0
+AB  - Energy Management (EM) in hybrid Microgrids (MGs) is essential for coordinating Renewable Energy Sources (RESs) and Hybrid Energy Storage Systems (HESSs) to ensure Power Quality (PQ), stable operation, and efficient power flow. Existing optimization-prediction approaches often address these issues in isolation or require high computational overhead, limiting their real-time applicability. To overcome these challenges, this paper proposes a novel dual-optimization framework combining the Artificial Lemming Algorithm (ALA) with the Temporal Kolmogorov-Arnold Network (TKAN), referred to as ALA-TKAN. Unlike conventional methods, ALA-TKAN integrates metaheuristic-based optimization of power flow and HESS scheduling with sequence-aware forecasting of load and renewable generation, enabling proactive and coordinated EM under dynamic conditions. Implemented in MATLAB, the proposed method demonstrates superior performance compared with state-of-the-art techniques such as PDO-MACNN, BWO, PSO, ANN, and MRA-FLC, achieving minimal power loss (2.9 MW), highest efficiency (99.2%), lowest energy cost (0.8 $/Wh), and reduced THD (1.4%). These results confirm the novelty and practical potential of ALA-TKAN as a unified, computationally efficient strategy for PQ enhancement and reliable operation of hybrid MGs.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - UNPD
+TI  - A Gated Residual Kolmogorov-Arnold Networks for Mixtures of Experts
+AU  - Hugo Inzirillo
+AU  - Rémi Genet
+PY  - 2024
+JO  - arXiv (Cornell University)
+DO  - 10.48550/arxiv.2409.15161
+UR  - https://doi.org/10.48550/arxiv.2409.15161
+AB  - This paper introduces KAMoE, a novel Mixture of Experts (MoE) framework based on Gated Residual Kolmogorov-Arnold Networks (GRKAN). We propose GRKAN as an alternative to the traditional gating function, aiming to enhance efficiency and interpretability in MoE modeling. Through extensive experiments on digital asset markets and real estate valuation, we demonstrate that KAMoE consistently outperforms traditional MoE architectures across various tasks and model types. Our results show that GRKAN exhibits superior performance compared to standard Gating Residual Networks, particularly in LSTM-based models for sequential tasks. We also provide insights into the trade-offs between model complexity and performance gains in MoE and KAMoE architectures.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - Resilient State-Space Network: A dynamically adaptive framework for non-linear modelling of temporal dependencies
+AU  - Chenyu Xue
+AU  - Ziqing Quan
+AU  - Zhaofang Yang
+AU  - Heng Zhang
+PY  - 2025
+JO  - Journal of Computational Design and Engineering
+DO  - 10.1093/jcde/qwaf092
+UR  - https://doi.org/10.1093/jcde/qwaf092
+AB  - Abstract Time-series modelling plays a central role in machine learning applications such as speech processing, biosignal analysis, and emotion recognition. Despite recent advances, existing models still face fundamental challenges in capturing complex temporal patterns, especially in scenarios involving non-linear dynamics, time-varying behaviours, and long-range dependencies. Recurrent Neural Networks and transformers are limited by their reliance on discrete updates and fixed positional encodings, while classical state-space models are constrained by static system parameters and linear assumptions. To address these limitations, we propose a Resilient State-Space Network, a unified framework that integrates zero-order hold discretization to maintain continuity in state evolution, complex-valued eigendecomposition to capture frequency-phase dynamics, and a dynamic parameter network based on the Kolmogorov-Arnold representation theorem, which generates time-varying gain matrices and adaptive sampling intervals—thereby overcoming the linear time-invariant constraints of traditional State Space Models. Resilient State-Space Network is validated on three benchmark datasets: RAVDESS, SAVEE, and DISFA. The model is compared against strong baselines, including deep state space models, attention-based architectures, and temporal convolutional networks. Experimental results demonstrate that Resilient State-Space Network consistently outperforms existing methods, achieving accuracy improved from 89.5% to 90.8% on RAVDESS, 88.7% to 95.4% on SAVEE, and 79.1% to 80.8% on DISFA. Resilient State-Space Network establishes a unified modelling framework that combines physical modelling with deep learning. This approach introduces a new paradigm for time-series modelling and opens new directions for the design of physics-inspired neural networks, carrying significant theoretical implications and potential for practical applications. The code will be available at https://github.com/SWU1111/RSN.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - Sustainable Sewage Treatment Prediction Using Integrated KAN-LSTM with Multi-Head Attention
+AU  - Jiaming Zheng
+AU  - Genki Suzuki
+AU  - Hiroyuki Shioya
+PY  - 2025
+JO  - Sustainability
+DO  - 10.3390/su17104417
+UR  - https://doi.org/10.3390/su17104417
+AB  - The accurate prediction of sewage treatment indicators is crucial for optimizing management and supporting sustainable water use. This study proposes the KAN-LSTM model, a hybrid deep learning model combining Long short-term memory (LSTM) networks, Kolmogorov-Arnold Network (KAN) layers, and multi-head attention. The model effectively captures complex temporal dynamics and nonlinear relationships in sewage data, outperforming conventional methods. We applied correlation analysis with time-lag consideration to select key indicators. The KAN-LSTM model then processes them through LSTM layers for sequential dependencies, KAN layers for enhanced nonlinear modeling via learnable B-spline transformations, and multi-head attention for dynamic weighting of temporal features. This combination handles short-term patterns and long-range dependencies effectively. Experiments showed the model’s superior performance, achieving 95.13% R-squared score for FOss (final sedimentation basin outflow suspended solid, one indicator of our research predictions)and significantly improving prediction accuracy. These advancements in intelligent sewage treatment prediction modeling not only enhance water sustainability but also demonstrate the transformative potential of hybrid deep learning approaches. This methodology could be extended to optimize predictive tasks in sustainable aquaponic systems and other smart aquaculture applications.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - State of charge estimation of lithium-ion batteries based on a combination of Convolutional Neural Networks and Temporal Kolmogorov–Arnold Networks
+AU  - Zhiqiang Liu
+AU  - Chenchen Kuai
+AU  - Gang Wu
+AU  - Ashun Zang
+PY  - 2025
+JO  - Journal of Energy Storage
+DO  - 10.1016/j.est.2025.118629
+UR  - https://doi.org/10.1016/j.est.2025.118629
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - PULSE-KAN: Price-Aware Unified Linear-Attention and Smoothed-Trend Encoder with Kolmogorov–Arnold Network Head for Stock Movement Prediction
+AU  - Xingwang Zhang
+AU  - Jiabo Li
+PY  - 2026
+JO  - Mathematics
+DO  - 10.3390/math14091494
+UR  - https://doi.org/10.3390/math14091494
+AB  - Accurate prediction of binary stock price movements remains a challenging task due to the coexistence of short-term noise and medium-term trend dynamics in financial time series. Existing recurrent models typically encode raw price sequences within a single representation stream and aggregate temporal information using softmax-based attention, which often entangles noisy fluctuations with underlying trends and limits nonlinear expressiveness in the final classification stage. In this paper, we propose PULSE-KAN (Price-aware Unified Linear-attention and Smoothed-trend Encoder with Kolmogorov–Arnold Network Head), a modular neural architecture designed to enhance binary stock movement prediction. The proposed framework introduces three plug-and-play components designed for LSTM-based pipelines as demonstrated here within the Adv-ALSTM framework. First, the P-EMA Trend Bridge constructs an explicit smoothed trend representation via a parameterized exponential moving average and fuses it with the raw price stream to improve trend awareness. Second, the Pola Pulse Router performs efficient temporal aggregation using linear-complexity polarized attention combined with local convolutional priors, enabling better capture of multi-scale temporal dependencies. Third, the KAN Signal Refiner replaces the conventional linear prediction head with learnable Chebyshev-polynomial activations, providing enhanced nonlinear modeling capacity for decision boundaries. Extensive experiments on two public benchmark datasets demonstrate that PULSE-KAN consistently outperforms strong recurrent and attention-based baselines in terms of both classification accuracy and the Matthews Correlation Coefficient. Further ablation studies verify that each proposed component contributes independently and significantly to the overall performance improvement.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - An error correction ACKLSTM model combining data-driven and deep learning for wind power prediction
+AU  - Jianwei Yang
+AU  - Bowen Zhang
+AU  - Tong Lin
+AU  - Shengxian Cao
+AU  - Bo Zhao
+AU  - Zhenhao Tang
+AU  - Gong Wang
+AU  - H. Gao
+AU  - Shengyao Sun
+PY  - 2025
+JO  - Journal of Engineering and Applied Science
+DO  - 10.1186/s44147-025-00771-0
+UR  - https://doi.org/10.1186/s44147-025-00771-0
+AB  - Abstract Accurate wind power forecasting is essential for improving renewable energy utilization efficiency and reducing uncertainties and fluctuations in power dispatch. To address this challenge, we propose a hybrid wind power prediction model that integrates a data-driven approach, an attention-based ConvLSTM (ACKLSTM) architecture, and an error correction mechanism. In this framework, the ACKLSTM model incorporates a self-attention (SA) mechanism built upon ConvLSTM and replaces the traditional multilayer perceptron (MLP) with a Kolmogorov-Arnold Network (KAN). Subsequently, a support vector machine (SVM) is employed to correct residual prediction errors, further enhancing forecasting accuracy. The proposed approach is validated through a comprehensive set of experiments. Results demonstrate that with an input sequence length of five time steps, the ACKLSTM model achieves the highest prediction accuracy, attaining an R 2 value of 95.70% ± 0.5. The comparative analysis demonstrates that the hybrid model, which integrates error correction and KAN, outperforms alternative methods, achieving the lowest mean squared error (MSE) of 0.091 ± 0.01 kW, representing a 70% improvement over the Transformer model. Furthermore, ablation experiments validate the effectiveness of both the error correction technique and the incorporation of KAN in improving model performance.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - Short-Term Photovoltaic Power Prediction Using a DPCA–CPO–RF–KAN–GRU Hybrid Model
+AU  - Mingguang Liu
+AU  - Ying Zhou
+AU  - Yusi Wei
+AU  - Weibo Zhao
+AU  - Min Qu
+AU  - Xue Bai
+AU  - Zecheng Ding
+PY  - 2026
+JO  - Processes
+DO  - 10.3390/pr14020252
+UR  - https://doi.org/10.3390/pr14020252
+AB  - In photovoltaic (PV) power generation, the intermittency and uncertainty caused by meteorological factors pose challenges to grid operations. Accurate PV power prediction is crucial for optimizing power dispatching and balancing supply and demand. This paper proposes a PV power prediction model based on Density Peak Clustering Algorithm (DPCA)–Crested Porcupine Optimizer (CPO)–Random Forest (RF)–Gated Recurrent Unit (GRU)–Kolmogorov–Arnold Network (KAN). First, the DPCA is used to accurately classify weather conditions according to meteorological data such as solar radiation, temperature, and humidity. Then, the CPO algorithm is established to optimize the factor screening characteristic variables of the RF. Subsequently, a hybrid GRU model with a KAN layer is introduced for short-term PV power prediction. The Shapley Additive Explanation (SHAP) method values evaluating feature importance and the impact of causal features. Compared with other contrast models, the DPCA-CPO-RF-KAN-GRU model demonstrates better error reduction capabilities under three weather types, with an average fitting accuracy R2 reaching 97%. SHAP analysis indicates that the combined average SHAP value of total solar radiation and direct solar radiation contributes more than 70%. Finally, the Kernel Density Estimation (KDE) is utilized to verify that the KAN-GRU model has high robustness in interval prediction, providing strong technical support for ensuring the stability of the power grid and precise decision-making in the electricity market.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - Multi‐component framework for improved photovoltaic power forecasting performance
+AU  - Jie Yang
+PY  - 2025
+JO  - ETRI Journal
+DO  - 10.4218/etrij.2024-0615
+UR  - https://doi.org/10.4218/etrij.2024-0615
+AB  - Abstract Solar energy is a promising renewable resource, offering considerable potential for the advancement of photovoltaic (PV) systems. Accurate PV power forecasting is essential for efficient grid integration and optimal system planning. However, environmental factors—such as seasonal variations and social behavior—can introduce major challenges, reducing the reliability of forecasts. This study proposes the CRAK model, a novel approach to PV forecasting, which integrates causal convolution, recurrent structures, attention mechanisms, and the Kolmogorov–Arnold Network (KAN). These components work synergistically to extract key features from historical data—specifically, causal convolution identifies essential features, recurrent structures model temporal dependencies, attention mechanisms prioritize critical features, and the KAN facilitates nonlinear feature extraction. Experimental results demonstrate that the CRAK model outperforms existing forecasting models in terms of the MAPE, RMSE, MAE, and R 2 , thereby confirming its superior PV‐forecasting performance.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - Performance Comparison Analysis on Weather Prediction using LSTM and TKAN
+AU  - Ajie Kusuma Wardhana
+AU  - Yudha Riwanto
+AU  - Budi Wijaya Rauf
+PY  - 2024
+JO  - Internet of Things and Artificial Intelligence Journal
+DO  - 10.31763/iota.v4i3.808
+UR  - https://doi.org/10.31763/iota.v4i3.808
+AB  - The development of machine learning methods in the last few decades has shown great potential in various predictive applications, including in domains such as financial prediction, medical diagnosis, and big data analysis. One of the most widely used methods in prediction tasks is Long Short-Term Memory (LSTM). LSTM has become popular because of its ability to handle time series data by retaining relevant information in the long term and the ability to forget irrelevant information through the forget-gate mechanism. However, along with the development of technology and the need to improve accuracy and efficiency, new methods such as the Kolmogorov Arnold Network (KAN) have emerged. KAN was then developed into the Temporal Kolmogorov Arnold Network (TKAN), which was designed to match or even surpass the performance of LSTM. The TKAN architecture has produced significant improvements in the management of both new and historical information. Because of this capability, TKAN can excel in multi-step predictions, demonstrating a clear advantage over conventional models such as LSTM and GRU, particularly in the context of long-term forecasting. This research goal is to give insight into the comparison of both the TKAN and LSTM models for weather prediction using model loss and mean absolute error evaluation (MAE). The model for both LSTM and TKAN achieved 0.09 and 0.11 for model loss and 0.08 and 0.96 for MAE.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - Hybrid Kolmogorov-Arnold and xLSTM network for enhanced RUL prediction of lithium batteries
+AU  - Yunhao Hu
+AU  - Qiuyi Ge
+AU  - Ziqing Tian
+AU  - Zuwei Zhang
+AU  - Fode Zhang
+PY  - 2026
+JO  - Statistical Theory and Related Fields
+DO  - 10.1080/24754269.2026.2635735
+UR  - https://doi.org/10.1080/24754269.2026.2635735
+AB  - Accurate prediction of the remaining useful life (RUL) of lithium batteries is essential for ensuring efficient equipment maintenance and energy management, particularly as these batteries serve as a core driver in the new energy technology revolution. While deep learning models such as Convolutional Neural Networks (CNNs), Long Short-Term Memory Networks (LSTMs), and their variants have demonstrated significant success in RUL prediction, they often face challenges related to inadequate modelling of long-term dependencies in complex degradation data. To overcome these limitations, this paper proposes a novel hybrid architecture that integrates the Kolmogorov-Arnold Network (KAN) with an Extended Long Short-Term Memory Network (xLSTM). The KAN component enhances high-dimensional function approximation and improves parameter efficiency by substituting traditional linear weights with B-spline-parameterized univariate functions. Meanwhile, the xLSTM introduces exponential gating mechanisms and covariance update rules to more effectively capture high-order long-term dependencies. Experimental results on the NASA lithium battery aging dataset demonstrate that the proposed KAN-xLSTM model significantly outperforms CNN, LSTM, and xLSTM models in prediction accuracy, particularly for battery groups with large capacity fluctuations.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - Kolmogorov–Arnold networks-based GRU and LSTM for loan default early prediction
+AU  - Yue Yang
+AU  - Zihan Su
+AU  - Ying Zhang
+AU  - Chang Chuan Goh
+AU  - Yuxiang Lin
+AU  - Anthony Graham Bellotti
+AU  - Boon Giin Lee
+PY  - 2026
+JO  - Applied Soft Computing
+DO  - 10.1016/j.asoc.2026.115213
+UR  - https://doi.org/10.1016/j.asoc.2026.115213
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - TimeKAN: an adaptive frequency-decomposed Kolmogorov–Arnold network for long-term stock forecasting
+AU  - Jinfei Cao
+AU  - Zheru Dong
+AU  - Haoyi Xu
+AU  - Xiaoou Liu
+AU  - You Chen
+PY  - 2026
+JO  - Scientific Reports
+DO  - 10.1038/s41598-026-59107-4
+UR  - https://doi.org/10.1038/s41598-026-59107-4
+AB  - Real-world time series typically contain multiple intertwined frequency components, which poses significant challenges for accurate time series forecasting. Traditional methods adopt unified modeling strategies for different frequency components, often failing to fully capture the distinctive characteristics of each frequency component, resulting in limited prediction accuracy. Inspired by the powerful function approximation capability of Kolmogorov-Arnold Networks (KAN), this paper proposes TimeKAN, a KAN-based frequency decomposition learning architecture specifically designed for long-term time series forecasting. TimeKAN consists of three core components: the Cascading Frequency Decomposition (CFD) block employs a data-driven adaptive strategy to decompose complex multi-frequency signals into multiple relatively pure frequency band sequences; the Multi-order KAN representation learning (M-KAN) block utilizes learnable activation functions based on Chebyshev polynomials to perform specialized modeling for specific temporal patterns within each frequency band; the frequency mixing block intelligently fuses information from different frequency bands through multi-head attention mechanisms to generate final prediction results. Extensive experiments on four stock datasets (Amazon, NVIDIA, Tesla, and Apple) demonstrate that TimeKAN achieves an average improvement of 21.5% in RMSE compared to state-of-the-art baseline methods, with [Formula: see text] scores consistently exceeding 91% and significantly improved investment returns, fully validating its superior prediction performance and practical application value. Systematic ablation experiments further reveal the contribution mechanisms of each component, with the M-KAN block being the most prominent. This research contributes a novel technical approach for the time series forecasting field, showing promising potential of KAN architecture in complex sequence modeling.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - Interpretable Kolmogorov-Arnold network with feature-isolated temporal attention mechanism for electricity load forecasting
+AU  - Jinhao Li
+AU  - Hao Wang
+PY  - 2026
+JO  - Applied Energy
+DO  - 10.1016/j.apenergy.2026.128296
+UR  - https://doi.org/10.1016/j.apenergy.2026.128296
+AB  - Accurate electricity load forecasting is a crucial prerequisite for stable power system operations. While prevalent deep learning models present competitive performance, they often operate as black boxes and lack interpretability. However, such capability has increasingly become a key enabler to understand the influences of forecast drivers, thereby assisting more informed system operations. While the Kolmogorov-Arnold network (KAN) has emerged as a promising alternative because of its learnable activation function design, its direct application to time-series forecasting faces challenges in modeling complex temporal data patterns. Also, simple integration into existing architectures, such as serving as replacement for neural modules, cannot fully leverage KAN’s interpretability strengths. To address these gaps, this study develops LoadKAN, a novel hybrid and interpretable framework for load forecasting that synergistically combines a specifically-designed feature-isolated temporal attention mechanism with a KAN module. The attention stage aims to extract temporal dynamics from each input feature independently, such as historical load and human mobility, providing distilled feature representations to the KAN module for interpretable predictions. When evaluated on datasets from three representative U.S. electricity markets, our LoadKAN remains highly competitive when compared to extensively-tuned, state-of-the-art, black-box deep learning benchmarks. More importantly, LoadKAN’s interpretability enables a granular analysis of the learned non-linear relationships between six distinct mobility patterns and electricity load. Through KAN-learned activation functions, our quantitative sensitivity analyses on mobility features reveal complex and market-specific dependencies. These findings further demonstrate the ability of our LoadKAN to generate insights often obscured by opaque black-box neural forecasting models.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - UNPD
+TI  - PHKT:Personalized Dynamic Hypergraph-enhanced KAN-Transformer for Multi-behavior Sequential Recommendation
+AU  - Ruijie Du
+AU  - Hao Chen
+AU  - Xin Zhang (35492)
+AU  - Dongjing Wang
+AU  - Ze Zhang
+AU  - Xudong Shen
+AU  - Runze Wu
+AU  - Dongjin Yu
+PY  - 2026
+JO  - arXiv (Cornell University)
+AB  - In multi-behavior recommendation, auxiliary behaviors such as clicks, add-to-cart, and purchases can provide richer supervisory information for predicting target behaviors. Although existing graph and hypergraph methods are capable of modeling high-order relationships among users, items, and behaviors, they still have limitations in heterogeneous semantics, user-specific weighting, and sequence dependency modeling. While standard Transformers excel at sequence modeling, their shared feedforward mapping struggles to accommodate the differentiated requirements of heterogeneous latent patterns in multi-behavior scenarios. To address this, this paper proposes the Personalized Hypergraph-enhanced Kolmogorov-Arnold Network Transformer (PHKT). Specifically, we design a personalized dynamic hypergraph module that performs behavior-aware weighting of item similarities based on users' historical behavior sequences to capture user-specific heterogeneous high-order relationships. Meanwhile, a Transformer is used as the temporal backbone to model the evolution of short- and long-term preferences, and KAN is introduced to replace the traditional MLP in the feedforward network to enhance fine-grained modeling capability for nonlinear responses to different latent patterns. Experiments on three real datasets, Tmall, RetailRocket, and IJCAI, show that PHKT consistently outperforms nine strong baseline models across multiple evaluation metrics, demonstrating its effectiveness in multi-behavior preference modeling and target behavior prediction.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - A hybrid Kolmogorov–Arnold Networks-based model with attention for predicting Arctic river streamflow
+AU  - Renjie Zhou
+AU  - Shiqi Liu
+PY  - 2026
+JO  - Hydrology and earth system sciences
+DO  - 10.5194/hess-30-3165-2026
+UR  - https://doi.org/10.5194/hess-30-3165-2026
+AB  - Abstract. Arctic rivers represent important components of the Arctic and global hydrological and climate systems, serving as dynamic conduits between terrestrial and marine environments in some rapidly changing regions. They transport freshwater, sediments, nutrients, and carbon from vast watersheds to the Arctic Ocean and affect ocean circulation patterns and regional climate dynamics. Despite their importance, modeling Arctic rivers remains challenging because of sparse data networks, unique cryospheric dynamics, and complex responses to hydrometeorological variables. In this study, a novel hybrid deep learning model is developed to address these challenges and predict Arctic river discharge by incorporating Kolmogorov–Arnold Networks (KAN), Long Short-Term Memory, and the attention mechanism with seasonal trigonometry encoding and physics-based constraints. It integrates several novel components: (1) A KAN-based deep learning component learns and captures intricate temporal patterns from nonlinear hydrometeorological data; (2) Explicit physical constraints designed for the characteristics of permafrost-dominated watersheds govern snow accumulation and melt processes through the architectural design and loss function; (3) Seasonal variations are accounted for using trigonometry functions to represent cyclical patterns; (4) A residual compensation structure allows the proposed model to revisit systematic errors in initial predictions and helps capture complex nonlinear processes that are not fully represented. The Kolyma River, which is dominated by permafrost, is adopted to test the performance of the newly developed model. It obtains more robust and accurate predictive performance compared to baseline models. The role of physical constraints, the residual compensated architecture, and the trigonometry encoding are assessed by ablation analysis. The results indicate that these components improve the predictive performance. This novel approach offers a new pathway for addressing key challenges of hydrological forecasting in cold, permafrost-dominated regions and provides a robust framework for improving Arctic river discharge prediction.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - Kolmogorov-Arnold Networks for 3D Human Motion and Time Series Prediction
+AU  - Md Zahidul Hasan
+PY  - 2025
+JO  - Spectrum Research Repository (Concordia University)
+AB  - Accurate modeling and forecasting of complex sequential data, spanning diverse applications from 3D human motion prediction to multivariate time series forecasting, remains a fundamental challenge in computer vision and machine learning. Existing approaches, including Transformer- and MLP-based models, have demonstrated strong empirical performance but often struggle with balancing prediction accuracy, computational complexity, and model interpretability. Transformers are constrained by quadratic complexity and positional encoding limitations, whereas MLPs suffer from spectral bias, hindering their ability to capture fine-grained temporal dynamics essential for high-fidelity predictions. This thesis addresses these limitations by leveraging the expressive power of Kolmogorov-Arnold Networks (KANs), which utilize polynomial-based learnable activation functions to enhance model efficiency and interpretability. The thesis contributions are two-fold: The first contribution introduces LuKAN, an effective and computationally efficient model designed for 3D human motion prediction. LuKAN utilizes the Discrete Wavelet Transform to encode temporal information, and at its core, employs a Temporal Dependency Learner built on a KAN layer parameterized by Lucas polynomial activations. The second contribution introduces HaKAN, a versatile and lightweight framework for long-term multivariate time series forecasting. HaKAN is composed of a stack of Hahn-KAN blocks, where fixed activations are replaced with Hahn polynomial-based learnable functions to enhance both interpretability and adaptability, which not only mitigates spectral bias but also enables the model to effectively capture both global and local temporal patterns. HaKAN integrates channel independence, patching, a bottleneck structure, and residual connections, ensuring both strong generalization and a minimal architectural footprint. Extensive experiments on benchmark datasets for 3D motion prediction and long-term time series forecasting tasks demonstrate that both LuKAN and HaKAN consistently outperform competing state-of-the-art methods in terms of prediction accuracy and computational cost. Notably, their polynomial-based KAN architecture offers a unique advantage in interpretability and efficiency, as validated through comprehensive quantitative and ablation studies.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - UNPD
+TI  - STKAN: Kolmogorov-Arnold Networks for Spatio-Temporal Forecasting
+AU  - Sicong Lai
+AU  - Yuehong Hu
+AU  - Siru Zhong
+AU  - Si Qiao
+AU  - Y Liang
+AU  - Guangyin Jin
+PY  - 2026
+JO  - arXiv (Cornell University)
+AB  - Real-world traffic data exhibit heterogeneous spatial correlations and nonlinear temporal dynamics, posing substantial challenges for accurate spatio-temporal forecasting. Existing approaches have developed increasingly sophisticated graph, attention, and decomposition architectures, while the influence of the underlying nonlinear function approximator has received comparatively less attention. In this work, we propose STKAN, a spatio-temporal forecasting architecture that introduces Taylor-polynomial Kolmogorov--Arnold Network modules into spatial and temporal token mixing. STKAN first constructs high-level spatial representations through a learnable soft node-group assignment mechanism, applies group-wise spatial mixing, and subsequently models temporal dependencies over the compressed sequence. Spatial and temporal self-attention layers are further employed to capture long-range interactions. Experiments on five traffic forecasting benchmarks show that STKAN achieves competitive performance and performs better than the evaluated MLP-based variant in the tested settings. These results suggest that the design of nonlinear function approximators can serve as a useful complement to architectural design in spatio-temporal forecasting.
+N1  - RCS=5; discovery_path=n/a
+ER  -

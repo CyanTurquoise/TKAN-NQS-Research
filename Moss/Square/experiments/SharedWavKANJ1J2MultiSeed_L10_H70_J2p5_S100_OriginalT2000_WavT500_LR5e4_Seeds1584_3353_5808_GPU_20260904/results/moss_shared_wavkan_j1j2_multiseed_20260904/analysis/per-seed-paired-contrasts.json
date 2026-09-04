@@ -1,0 +1,101 @@
+[
+  {
+    "seed": 1584,
+    "variant_arm": "wavkan_candidate_W",
+    "parameter_difference": 140,
+    "matched_500_last_10_difference": -0.16368012046813968,
+    "matched_500_last_50_difference": -0.16174085426330564,
+    "requested_endpoint_last_10_difference": 0.01829293441772456,
+    "requested_endpoint_definition": "WavKAN step-500 last-10 minus original-Moss step-2000 last-10",
+    "recorded_training_time_ratio": 17.98748037186352,
+    "post_trace_step_time_ratio": 78.4445429006092
+  },
+  {
+    "seed": 1584,
+    "variant_arm": "wavkan_update_Wg",
+    "parameter_difference": 140,
+    "matched_500_last_10_difference": 0.013474044799804685,
+    "matched_500_last_50_difference": 0.012434116744995116,
+    "requested_endpoint_last_10_difference": 0.19544709968566892,
+    "requested_endpoint_definition": "WavKAN step-500 last-10 minus original-Moss step-2000 last-10",
+    "recorded_training_time_ratio": 17.974288370485247,
+    "post_trace_step_time_ratio": 78.38193197709306
+  },
+  {
+    "seed": 1584,
+    "variant_arm": "wavkan_carry_Wmerge",
+    "parameter_difference": 140,
+    "matched_500_last_10_difference": -0.1686184177398682,
+    "matched_500_last_50_difference": -0.16667278861999507,
+    "requested_endpoint_last_10_difference": 0.013354637145996051,
+    "requested_endpoint_definition": "WavKAN step-500 last-10 minus original-Moss step-2000 last-10",
+    "recorded_training_time_ratio": 17.54925255202719,
+    "post_trace_step_time_ratio": 76.5144641373619
+  },
+  {
+    "seed": 3353,
+    "variant_arm": "wavkan_candidate_W",
+    "parameter_difference": 140,
+    "matched_500_last_10_difference": -0.0017526435852050493,
+    "matched_500_last_50_difference": -0.0018730728149414233,
+    "requested_endpoint_last_10_difference": 0.03938684082031252,
+    "requested_endpoint_definition": "WavKAN step-500 last-10 minus original-Moss step-2000 last-10",
+    "recorded_training_time_ratio": 19.245079280767882,
+    "post_trace_step_time_ratio": 84.06410183527726
+  },
+  {
+    "seed": 3353,
+    "variant_arm": "wavkan_update_Wg",
+    "parameter_difference": 140,
+    "matched_500_last_10_difference": -0.005744438171386701,
+    "matched_500_last_50_difference": -0.006383744049072382,
+    "requested_endpoint_last_10_difference": 0.03539504623413087,
+    "requested_endpoint_definition": "WavKAN step-500 last-10 minus original-Moss step-2000 last-10",
+    "recorded_training_time_ratio": 21.080618907211424,
+    "post_trace_step_time_ratio": 91.99090358981599
+  },
+  {
+    "seed": 3353,
+    "variant_arm": "wavkan_carry_Wmerge",
+    "parameter_difference": 140,
+    "matched_500_last_10_difference": -0.008112087249755928,
+    "matched_500_last_50_difference": -0.005280261230468819,
+    "requested_endpoint_last_10_difference": 0.03302739715576164,
+    "requested_endpoint_definition": "WavKAN step-500 last-10 minus original-Moss step-2000 last-10",
+    "recorded_training_time_ratio": 20.637937242566522,
+    "post_trace_step_time_ratio": 90.03829233003758
+  },
+  {
+    "seed": 5808,
+    "variant_arm": "wavkan_candidate_W",
+    "parameter_difference": 140,
+    "matched_500_last_10_difference": -0.0027089767456054403,
+    "matched_500_last_50_difference": -0.004760462951660105,
+    "requested_endpoint_last_10_difference": 0.020826587677001962,
+    "requested_endpoint_definition": "WavKAN step-500 last-10 minus original-Moss step-2000 last-10",
+    "recorded_training_time_ratio": 17.036378267700933,
+    "post_trace_step_time_ratio": 73.01586801372736
+  },
+  {
+    "seed": 5808,
+    "variant_arm": "wavkan_update_Wg",
+    "parameter_difference": 140,
+    "matched_500_last_10_difference": 0.00173199081420905,
+    "matched_500_last_50_difference": -0.00026442108154295374,
+    "requested_endpoint_last_10_difference": 0.025267555236816452,
+    "requested_endpoint_definition": "WavKAN step-500 last-10 minus original-Moss step-2000 last-10",
+    "recorded_training_time_ratio": 17.065917524630997,
+    "post_trace_step_time_ratio": 73.1650091118115
+  },
+  {
+    "seed": 5808,
+    "variant_arm": "wavkan_carry_Wmerge",
+    "parameter_difference": 140,
+    "matched_500_last_10_difference": -0.0033502845764159517,
+    "matched_500_last_50_difference": -0.0016709999084472127,
+    "requested_endpoint_last_10_difference": 0.02018527984619145,
+    "requested_endpoint_definition": "WavKAN step-500 last-10 minus original-Moss step-2000 last-10",
+    "recorded_training_time_ratio": 16.662498024258387,
+    "post_trace_step_time_ratio": 71.39428231970734
+  }
+]

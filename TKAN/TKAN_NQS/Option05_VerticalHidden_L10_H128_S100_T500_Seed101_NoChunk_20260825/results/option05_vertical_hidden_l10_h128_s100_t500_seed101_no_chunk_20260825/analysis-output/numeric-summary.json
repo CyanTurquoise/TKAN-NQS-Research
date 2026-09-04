@@ -1,0 +1,64 @@
+{
+  "summaries": {
+    "moss": {
+      "model": "moss",
+      "parameter_count": 60344,
+      "training_rows": 500,
+      "first_energy_per_site": 0.476469841003418,
+      "final_energy_per_site": -0.6532379913330079,
+      "best_energy_per_site": -0.6597078704833984,
+      "best_energy_step": 472,
+      "last_10_mean_energy_per_site": -0.6533686981201171,
+      "last_20_mean_energy_per_site": -0.6540369415283203,
+      "last_50_mean_energy_per_site": -0.6539531143188476,
+      "last_50_sd_across_rows": 0.0017340646862868115,
+      "final_sampled_entropy_proxy_nats": 59.563621520996094,
+      "last_10_mean_sampled_entropy_proxy_nats": 59.72751007080078,
+      "training_seconds": 43.56651473045349,
+      "post_trace_median_step_seconds": 0.05470418930053711
+    },
+    "parent": {
+      "model": "parent",
+      "parameter_count": 57828,
+      "training_rows": 500,
+      "first_energy_per_site": 0.49146064758300784,
+      "final_energy_per_site": -0.566902084350586,
+      "best_energy_per_site": -0.585184326171875,
+      "best_energy_step": 400,
+      "last_10_mean_energy_per_site": -0.5744965286254883,
+      "last_20_mean_energy_per_site": -0.5745368900299073,
+      "last_50_mean_energy_per_site": -0.5736381004333496,
+      "last_50_sd_across_rows": 0.004087077545028228,
+      "final_sampled_entropy_proxy_nats": 43.802608489990234,
+      "last_10_mean_sampled_entropy_proxy_nats": 42.98277893066406,
+      "training_seconds": 93.33902939409018,
+      "post_trace_median_step_seconds": 0.1770421457476914
+    },
+    "variant": {
+      "model": "vertical_hidden",
+      "parameter_count": 57828,
+      "training_rows": 500,
+      "first_energy_per_site": 0.49131839752197265,
+      "final_energy_per_site": -0.5778691482543945,
+      "best_energy_per_site": -0.5925055694580078,
+      "best_energy_step": 497,
+      "last_10_mean_energy_per_site": -0.5831302528381348,
+      "last_20_mean_energy_per_site": -0.5814332942962648,
+      "last_50_mean_energy_per_site": -0.5798300270080565,
+      "last_50_sd_across_rows": 0.004699981188826939,
+      "final_sampled_entropy_proxy_nats": 53.99701690673828,
+      "last_10_mean_sampled_entropy_proxy_nats": 53.498477172851565,
+      "training_seconds": 94.02182315988466,
+      "post_trace_median_step_seconds": 0.17849771212786436
+    }
+  },
+  "comparison": {
+    "primary_metric": "last_10_mean_energy_per_site",
+    "variant_minus_parent": -0.00863372421264652,
+    "variant_minus_moss": 0.07023844528198231,
+    "beat_parent": true,
+    "stage1_gate_beat_moss": false,
+    "seed_count_per_model": 1,
+    "inferential_statistics": false
+  }
+}

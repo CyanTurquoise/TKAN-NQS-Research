@@ -1,0 +1,178 @@
+{
+  "experiment": "option05_main_vertical_hidden_rank1_l10_h128_s100_t500_seed101_no_chunk_20260826",
+  "model": "option05_best_periodic_main_vertical_hidden_rank1",
+  "source_model_modified": false,
+  "isolated_change": {
+    "location": "main input/forget/candidate gate logits",
+    "baseline": "U(h_chain+h_upper)",
+    "variant": "baseline + (h_upper A)B with rank 1",
+    "added_shapes": [
+      [
+        128,
+        1
+      ],
+      [
+        1,
+        384
+      ]
+    ],
+    "trainable_parameters_added": 512,
+    "zero_delta_initialization": true,
+    "literature_boundary": "direction-specific MDRNN maps motivate the route; rank-1 factorization is a capacity-matched TKAN hypothesis",
+    "unchanged": [
+      "KAN branch paths",
+      "periodic spin/hidden frontiers",
+      "probability init and heads",
+      "optimizer and physics"
+    ]
+  },
+  "lattice_size": 10,
+  "num_spins": 100,
+  "num_bonds": 200,
+  "boundary_condition": "periodic",
+  "hamiltonian": "square_nearest_neighbour_af_heisenberg",
+  "j1": 1.0,
+  "j2": 0.0,
+  "units": 128,
+  "samples_per_step": 100,
+  "steps": 500,
+  "learning_rate": 0.0005,
+  "learning_rate_schedule": "constant",
+  "optimizer": "Adam",
+  "gradient_clip": [
+    -10.0,
+    10.0
+  ],
+  "seed": 101,
+  "local_energy_batching": "all_samples_all_bonds",
+  "connected_configurations_per_step": 20000,
+  "chunking": false,
+  "parameter_count": 60987,
+  "moss_parameter_count": 60344,
+  "parameter_difference_vs_moss": 643,
+  "use_complex": true,
+  "apply_marshall_sign": false,
+  "h_symmetries_u1": false,
+  "l_symmetries_c4v": false,
+  "spin_parity": false,
+  "global_spin_flip_z2": false,
+  "evaluation_performed": false,
+  "primary_metric": "last_10_mean_energy_per_site",
+  "advance_gate": {
+    "beat_previous_winner": -0.6490756721496582,
+    "complete_stage1_beat_moss": -0.6533686981201171,
+    "direction": "lower_is_better"
+  },
+  "energy_row_semantics": "row k is sampled before optimizer update k; row 500 is after 499 updates",
+  "source_dependencies": {
+    "TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/model.py": {
+      "sha256": "62718326d926b8a4d0ac18d10d23f82313e4f7534ba7e8eacbbc1e6479d2c1e8",
+      "role": "unchanged parent snake NQS and Option-5 model",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/experimental_tkan.py": {
+      "sha256": "1493c6d06c0fca75d5f54ce052468661591540fb5263b6fe540f048bc2cf949c",
+      "role": "unchanged parent TKAN cell and SineKAN branches",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ContextAwareKANBranches_L10_H128_S100_T500_Seed101_NoChunk_20260825/context_branch_model.py": {
+      "sha256": "8f461d26746e649963faecfe271cd6f1c58f6bb40aff349a905192f90568ae06",
+      "role": "unchanged previous-winner model",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_KANCandidateCoupling_L10_H128_S100_T500_Seed101_NoChunk_20260825/kan_candidate_model.py": {
+      "sha256": "9bc086ca42b051b309b55abcbbc2963457e7e59a3df228d795f808ad52b895e6",
+      "role": "unchanged scalar-coupling winner source",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_KANCellWriteResidual_L10_H128_S100_T500_Seed101_NoChunk_20260825/cell_write_model.py": {
+      "sha256": "f4304d6b06ef203ab1d1574ca27d31ba0dc16e3b8d4124d64ada5c285034ef20",
+      "role": "unchanged signed-cell-write winner source",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_DirectionalVerticalSpinBranches_L10_H128_S100_T500_Seed101_NoChunk_20260825/vertical_spin_branch_model.py": {
+      "sha256": "a9aebaa0fcbedb7308de17fa9c2c2ded274f14135541cae949b032be3380f5f8",
+      "role": "unchanged upper-spin branch winner source",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_RowTurnSpinReset_L10_H128_S100_T500_Seed101_NoChunk_20260826/row_turn_spin_model.py": {
+      "sha256": "1dd682c5c4c5f566377423fcdb3809975335fcb58492dc5912b746a8c9680312",
+      "role": "unchanged row-turn winner source",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_CausalPeriodicSpinPaths_L10_H128_S100_T500_Seed101_NoChunk_20260826/periodic_spin_models.py": {
+      "sha256": "bfe89e5ff63e71cc4505988b7f131460f7bc268425282181da6ef0566617de69",
+      "role": "unchanged periodic spin-path source",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_VerticalWrapSpinHidden_L10_H128_S100_T500_Seed101_NoChunk_20260826/vertical_wrap_hidden_model.py": {
+      "sha256": "8e7d68a9aedba679b171e99f2f941d6f02fc3fb617e61d55ca51d16342415879",
+      "role": "unchanged current-winner source",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ProbabilityHeadInitFine_L10_H128_S100_T500_Seed101_NoChunk_20260826/init_models.py": {
+      "sha256": "49a53b97840a3e9de6979f0d8d3dee60e30b8941f3ab9df1bf11104deb10c420",
+      "role": "unchanged 0.12x model source",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ProbabilityHeadInitFine_L10_H128_S100_T500_Seed101_NoChunk_20260826/results/option05_probability_head_init_fine_l10_h128_s100_t500_seed101_no_chunk_20260826/twelve_hundredths_probability_head/training.csv": {
+      "sha256": "8ffa85e7a12a20f3d6f2c75616ac4cd5131e21c1357c77eb6356bda753b4260a",
+      "role": "locked 0.12x trajectory",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ProbabilityHeadInitFine_L10_H128_S100_T500_Seed101_NoChunk_20260826/results/option05_probability_head_init_fine_l10_h128_s100_t500_seed101_no_chunk_20260826/twelve_hundredths_probability_head/result.json": {
+      "sha256": "cafdba15739d130ecf2d78519ca69343a1c3ccf5ae90b3018a203e15f17b3d07",
+      "role": "locked 0.12x result",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/physics.py": {
+      "sha256": "9d0ec0574343009f7d5b2b611c3260cebdf102ea903fe7dcfb174fa9aa9c560c",
+      "role": "unchanged full-batch Heisenberg local energy",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/train.py": {
+      "sha256": "8f132462fab4807f8d89840e9bcc0d6cc229d94492f6575ce7b96a549e9ad169",
+      "role": "unchanged full-batch VMC update",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/MossSquareBaseline_L10_H70_S100_T200_Seed101_NoChunk/results/l10_h70_s100_t500_seed101_bare_no_marshall_20260825/training.csv": {
+      "sha256": "ff618237868a66a3ed8722ad74edd7854a8f52f8dae0352dc7d0f6a4f4644275",
+      "role": "locked bare Moss trajectory",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/MossSquareBaseline_L10_H70_S100_T200_Seed101_NoChunk/results/l10_h70_s100_t500_seed101_bare_no_marshall_20260825/result.json": {
+      "sha256": "18e977b3a4523ed9437478acb09eb116384d5f23187039c8e6ae32b30a5f7db5",
+      "role": "locked bare Moss result",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_MainVerticalHiddenRank1_L10_H128_S100_T500_Seed101_NoChunk_20260826/rank1_model.py": {
+      "sha256": "e2036d8d096614046db3c5ae2f10a21c49d995d875fcfe0ba5cee412aace5ae3",
+      "role": "executed rank-1 main vertical-hidden model",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/Option05_MainVerticalHiddenRank1_L10_H128_S100_T500_Seed101_NoChunk_20260826/protocol.py": {
+      "sha256": "da4a5688bcfefc2bf62265f076857922a192f878be85a8e0d7b741a2b0c5f01a",
+      "role": "executed locked protocol",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/Option05_MainVerticalHiddenRank1_L10_H128_S100_T500_Seed101_NoChunk_20260826/run_experiment.py": {
+      "sha256": "f135572e38c7ee63a9a6c277263813cce5c052b449f9bbfa27a49dc917b23c50",
+      "role": "executed full-batch runner",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/Option05_MainVerticalHiddenRank1_L10_H128_S100_T500_Seed101_NoChunk_20260826/LITERATURE_RATIONALE.md": {
+      "sha256": "4aa45e1a0e0c898b3f3990f61f4c38e9ff41793719d2a0d3309e37f53a0d627c",
+      "role": "verified literature and transfer boundaries",
+      "verification": "recorded_at_launch"
+    }
+  },
+  "started_at": "2026-08-26T02:19:06.364581+08:00",
+  "python_version": "3.12.3",
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.14.0",
+  "cuda_visible_devices": "0",
+  "visible_gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "print_every": 10
+}

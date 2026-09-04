@@ -1,0 +1,57 @@
+{
+  "comparison": {
+    "sinekan_control": {
+      "label": "SineKAN control",
+      "last_10_training_energy_per_site": -0.4993978958129882,
+      "total_energy_per_site_mean": -0.49919936060905457,
+      "total_energy_per_site_mc_se": 9.141637162849228e-05,
+      "diagonal_energy_per_site_mean": -0.4991550147533417,
+      "off_diagonal_energy_per_site_mean": -4.437370807863772e-05,
+      "exact_neel_fraction": 0.9585,
+      "unique_fraction": 0.01,
+      "mean_conditional_entropy_nats": 0.007660020608454943,
+      "mean_max_conditional_probability": 0.9972928166389465,
+      "mean_connected_ratio_magnitude": 0.0006169105763547122,
+      "mean_connected_phase_cosine": 0.4704028069972992
+    },
+    "mlp_replacement": {
+      "label": "Matched MLP",
+      "last_10_training_energy_per_site": -0.4992821350097657,
+      "total_energy_per_site_mean": -0.4990851581096649,
+      "total_energy_per_site_mc_se": 0.0001663913342507158,
+      "diagonal_energy_per_site_mean": -0.4982600212097168,
+      "off_diagonal_energy_per_site_mean": -0.0008251240942627192,
+      "exact_neel_fraction": 0.9165,
+      "unique_fraction": 0.0105,
+      "mean_conditional_entropy_nats": 0.011436006054282188,
+      "mean_max_conditional_probability": 0.9937704801559448,
+      "mean_connected_ratio_magnitude": 0.0010598686058074236,
+      "mean_connected_phase_cosine": 0.12565988302230835
+    }
+  },
+  "deltas": {
+    "fresh_total_energy_mlp_minus_sinekan": 0.00011420249938964844,
+    "fresh_diagonal_energy_mlp_minus_sinekan": 0.0008949935436248779,
+    "fresh_off_diagonal_energy_mlp_minus_sinekan": -0.0007807503861840814,
+    "exact_neel_fraction_mlp_minus_sinekan": -0.04200000000000004,
+    "unique_fraction_mlp_minus_sinekan": 0.0005000000000000004
+  },
+  "component_mc_se": {
+    "sinekan_control": {
+      "total": 9.141637162849228e-05,
+      "diagonal": 9.149963000191338e-05,
+      "off_diagonal": 1.135264391388164e-05
+    },
+    "mlp_replacement": {
+      "total": 0.00016639133865691547,
+      "diagonal": 0.0001309381093962022,
+      "off_diagonal": 0.00014033528916468715
+    }
+  },
+  "initialization_summary": {
+    "all_shared_tensors_bitwise_equal": true,
+    "shared_tensor_groups": 14,
+    "mlp_output_rms": 0.5056030750274658,
+    "sinekan_output_rms": 0.7807563543319702
+  }
+}

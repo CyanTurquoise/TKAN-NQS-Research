@@ -1,0 +1,132 @@
+{
+  "experiment": "exact_mod_moss_h70_option05_best_bare_l10_s100_t500_seed101_20260901",
+  "arm_id": "moss_h70_mod",
+  "model": "moss_periodic_h70_exact_mod",
+  "source_model_modified": false,
+  "isolated_change": {
+    "location": "two-class autoregressive conditional probability map",
+    "baseline": "softmax(r)",
+    "variant": "r^2 / sum_k(r_k^2)",
+    "trainable_parameters_added": 0,
+    "denominator_epsilon": null,
+    "probability_floor": null,
+    "probability_clipping": false,
+    "automatic_nan_repair": false,
+    "softmax_mod_mixture": false,
+    "unchanged": [
+      "parent recurrent architecture and all state routing",
+      "parent trainable parameter shapes and initial values",
+      "complex phase path",
+      "Hamiltonian and local-energy implementation",
+      "Adam optimizer learning rate and gradient clipping",
+      "sampling count step count seed and symmetry settings"
+    ]
+  },
+  "paper_source": {
+    "title": "Entanglement and optimization within autoregressive neural quantum states",
+    "doi": "10.1103/t2cg-kr7y",
+    "equation": "Eq. (10)",
+    "transfer_boundary": "paper VMC evidence is preliminary, SR-based, initialization-dependent, and explicitly model-dependent"
+  },
+  "lattice_size": 10,
+  "num_spins": 100,
+  "num_bonds": 200,
+  "boundary_condition": "periodic",
+  "hamiltonian": "square_nearest_neighbour_af_heisenberg",
+  "j1": 1.0,
+  "j2": 0.0,
+  "units": 70,
+  "samples_per_step": 100,
+  "steps": 500,
+  "learning_rate": 0.0005,
+  "learning_rate_schedule": "constant",
+  "optimizer": "Adam",
+  "gradient_clip": [
+    -10.0,
+    10.0
+  ],
+  "seed": 101,
+  "local_energy_batching": "all samples and all 200 bonds",
+  "connected_configurations_per_step": 20000,
+  "chunking": false,
+  "parameter_count": 60344,
+  "parent_last_10_energy_per_site": -0.6533686981201171,
+  "parent_training_seconds": 43.56651473045349,
+  "use_complex": true,
+  "apply_marshall_sign": false,
+  "h_symmetries_u1": false,
+  "l_symmetries_c4v": false,
+  "spin_parity": false,
+  "global_spin_flip_z2": false,
+  "evaluation_performed": false,
+  "primary_metric": "last_10_mean_energy_per_site",
+  "energy_row_semantics": "row k is sampled before optimizer update k; row 500 is after 499 updates",
+  "statistical_unit": "independent seeded training run",
+  "independent_seed_count": 1,
+  "source_dependencies": {
+    "Moss/Square/RNN.py": {
+      "sha256": "e0c9d9948808dca5db7265d387ec1836a01c937ff1bbad76f38fc9bdf51ae65f",
+      "role": "unchanged locked Moss dependency",
+      "verification": "matched_predeclared_sha256"
+    },
+    "Moss/Square/energy.py": {
+      "sha256": "a59890e5f61a6d6e6318b4f9fda576dfe2608cc97d36d0eb004d632ef76064ce",
+      "role": "unchanged locked Moss dependency",
+      "verification": "matched_predeclared_sha256"
+    },
+    "Moss/Square/interactions.py": {
+      "sha256": "63c466615b3f118ee2c4c4777611ff9e24af6149ef5bef30489136e1fecc9021",
+      "role": "unchanged locked Moss dependency",
+      "verification": "matched_predeclared_sha256"
+    },
+    "Moss/Square/symmetries.py": {
+      "sha256": "15ae776423ae295eb4e1859729bc5cd164bbe77d2defe336cc0cf4cfb6618c04",
+      "role": "unchanged locked Moss dependency",
+      "verification": "matched_predeclared_sha256"
+    },
+    "Moss/Square/train.py": {
+      "sha256": "9e9059fe36c7f4f2bfc5e42c7b13ed1b60d6d84f8cfe555e120dd2ecb94bd6ee",
+      "role": "unchanged locked Moss dependency",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/MossSquareBaseline_L10_H70_S100_T200_Seed101_NoChunk/results/l10_h70_s100_t500_seed101_bare_no_marshall_20260825/training.csv": {
+      "sha256": "ff618237868a66a3ed8722ad74edd7854a8f52f8dae0352dc7d0f6a4f4644275",
+      "role": "locked softmax Moss training artifact",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/MossSquareBaseline_L10_H70_S100_T200_Seed101_NoChunk/results/l10_h70_s100_t500_seed101_bare_no_marshall_20260825/result.json": {
+      "sha256": "18e977b3a4523ed9437478acb09eb116384d5f23187039c8e6ae32b30a5f7db5",
+      "role": "locked softmax Moss result artifact",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/MOD_MossH70_Option05_BestBare_L10_S100_T500_Seed101_20260901/moss_modulus_model.py": {
+      "sha256": "1b66f8f108abb2111008f13d7e1fd5a9537abb5740f430ab9081a669e73f12a6",
+      "role": "executed exact-MOD Moss model",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/MOD_MossH70_Option05_BestBare_L10_S100_T500_Seed101_20260901/protocol.py": {
+      "sha256": "04c2c4822fbe13d4e6e36a929799ba3757afdcae520c717ebe73327ba1e5a986",
+      "role": "executed locked comparison protocol",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/MOD_MossH70_Option05_BestBare_L10_S100_T500_Seed101_20260901/run_moss_arm.py": {
+      "sha256": "c9134ef035b1890cb9868af92a2c037a2912a4f23091d1d3cb617f370d01758f",
+      "role": "executed full-batch Moss runner",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/MOD_MossH70_Option05_BestBare_L10_S100_T500_Seed101_20260901/PAPER_SCOPE.md": {
+      "sha256": "d424540e8635b8caf55821091b6df3879dbb3250affca57c1084f7236541e4e6",
+      "role": "paper equation and transfer boundary",
+      "verification": "recorded_at_launch"
+    }
+  },
+  "started_at": "2026-09-01T19:47:48.167145+08:00",
+  "python_version": "3.12.3",
+  "tensorflow_version": "2.17.1",
+  "cuda_visible_devices": "1",
+  "visible_gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "print_every": 10,
+  "interaction_count": 200
+}

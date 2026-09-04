@@ -1,0 +1,258 @@
+{
+  "experiment": "option05_main_candidate_tanh_residual_l10_h128_s100_t500_seed101_no_chunk_20260826",
+  "model": "option05_half_bias_main_candidate_tanh_residual",
+  "source_model_modified": false,
+  "isolated_change": {
+    "location": "main cell write from effective candidate preactivation",
+    "equations": {
+      "effective_candidate_logit": "z = candidate_logit + candidate_kan_scale * kan_logit",
+      "retained_candidate": "candidate = sigmoid(z)",
+      "added_residual": "cell += eta * input_gate * tanh(z)",
+      "retained_kan_write": "cell += kan_cell_write_scale * input_gate * tanh(kan_logit)"
+    },
+    "eta_shape": [],
+    "eta_initial_value": 0.0,
+    "trainable_parameters_added": 1,
+    "initial_function": "exact half-forget-bias parent",
+    "initial_sampling_distribution": "exact half-forget-bias parent",
+    "initial_common_parameter_gradients": "exact parent gradients because every new common-gradient term is proportional to eta",
+    "distinct_from_completed_arms": {
+      "tanh_replacement": "retains the full sigmoid candidate instead of replacing it",
+      "candidate_bias_minus_05": "does not change candidate bias or the initial function",
+      "signed_kan_cell_write": "uses effective candidate z rather than pure kan_logit"
+    },
+    "completed_arm_evidence": {
+      "whole_tanh_replacement_last_10": -0.5693940277099611,
+      "whole_tanh_replacement_parent_last_10": -0.5744965286254883,
+      "candidate_bias_minus_05_last_10": -0.6444348373413085,
+      "candidate_kan_scale_init_008_last_10": -0.6453627510070801,
+      "signed_kan_cell_write_last_10": -0.6071079177856444,
+      "signed_kan_cell_write_parent_last_10": -0.6064274368286133
+    },
+    "unchanged": [
+      "all parent tensors and initialized values",
+      "candidate_kan_scale and its zero initialization",
+      "kan_cell_write_scale and its zero initialization",
+      "0.12 probability-head initialization",
+      "+0.5 forget-bias initialization",
+      "all branch spatial recurrence and periodic paths",
+      "probability and phase heads",
+      "Hamiltonian optimizer and full-batch VMC estimator"
+    ],
+    "evidence_boundary": "LSTM, Moss, and recurrent-NQS sources support signed tanh candidate content, while primary TKAN deliberately uses a sigmoid candidate; no source prescribes this parallel zero-start sigmoid-plus-tanh residual",
+    "risk_boundary": "eta is unbounded and can make cell writes negative or larger than one; gradient clipping does not bound recurrent activations or eta"
+  },
+  "lattice_size": 10,
+  "num_spins": 100,
+  "num_bonds": 200,
+  "boundary_condition": "periodic",
+  "hamiltonian": "square_nearest_neighbour_af_heisenberg",
+  "j1": 1.0,
+  "j2": 0.0,
+  "units": 128,
+  "samples_per_step": 100,
+  "steps": 500,
+  "learning_rate": 0.0005,
+  "learning_rate_schedule": "constant",
+  "optimizer": "Adam",
+  "gradient_clip": [
+    -10.0,
+    10.0
+  ],
+  "seed": 101,
+  "local_energy_batching": "all_samples_all_bonds",
+  "connected_configurations_per_step": 20000,
+  "chunking": false,
+  "parameter_count": 60476,
+  "parent_parameter_count": 60475,
+  "moss_parameter_count": 60344,
+  "parameter_difference_vs_parent": 1,
+  "parameter_difference_vs_moss": 132,
+  "use_complex": true,
+  "apply_marshall_sign": false,
+  "h_symmetries_u1": false,
+  "l_symmetries_c4v": false,
+  "spin_parity": false,
+  "global_spin_flip_z2": false,
+  "evaluation_performed": false,
+  "primary_metric": "last_10_mean_energy_per_site",
+  "advance_gate": {
+    "beat_half_forget_bias_parent": -0.649488410949707,
+    "complete_stage1_beat_moss": -0.6533686981201171,
+    "direction": "lower_is_better"
+  },
+  "energy_row_semantics": "row k is sampled before optimizer update k; row 500 is after 499 updates",
+  "source_dependencies": {
+    "TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/model.py": {
+      "sha256": "62718326d926b8a4d0ac18d10d23f82313e4f7534ba7e8eacbbc1e6479d2c1e8",
+      "role": "unchanged parent autoregressive NQS",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/experimental_tkan.py": {
+      "sha256": "1493c6d06c0fca75d5f54ce052468661591540fb5263b6fe540f048bc2cf949c",
+      "role": "unchanged parent TKAN cell and five SineKAN branches",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ContextAwareKANBranches_L10_H128_S100_T500_Seed101_NoChunk_20260825/context_branch_model.py": {
+      "sha256": "8f461d26746e649963faecfe271cd6f1c58f6bb40aff349a905192f90568ae06",
+      "role": "unchanged causal hidden-to-branch context source",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_KANCandidateCoupling_L10_H128_S100_T500_Seed101_NoChunk_20260825/kan_candidate_model.py": {
+      "sha256": "9bc086ca42b051b309b55abcbbc2963457e7e59a3df228d795f808ad52b895e6",
+      "role": "unchanged scalar KAN-to-candidate source",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_KANCellWriteResidual_L10_H128_S100_T500_Seed101_NoChunk_20260825/cell_write_model.py": {
+      "sha256": "f4304d6b06ef203ab1d1574ca27d31ba0dc16e3b8d4124d64ada5c285034ef20",
+      "role": "unchanged scalar signed KAN cell-write source",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_DirectionalVerticalSpinBranches_L10_H128_S100_T500_Seed101_NoChunk_20260825/vertical_spin_branch_model.py": {
+      "sha256": "a9aebaa0fcbedb7308de17fa9c2c2ded274f14135541cae949b032be3380f5f8",
+      "role": "unchanged upper-spin branch source",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_RowTurnSpinReset_L10_H128_S100_T500_Seed101_NoChunk_20260826/row_turn_spin_model.py": {
+      "sha256": "1dd682c5c4c5f566377423fcdb3809975335fcb58492dc5912b746a8c9680312",
+      "role": "unchanged row-turn source",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_CausalPeriodicSpinPaths_L10_H128_S100_T500_Seed101_NoChunk_20260826/periodic_spin_models.py": {
+      "sha256": "bfe89e5ff63e71cc4505988b7f131460f7bc268425282181da6ef0566617de69",
+      "role": "unchanged periodic-spin source",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_VerticalWrapSpinHidden_L10_H128_S100_T500_Seed101_NoChunk_20260826/vertical_wrap_hidden_model.py": {
+      "sha256": "8e7d68a9aedba679b171e99f2f941d6f02fc3fb617e61d55ca51d16342415879",
+      "role": "unchanged half-bias recurrent and traversal parent",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ProbabilityHeadInitFine_L10_H128_S100_T500_Seed101_NoChunk_20260826/init_models.py": {
+      "sha256": "49a53b97840a3e9de6979f0d8d3dee60e30b8941f3ab9df1bf11104deb10c420",
+      "role": "unchanged 0.12 probability-head initialization source",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ForgetBiasInitHalf_L10_H128_S100_T500_Seed101_NoChunk_20260826/forget_bias_model.py": {
+      "sha256": "001c727c0dce711bc9710d4fd59c4676c7247ff289f15070293575d9ccc3d986",
+      "role": "unchanged half-forget-bias parent model",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ForgetBiasInitHalf_L10_H128_S100_T500_Seed101_NoChunk_20260826/protocol.py": {
+      "sha256": "5e790d2101a5a3b17db5c67192285476625f99d18dade11f3465c98fb98afa3a",
+      "role": "locked half-forget-bias parent protocol",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ForgetBiasInitHalf_L10_H128_S100_T500_Seed101_NoChunk_20260826/run_experiment.py": {
+      "sha256": "916561d3575b44b6122f4e64613d1a72828d35177205fc17c2c0a30bd60c0796",
+      "role": "locked half-forget-bias parent runner",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/physics.py": {
+      "sha256": "9d0ec0574343009f7d5b2b611c3260cebdf102ea903fe7dcfb174fa9aa9c560c",
+      "role": "unchanged full-batch Heisenberg local energy",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/train.py": {
+      "sha256": "8f132462fab4807f8d89840e9bcc0d6cc229d94492f6575ce7b96a549e9ad169",
+      "role": "unchanged full-batch VMC update",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ForgetBiasInitHalf_L10_H128_S100_T500_Seed101_NoChunk_20260826/results/option05_forget_bias_init_half_l10_h128_s100_t500_seed101_no_chunk_20260826/training.csv": {
+      "sha256": "d97117eb2ef70872a43e439980862cb86831a04a75bb7e5163607af0bbdde473",
+      "role": "locked half-forget-bias parent trajectory",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ForgetBiasInitHalf_L10_H128_S100_T500_Seed101_NoChunk_20260826/results/option05_forget_bias_init_half_l10_h128_s100_t500_seed101_no_chunk_20260826/result.json": {
+      "sha256": "ddaec04c4b43e5782dbfb56a54f725ded7fd53c5dbee00477885dff531f9a29f",
+      "role": "locked half-forget-bias parent result",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/MossSquareBaseline_L10_H70_S100_T200_Seed101_NoChunk/results/l10_h70_s100_t500_seed101_bare_no_marshall_20260825/result.json": {
+      "sha256": "18e977b3a4523ed9437478acb09eb116384d5f23187039c8e6ae32b30a5f7db5",
+      "role": "locked bare Moss comparison result",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_TanhCandidate_L10_H128_S100_T500_Seed101_NoChunk_20260825/results/option05_tanh_candidate_l10_h128_s100_t500_seed101_no_chunk_20260825/result.json": {
+      "sha256": "ec41b8f1ef6043fc5f65f8fdf2163e55a5f17e820671754e2c5cde3e1f734134",
+      "role": "locked failed whole-tanh replacement result",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_CandidateBiasInitMinus05_L10_H128_S100_T500_Seed101_NoChunk_20260826/results/option05_candidate_bias_init_minus05_l10_h128_s100_t500_seed101_no_chunk_20260826/result.json": {
+      "sha256": "9e836eaf4165dfeca7864eb1202c9b17e49c904b439bd72098fedda7c7a8e947",
+      "role": "locked failed candidate-bias result",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_MainCandidateTanhResidual_L10_H128_S100_T500_Seed101_NoChunk_20260826/main_candidate_residual_model.py": {
+      "sha256": "40313c9fd661ea37ae216156afa1ef4a937d22b477a9ac591c1f9638f53b921e",
+      "role": "executed signed main-candidate residual model",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/Option05_MainCandidateTanhResidual_L10_H128_S100_T500_Seed101_NoChunk_20260826/protocol.py": {
+      "sha256": "b281ff6e395f295e9047954363de60360bae1b936da9b09c1f75239ce9db13a8",
+      "role": "executed locked protocol",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/Option05_MainCandidateTanhResidual_L10_H128_S100_T500_Seed101_NoChunk_20260826/run_experiment.py": {
+      "sha256": "7cbba806ab62875fe3593d1c4e37ca23a98e2fa751e398cda442e76ea4c84c5e",
+      "role": "executed full-batch runner",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/Option05_MainCandidateTanhResidual_L10_H128_S100_T500_Seed101_NoChunk_20260826/LITERATURE_RATIONALE.md": {
+      "sha256": "028786f2202c890c1f3f47d15b4c71ceb63aad380799af9ed8b28b54d0459a97",
+      "role": "primary literature and evidence boundary",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/Option05_MainCandidateTanhResidual_L10_H128_S100_T500_Seed101_NoChunk_20260826/README.md": {
+      "sha256": "b2b310c82fdb5222680907da8b18fd4452690376347ff2f3b04107748cbf6598",
+      "role": "experiment handoff and locked launch command",
+      "verification": "recorded_at_launch"
+    }
+  },
+  "started_at": "2026-08-26T04:47:35.261929+08:00",
+  "python_version": "3.12.3",
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.14.0",
+  "cuda_visible_devices": "0",
+  "visible_gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "print_every": 10,
+  "initial_statistics": {
+    "input_bias_mean": 0.0,
+    "forget_bias_mean": 0.5,
+    "candidate_bias_mean": 0.0,
+    "candidate_kan_scale": 0.0,
+    "kan_cell_write_scale": 0.0,
+    "main_candidate_tanh_residual_scale": 0.0
+  },
+  "training_rows": 500,
+  "preflight_sample_shape": [
+    2,
+    100
+  ],
+  "first_energy_per_site": 0.49132713317871096,
+  "final_energy_per_site": -0.6449677276611329,
+  "best_energy_per_site": -0.6506782531738281,
+  "best_energy_step": 495,
+  "last_10_mean_energy_per_site": -0.6460950088500976,
+  "last_20_mean_energy_per_site": -0.6454235267639161,
+  "final_minus_first_energy_per_site": -1.1362948608398438,
+  "final_sampled_entropy_proxy_nats": 59.2963981628418,
+  "last_10_mean_sampled_entropy_proxy_nats": 59.7418773651123,
+  "training_seconds": 152.79483763873577,
+  "training_wall_seconds": 152.81333325710148,
+  "first_step_seconds": 5.576029273681343,
+  "post_trace_median_step_seconds": 0.2912469459697604,
+  "wall_seconds": 157.03363852994516,
+  "finished_at": "2026-08-26T04:50:12.295581+08:00",
+  "checkpoint": "results/option05_main_candidate_tanh_residual_l10_h128_s100_t500_seed101_no_chunk_20260826/checkpoint/model",
+  "final_main_candidate_tanh_residual_scale": 0.029198748990893364,
+  "final_candidate_kan_scale": 0.06547100096940994,
+  "final_kan_cell_write_scale": 0.10826984792947769,
+  "trainable_variable_devices": [
+    "/job:localhost/replica:0/task:0/device:GPU:0"
+  ],
+  "beat_half_forget_bias_parent": false,
+  "stage1_gate_beat_moss": false
+}

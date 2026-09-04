@@ -1,0 +1,71 @@
+{
+  "experiment": "sinekan_options_01_to_07_l10_h128_s100_t200_seed101",
+  "option_id": "option_02_wide_spline",
+  "option_number": 2,
+  "structural_config": {
+    "name": "spline_k5_a4_d8_shared_projection_initializer",
+    "units": 128,
+    "sub_kan_input_dim": 4,
+    "sub_kan_output_dim": 8,
+    "branch_specs": [
+      {
+        "kind": "spline",
+        "spline_order": 0
+      },
+      {
+        "kind": "spline",
+        "spline_order": 1
+      },
+      {
+        "kind": "spline",
+        "spline_order": 2
+      },
+      {
+        "kind": "spline",
+        "spline_order": 3
+      },
+      {
+        "kind": "spline",
+        "spline_order": 4
+      }
+    ],
+    "independent_projection_initializers": false,
+    "phase_head": "dense"
+  },
+  "lattice_size": 10,
+  "num_spins": 100,
+  "boundary_condition": "periodic",
+  "hamiltonian": "square_heisenberg",
+  "j1": 1.0,
+  "j2": 0.0,
+  "units": 128,
+  "samples_per_step": 100,
+  "steps": 200,
+  "learning_rate": 0.0005,
+  "optimizer": "Adam",
+  "seed": 101,
+  "energy_sample_chunk": 2,
+  "bond_chunk": 32,
+  "print_every": 1,
+  "parameter_count": 57388,
+  "evaluation_performed": false,
+  "source_dependencies": {
+    "parityAffect/model.py": {
+      "sha256": "61a75df391773184b4ab67d759cb10a74900c553f4d272ba6f234e4abacb3896",
+      "role": "recorded_original_parityaffect_model_interface"
+    },
+    "parityAffect/physics.py": {
+      "sha256": "951afdddc79e64f5e2639c2ccaa78582f241af50d46d01dd05491eec1f479683",
+      "role": "recorded_original_parityaffect_heisenberg_path"
+    },
+    "parityAffect/train.py": {
+      "sha256": "8e4b9d4ddbd95ce879c1eeaec8069f81a8adf984c81d90363aed07f3ea498e40",
+      "role": "recorded_original_parityaffect_vmc_path"
+    },
+    "TKAN/OriginalModel/tkan/tkan.py": {
+      "sha256": "91117202c836552eb6393f56e6c496d42b0ec492e1cc1c3770e642de47516316",
+      "role": "current_corrected_multibranch_tkan_dependency",
+      "provenance": "current corrected project source; no pristine-upstream claim"
+    }
+  }
+}

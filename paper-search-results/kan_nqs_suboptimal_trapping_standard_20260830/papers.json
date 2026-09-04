@@ -1,0 +1,2119 @@
+[
+  {
+    "paper_id": "10.21468/scipostphys.10.6.147",
+    "doi": "10.21468/scipostphys.10.6.147",
+    "arxiv_id": "2011.11214",
+    "openalex_id": "W3108729119",
+    "ss_paper_id": null,
+    "title": "Learning the ground state of a non-stoquastic quantum Hamiltonian in a rugged neural network landscape",
+    "abstract": "Strongly interacting quantum systems described by non-stoquastic Hamiltonians exhibit rich low-temperature physics. Yet, their study poses a formidable challenge, even for state-of-the-art numerical techniques. Here, we investigate systematically the performance of a class of universal variational wave-functions based on artificial neural networks, by considering the frustrated spin- 1/2 1 / 2 J_1-J_2 J 1 − J 2 Heisenberg model on the square lattice. Focusing on neural network architectures without physics-informed input, we argue in favor of using an ansatz consisting of two decoupled real-valued networks, one for the amplitude and the other for the phase of the variational wavefunction. By introducing concrete mitigation strategies against inherent numerical instabilities in the stochastic reconfiguration algorithm we obtain a variational energy comparable to that reported recently with neural networks that incorporate knowledge about the physical system. Through a detailed analysis of the individual components of the algorithm, we conclude that the rugged nature of the energy landscape constitutes the major obstacle in finding a satisfactory approximation to the ground state wavefunction, and prevents learning the correct sign structure. In particular, we show that in the present setup the neural network expressivity and Monte Carlo sampling are not primary limiting factors.",
+    "authors": [],
+    "year": 2021,
+    "venue": "SciPost Physics",
+    "type": "article",
+    "citation_count": 66,
+    "fwci": 5.8611,
+    "topics": [
+      {
+        "id": "T11804",
+        "name": "Quantum many-body systems",
+        "score": 0.9702000021934509
+      },
+      {
+        "id": "T11262",
+        "name": "Quantum Mechanics and Non-Hermitian Physics",
+        "score": 0.004900000058114529
+      },
+      {
+        "id": "T11948",
+        "name": "Machine Learning in Materials Science",
+        "score": 0.003599999938160181
+      }
+    ],
+    "keywords": [
+      "Ansatz",
+      "Artificial neural network",
+      "Hamiltonian (control theory)",
+      "Quantum",
+      "Ground state",
+      "Variational Monte Carlo",
+      "Monte Carlo method",
+      "Limiting"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.21468/scipostphys.10.6.147",
+    "rcs": 10,
+    "rcs_reasoning": "The defining direct study for this query: on square-lattice frustrated J1-J2, NQS runs become trapped in rugged-landscape saddles and fail to learn the correct sign structure, while expressivity and Monte Carlo noise are experimentally ruled out as primary bottlenecks.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex",
+      "crossref"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.48550/arxiv.2404.19756",
+    "doi": "10.48550/arxiv.2404.19756",
+    "arxiv_id": "2404.19756",
+    "openalex_id": "W4396821501",
+    "ss_paper_id": null,
+    "title": "KAN: Kolmogorov-Arnold Networks",
+    "abstract": "Inspired by the Kolmogorov-Arnold representation theorem, we propose Kolmogorov-Arnold Networks (KANs) as promising alternatives to Multi-Layer Perceptrons (MLPs). While MLPs have fixed activation functions on nodes (\"neurons\"), KANs have learnable activation functions on edges (\"weights\"). KANs have no linear weights at all -- every weight parameter is replaced by a univariate function parametrized as a spline. We show that this seemingly simple change makes KANs outperform MLPs in terms of accuracy and interpretability. For accuracy, much smaller KANs can achieve comparable or better accuracy than much larger MLPs in data fitting and PDE solving. Theoretically and empirically, KANs possess faster neural scaling laws than MLPs. For interpretability, KANs can be intuitively visualized and can easily interact with human users. Through two examples in mathematics and physics, KANs are shown to be useful collaborators helping scientists (re)discover mathematical and physical laws. In summary, KANs are promising alternatives for MLPs, opening opportunities for further improving today's deep learning models which rely heavily on MLPs.",
+    "authors": [],
+    "year": 2024,
+    "venue": "arXiv (Cornell University)",
+    "type": "preprint",
+    "citation_count": 528,
+    "fwci": null,
+    "topics": [
+      {
+        "id": "T12002",
+        "name": "Computability, Logic, AI Algorithms",
+        "score": 0.9117000102996826
+      },
+      {
+        "id": "T13062",
+        "name": "Cognitive Computing and Networks",
+        "score": 0.906000018119812
+      }
+    ],
+    "keywords": [
+      "Computer science"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.48550/arxiv.2404.19756",
+    "rcs": 9,
+    "rcs_reasoning": "The defining KAN paper also directly reports large-grid KANs becoming stuck in local minima and shows coarse-to-fine grid extension avoids this failure. Foundational and central evidence for the pure-KAN arm of the query.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.1103/4t7t-v19l",
+    "doi": "10.1103/4t7t-v19l",
+    "arxiv_id": null,
+    "openalex_id": "W4417268310",
+    "ss_paper_id": null,
+    "title": "Kolmogorov-Arnold Networks Meet Science",
+    "abstract": "A major challenge of AI plus science lies in its inherent incompatibility: Today’s AI is primarily based on connectionism, while science depends on symbolism. To bridge the two worlds, we propose a framework to seamlessly synergize Kolmogorov-Arnold networks (KANs) and science. The framework highlights KANs’ usage for three aspects of scientific discovery: identifying relevant features, revealing modular structures, and discovering symbolic formulas. The synergy is bidirectional: science to KAN (incorporating scientific knowledge into KANs), and KAN to science (extracting scientific insights from KANs). We highlight major new functionalities in : (1) MultKAN, KANs with multiplication nodes, (2) kanpiler, a KAN compiler that compiles symbolic formulas into KANs; (3) tree converter, convert KANs (or any neural networks) into tree graphs. Based on these tools, we demonstrate KANs’ capability to discover various types of physical laws, including conserved quantities, Lagrangians, symmetries, and constitutive laws.",
+    "authors": [],
+    "year": 2025,
+    "venue": "Physical Review X",
+    "type": "article",
+    "citation_count": 189,
+    "fwci": 46.6396,
+    "topics": [
+      {
+        "id": "T11948",
+        "name": "Machine Learning in Materials Science",
+        "score": 0.3176000118255615
+      },
+      {
+        "id": "T12002",
+        "name": "Computability, Logic, AI Algorithms",
+        "score": 0.12549999356269836
+      },
+      {
+        "id": "T11273",
+        "name": "Advanced Graph Neural Networks",
+        "score": 0.04560000076889992
+      }
+    ],
+    "keywords": [
+      "Bridge (graph theory)",
+      "Modular design",
+      "Compiler",
+      "Tree (set theory)",
+      "Scientific discovery"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.1103/4t7t-v19l",
+    "rcs": 9,
+    "rcs_reasoning": "Landmark KAN study with direct seed-dependent suboptimal solutions, a KAN trapped in a domain-wall solution, and a prior-initialized constitutive KAN remaining near a bad local minimum. Exceptionally close to the query's favored-state phenomenon.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex",
+      "crossref"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.1103/physrevresearch.2.033075",
+    "doi": "10.1103/physrevresearch.2.033075",
+    "arxiv_id": "2002.04613",
+    "openalex_id": "W3006530100",
+    "ss_paper_id": null,
+    "title": "Neural network wave functions and the sign problem",
+    "abstract": "This paper proposes a neural network architecture and learning protocol to solve the problem of convergence to ground states with a nontrivial sign structure. The authors apply their scheme to conventional antiferromagnets and show that, while it works well on those systems, it is unable to find ground states on frustrated magnets, finding instead low-energy states that exhibit the unfrustrated Marshall sign rule",
+    "authors": [],
+    "year": 2020,
+    "venue": "Physical Review Research",
+    "type": "article",
+    "citation_count": 86,
+    "fwci": 5.8116,
+    "topics": [
+      {
+        "id": "T11804",
+        "name": "Quantum many-body systems",
+        "score": 0.9708999991416931
+      },
+      {
+        "id": "T11948",
+        "name": "Machine Learning in Materials Science",
+        "score": 0.008500000461935997
+      },
+      {
+        "id": "T10037",
+        "name": "Physics of Superconductivity and Magnetism",
+        "score": 0.00559999980032444
+      }
+    ],
+    "keywords": [
+      "Sign (mathematics)",
+      "Artificial neural network",
+      "Convergence (economics)",
+      "Protocol (science)",
+      "Scheme (mathematics)",
+      "Sign function"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.1103/physrevresearch.2.033075",
+    "rcs": 9,
+    "rcs_reasoning": "Near-core square-lattice J1-J2 evidence that neural VMC preferentially finds low-energy states with simple Marshall-like signs rather than the frustrated ground-state sign structure, and can remain in these minima.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex",
+      "crossref"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.1103/3sxm-rwb2",
+    "doi": "10.1103/3sxm-rwb2",
+    "arxiv_id": null,
+    "openalex_id": "W7119538531",
+    "ss_paper_id": null,
+    "title": "Probing quantum spin systems with Kolmogorov-Arnold neural network quantum states",
+    "abstract": null,
+    "authors": [],
+    "year": 2026,
+    "venue": "Physical review. B./Physical review. B",
+    "type": "article",
+    "citation_count": 2,
+    "fwci": 15.6211,
+    "topics": [
+      {
+        "id": "T10020",
+        "name": "Quantum Information and Cryptography",
+        "score": 0.41110000014305115
+      },
+      {
+        "id": "T10682",
+        "name": "Quantum Computing Algorithms and Architecture",
+        "score": 0.38280001282691956
+      },
+      {
+        "id": "T11804",
+        "name": "Quantum many-body systems",
+        "score": 0.0560000017285347
+      }
+    ],
+    "keywords": [
+      "Quantum",
+      "Artificial neural network",
+      "Quantum system",
+      "Spin (aerodynamics)",
+      "Quantum state",
+      "Quantum network",
+      "Quantum computer",
+      "Quantum entanglement",
+      "Qubit"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.1103/3sxm-rwb2",
+    "rcs": 9,
+    "rcs_reasoning": "Journal version of the defining direct KAN-NQS study. Verified full text reports local-minimum trapping near Néel degeneracy and sign-structure failures, making it the closest published precedent for the observed symptom.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex",
+      "crossref"
+    ],
+    "discovery_path": null,
+    "is_oa": false
+  },
+  {
+    "paper_id": "10.1038/s41467-020-15402-w",
+    "doi": "10.1038/s41467-020-15402-w",
+    "arxiv_id": null,
+    "openalex_id": "W3102900200",
+    "ss_paper_id": null,
+    "title": "Generalization properties of neural network approximations to frustrated magnet ground states",
+    "abstract": "Neural quantum states (NQS) attract a lot of attention due to their potential to serve as a very expressive variational ansatz for quantum many-body systems. Here we study the main factors governing the applicability of NQS to frustrated magnets by training neural networks to approximate ground states of several moderately-sized Hamiltonians using the corresponding wave function structure on a small subset of the Hilbert space basis as training dataset. We notice that generalization quality, i.e. the ability to learn from a limited number of samples and correctly approximate the target state on the rest of the space, drops abruptly when frustration is increased. We also show that learning the sign structure is considerably more difficult than learning amplitudes. Finally, we conclude that the main issue to be addressed at this stage, in order to use the method of NQS for simulating realistic models, is that of generalization rather than expressibility.",
+    "authors": [],
+    "year": 2020,
+    "venue": "Nature Communications",
+    "type": "article",
+    "citation_count": 147,
+    "fwci": 12.2252,
+    "topics": [
+      {
+        "id": "T11804",
+        "name": "Quantum many-body systems",
+        "score": 0.9998000264167786
+      },
+      {
+        "id": "T11965",
+        "name": "Quantum, superfluid, helium dynamics",
+        "score": 0.9944000244140625
+      },
+      {
+        "id": "T11948",
+        "name": "Machine Learning in Materials Science",
+        "score": 0.9930999875068665
+      }
+    ],
+    "keywords": [
+      "Generalization",
+      "Ansatz",
+      "Hilbert space",
+      "Wave function",
+      "Computer science",
+      "Quantum",
+      "Ground state",
+      "Artificial neural network",
+      "Magnet",
+      "Quantum state"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.1038/s41467-020-15402-w",
+    "rcs": 8,
+    "rcs_reasoning": "Foundational evidence that frustrated-magnet NQS fail primarily through poor generalization of sign structure rather than inadequate expressibility. It directly explains why sampled training can converge poorly as frustration increases, though the experiments are supervised proxies rather than VMC trapping runs.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex",
+      "crossref"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.1103/physreve.111.055306",
+    "doi": "10.1103/physreve.111.055306",
+    "arxiv_id": null,
+    "openalex_id": "W4410595660",
+    "ss_paper_id": null,
+    "title": "Optimizing temperature distributions for training neural quantum states using parallel tempering",
+    "abstract": "Parametrized artificial neural networks (ANNs) can be very expressive ansatzes for variational algorithms, reaching state-of-the-art energies on many quantum many-body Hamiltonians. Nevertheless, the training of the ANN can be slow and stymied by the presence of local minima in the parameter landscape. One approach to mitigate this issue is to use parallel tempering methods, and in this work, we focus on the role played by the temperature distribution of the parallel tempering replicas. Using an adaptive method that adjusts the temperatures in order to equate the exchange probability between neighboring replicas, we show that this temperature optimization can significantly increase the success rate of the variational algorithm with negligible computational cost by eliminating bottlenecks in the replicas' random walk. We demonstrate this using two different neural networks, a restricted Boltzmann machine and a feedforward network, which we use to study a toy problem based on a permutation invariant Hamiltonian with a pernicious local minimum and the J_{1}-J_{2} model on a rectangular lattice.",
+    "authors": [],
+    "year": 2025,
+    "venue": "Physical review. E",
+    "type": "article",
+    "citation_count": 0,
+    "fwci": 0.0,
+    "topics": [
+      {
+        "id": "T11804",
+        "name": "Quantum many-body systems",
+        "score": 0.9995999932289124
+      },
+      {
+        "id": "T10682",
+        "name": "Quantum Computing Algorithms and Architecture",
+        "score": 0.9980999827384949
+      },
+      {
+        "id": "T10382",
+        "name": "Quantum and electron transport phenomena",
+        "score": 0.9973999857902527
+      }
+    ],
+    "keywords": [
+      "Training (meteorology)",
+      "Tempering",
+      "Quantum",
+      "Parallel tempering",
+      "Computer science",
+      "Artificial intelligence",
+      "Statistical physics",
+      "Materials science",
+      "Physics",
+      "Quantum mechanics"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.1103/physreve.111.055306",
+    "rcs": 8,
+    "rcs_reasoning": "Direct experimental study of NQS local-minimum trapping, including a deliberately pernicious minimum and a rectangular-lattice J1-J2 model. Adaptive parallel tempering increases success by removing bottlenecks in replica motion.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex",
+      "crossref"
+    ],
+    "discovery_path": null,
+    "is_oa": false
+  },
+  {
+    "paper_id": "10.48550/arxiv.2607.18865",
+    "doi": "10.48550/arxiv.2607.18865",
+    "arxiv_id": null,
+    "openalex_id": "W7170031663",
+    "ss_paper_id": null,
+    "title": "Enhanced Neural Quantum State via Annealed Gradient Descent",
+    "abstract": "Neural quantum states offer expressive representations of quantum many-body wave functions, yet their practical accuracy can be limited by stochastic optimization rather than representational capacity. Here we identify a finite-sample instability, termed subspace trapping, in which physically important configurations become strongly underestimated, remain absent from successive sampling batches and receive insufficient gradient feedback. This self-reinforcing loss of sampled support can confine optimization to an effective subspace and produce apparently stationary states above the true ground state energy. To address this problem, we introduce annealed gradient descent (AGD), a sampling-aware update with annealing factor that temporarily increases the relative contribution of sampled low-probability configurations while limiting the dominance of high-probability ones. We establish the connection between finite-sample support loss and effective subspace optimization, and then evaluate the method across molecular systems, one and two-dimensional $J_1$-$J_2$ models. Annealed gradient descent suppresses metastable trapping, preserves physically relevant configurations and enables compact neural quantum states to attain chemical accuracy and competitive state-of-the-art performance. These results establish AGD as a lightweight complement to expressive neural architectures, improved sampling strategies for scalable quantum many-body optimization.",
+    "authors": [],
+    "year": 2026,
+    "venue": "arXiv (Cornell University)",
+    "type": "preprint",
+    "citation_count": 0,
+    "fwci": null,
+    "topics": [
+      {
+        "id": "T11804",
+        "name": "Quantum many-body systems",
+        "score": 0.5633000135421753
+      },
+      {
+        "id": "T10682",
+        "name": "Quantum Computing Algorithms and Architecture",
+        "score": 0.23589999973773956
+      },
+      {
+        "id": "T10020",
+        "name": "Quantum Information and Cryptography",
+        "score": 0.06040000170469284
+      }
+    ],
+    "keywords": [
+      "Subspace topology",
+      "Gradient descent",
+      "Quantum",
+      "Stochastic gradient descent",
+      "Metastability",
+      "Limiting",
+      "Quantum state",
+      "Quantum annealing",
+      "Ground state"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.48550/arxiv.2607.18865",
+    "rcs": 8,
+    "rcs_reasoning": "Direct autoregressive recurrent-NQS evidence of finite-batch subspace trapping and collapse toward a Hartree-Fock-like state; annealed gradients recover diverse support and lower energies. Recent preprint, not yet peer reviewed.",
+    "rcs_flag": "recent_unindexed",
+    "sources": [
+      "openalex"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.48550/arxiv.2602.09988",
+    "doi": "10.48550/arxiv.2602.09988",
+    "arxiv_id": null,
+    "openalex_id": "W7128620934",
+    "ss_paper_id": null,
+    "title": "Empirical Stability Analysis of Kolmogorov-Arnold Networks in Hard-Constrained Recurrent Physics-Informed Discovery",
+    "abstract": "We investigate the integration of Kolmogorov-Arnold Networks (KANs) into hard-constrained recurrent physics-informed architectures (HRPINN) to evaluate the fidelity of learned residual manifolds in oscillatory systems. Motivated by the Kolmogorov-Arnold representation theorem and preliminary gray-box results, we hypothesized that KANs would enable efficient recovery of unknown terms compared to MLPs. Through initial sensitivity analysis on configuration sensitivity, parameter scale, and training paradigm, we found that while small KANs are competitive on univariate polynomial residuals (Duffing), they exhibit severe hyperparameter fragility, instability in deeper configurations, and consistent failure on multiplicative terms (Van der Pol), generally outperformed by standard MLPs. These empirical challenges highlight limitations of the additive inductive bias in the original KAN formulation for state coupling and provide preliminary empirical evidence of inductive bias limitations for future hybrid modeling.",
+    "authors": [],
+    "year": 2026,
+    "venue": "arXiv (Cornell University)",
+    "type": "preprint",
+    "citation_count": 0,
+    "fwci": null,
+    "topics": [
+      {
+        "id": "T11206",
+        "name": "Model Reduction and Neural Networks",
+        "score": 0.9559000134468079
+      },
+      {
+        "id": "T12611",
+        "name": "Neural Networks and Reservoir Computing",
+        "score": 0.012299999594688416
+      },
+      {
+        "id": "T11948",
+        "name": "Machine Learning in Materials Science",
+        "score": 0.0071000000461936
+      }
+    ],
+    "keywords": [
+      "Multiplicative function",
+      "Hyperparameter",
+      "Residual",
+      "Stability (learning theory)",
+      "Polynomial",
+      "Representation (politics)",
+      "Sensitivity (control systems)",
+      "Univariate"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.48550/arxiv.2602.09988",
+    "rcs": 8,
+    "rcs_reasoning": "Closest pure-KAN recurrent analogue: 100-seed experiments show recurrent B-spline KANs often collapse toward simpler additive or roughly linear residuals and become unstable when the target requires multiplicative coupling.",
+    "rcs_flag": "recent_unindexed",
+    "sources": [
+      "openalex"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.1016/j.cma.2024.117290",
+    "doi": "10.1016/j.cma.2024.117290",
+    "arxiv_id": null,
+    "openalex_id": "W4401697219",
+    "ss_paper_id": null,
+    "title": "A comprehensive and FAIR comparison between MLP and KAN representations for differential equations and operator networks",
+    "abstract": null,
+    "authors": [],
+    "year": 2024,
+    "venue": "Computer Methods in Applied Mechanics and Engineering",
+    "type": "article",
+    "citation_count": 168,
+    "fwci": 32.8501,
+    "topics": [
+      {
+        "id": "T11206",
+        "name": "Model Reduction and Neural Networks",
+        "score": 0.9912999868392944
+      },
+      {
+        "id": "T10320",
+        "name": "Neural Networks and Applications",
+        "score": 0.9796000123023987
+      },
+      {
+        "id": "T11195",
+        "name": "Simulation Techniques and Applications",
+        "score": 0.930400013923645
+      }
+    ],
+    "keywords": [
+      "Operator (biology)",
+      "Mathematics",
+      "Differential operator",
+      "Applied mathematics",
+      "Differential equation",
+      "Algebra over a field",
+      "Computer science",
+      "Mathematical analysis",
+      "Pure mathematics"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.1016/j.cma.2024.117290",
+    "rcs": 7,
+    "rcs_reasoning": "Direct comparative evidence: KAN variants diverge across seeds and at greater polynomial order or depth, with visualized loss-landscape pathologies and undefined regions. Highly relevant instability evidence, although not a particular favored-state example.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex",
+      "crossref"
+    ],
+    "discovery_path": null,
+    "is_oa": false
+  },
+  {
+    "paper_id": "10.1038/s41567-024-02566-1",
+    "doi": "10.1038/s41567-024-02566-1",
+    "arxiv_id": null,
+    "openalex_id": "W4400208140",
+    "ss_paper_id": null,
+    "title": "Empowering deep neural quantum states through efficient optimization",
+    "abstract": "Abstract Computing the ground state of interacting quantum matter is a long-standing challenge, especially for complex two-dimensional systems. Recent developments have highlighted the potential of neural quantum states to solve the quantum many-body problem by encoding the many-body wavefunction into artificial neural networks. However, this method has faced the critical limitation that existing optimization algorithms are not suitable for training modern large-scale deep network architectures. Here, we introduce a minimum-step stochastic-reconfiguration optimization algorithm, which allows us to train deep neural quantum states with up to 10 6 parameters. We demonstrate our method for paradigmatic frustrated spin-1/2 models on square and triangular lattices, for which our trained deep networks approach machine precision and yield improved variational energies compared to existing results. Equipped with our optimization algorithm, we find numerical evidence for gapless quantum-spin-liquid phases in the considered models, an open question to date. We present a method that captures the emergent complexity in quantum many-body problems through the expressive power of large-scale artificial neural networks.",
+    "authors": [],
+    "year": 2024,
+    "venue": "Nature Physics",
+    "type": "article",
+    "citation_count": 77,
+    "fwci": 16.726,
+    "topics": [
+      {
+        "id": "T11804",
+        "name": "Quantum many-body systems",
+        "score": 0.9997000098228455
+      },
+      {
+        "id": "T10382",
+        "name": "Quantum and electron transport phenomena",
+        "score": 0.9986000061035156
+      },
+      {
+        "id": "T10682",
+        "name": "Quantum Computing Algorithms and Architecture",
+        "score": 0.9976000189781189
+      }
+    ],
+    "keywords": [
+      "Physics",
+      "Quantum",
+      "Artificial neural network",
+      "Quantum state",
+      "Quantum mechanics",
+      "Statistical physics",
+      "Artificial intelligence",
+      "Computer science"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.1038/s41567-024-02566-1",
+    "rcs": 7,
+    "rcs_reasoning": "Directly addresses the optimization bottleneck of deep NQS on frustrated two-dimensional spin models and introduces minSR as a remedy. It is a strong source on optimizer limitations, although the abstract does not itself document a specific favored suboptimal state.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex",
+      "crossref"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.1103/physrevb.107.195115",
+    "doi": "10.1103/physrevb.107.195115",
+    "arxiv_id": null,
+    "openalex_id": "W4376117380",
+    "ss_paper_id": null,
+    "title": "Optimizing design choices for neural quantum states",
+    "abstract": "Neural quantum states are a new family of variational Ans\\\"atze for quantum-many body wave functions with advantageous properties in the notoriously challenging case of two spatial dimensions. Since their introduction, a wide variety of different network architectures have been employed to study paradigmatic models in quantum many-body physics with a particular focus on quantum spin models. Nonetheless, many questions remain about the effect that the choice of architecture has on the performance on a given task. In this work, we present a unified comparison of a selection of popular network architectures and symmetrization schemes employed for ground-state searches of prototypical spin Hamiltonians, namely, the two-dimensional transverse-field Ising model and the ${J}_{1}\\text{\\ensuremath{-}}{J}_{2}$ model. In the presence of a nontrivial sign structure of the ground states, we find that the details of symmetrization crucially influence the performance. We describe this effect in detail and discuss its consequences, especially for autoregressive models, as their direct sampling procedure is not compatible with the symmetrization procedure that we found to be optimal.",
+    "authors": [],
+    "year": 2023,
+    "venue": "Physical review. B./Physical review. B",
+    "type": "article",
+    "citation_count": 52,
+    "fwci": 7.3576,
+    "topics": [
+      {
+        "id": "T11804",
+        "name": "Quantum many-body systems",
+        "score": 1.0
+      },
+      {
+        "id": "T10682",
+        "name": "Quantum Computing Algorithms and Architecture",
+        "score": 0.9958000183105469
+      },
+      {
+        "id": "T12611",
+        "name": "Neural Networks and Reservoir Computing",
+        "score": 0.9944999814033508
+      }
+    ],
+    "keywords": [
+      "Symmetrization",
+      "Quantum",
+      "Ising model",
+      "Computer science",
+      "Artificial neural network",
+      "Variety (cybernetics)",
+      "Statistical physics",
+      "Physics",
+      "Theoretical computer science",
+      "Mathematics"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.1103/physrevb.107.195115",
+    "rcs": 7,
+    "rcs_reasoning": "A direct comparison of NQS architectures and symmetrization on 2D TFIM and J1-J2 ground-state searches. Its finding that sign structure and symmetrization choices crucially affect performance, especially for autoregressive models, is strong evidence for architecture/symmetry bias.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex",
+      "crossref"
+    ],
+    "discovery_path": null,
+    "is_oa": false
+  },
+  {
+    "paper_id": "10.1016/j.cma.2025.118089",
+    "doi": "10.1016/j.cma.2025.118089",
+    "arxiv_id": "2503.05617",
+    "openalex_id": "W4410840274",
+    "ss_paper_id": null,
+    "title": "Can KAN CANs? Input-convex Kolmogorov-Arnold Networks (KANs) as hyperelastic constitutive artificial neural networks (CANs)",
+    "abstract": "Traditional constitutive models rely on hand-crafted parametric forms with limited expressivity and generalizability, while neural network-based models can capture complex material behavior but often lack interpretability. To balance these trade-offs, we present monotonic Input-Convex Kolmogorov-Arnold Networks (ICKANs) for learning polyconvex hyperelastic constitutive laws. ICKANs leverage the Kolmogorov-Arnold representation, decomposing the model into compositions of trainable univariate spline-based activation functions for rich expressivity. We introduce trainable monotonic input-convex splines within the KAN architecture, ensuring physically admissible polyconvex models for isotropic compressible hyperelasticity. The resulting models are both compact and interpretable, enabling explicit extraction of analytical constitutive relationships through a monotonic input-convex symbolic regression technique. Through unsupervised training on full-field strain data and limited global force measurements, ICKANs accurately capture nonlinear stress–strain behavior across diverse strain states. Finite element simulations of unseen geometries with trained ICKAN hyperelastic constitutive models confirm the framework’s robustness and generalization capability.",
+    "authors": [],
+    "year": 2025,
+    "venue": "Computer Methods in Applied Mechanics and Engineering",
+    "type": "article",
+    "citation_count": 35,
+    "fwci": 10.4184,
+    "topics": [
+      {
+        "id": "T11366",
+        "name": "Elasticity and Material Modeling",
+        "score": 0.9995999932289124
+      },
+      {
+        "id": "T11206",
+        "name": "Model Reduction and Neural Networks",
+        "score": 0.9725000262260437
+      },
+      {
+        "id": "T10512",
+        "name": "Orthopaedic implants and arthroplasty",
+        "score": 0.9703999757766724
+      }
+    ],
+    "keywords": [
+      "Hyperelastic material",
+      "Artificial neural network",
+      "Constitutive equation",
+      "Mathematics",
+      "Regular polygon",
+      "Applied mathematics",
+      "Computer science",
+      "Artificial intelligence",
+      "Engineering",
+      "Structural engineering"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.1016/j.cma.2025.118089",
+    "rcs": 7,
+    "rcs_reasoning": "Direct non-NQS KAN application that trains multiple identical input-convex KANs from random initializations specifically to mitigate bad local minima, then retains the lowest-loss run.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex",
+      "crossref"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.48550/arxiv.1907.08186",
+    "doi": "10.48550/arxiv.1907.08186",
+    "arxiv_id": "1907.08186",
+    "openalex_id": "W3013763584",
+    "ss_paper_id": null,
+    "title": "Neural Quantum States of frustrated magnets: generalization and sign structure",
+    "abstract": "Neural quantum states (NQS) attract a lot of attention due to their potential to serve as a very expressive variational ansatz for quantum many-body systems. Here we study the main factors governing the applicability of NQS to frustrated magnets by training neural networks to approximate ground states of several moderately-sized Hamiltonians using the corresponding wavefunction structure on a small subset of the Hilbert space basis as training dataset. We notice that generalization quality, i.e. the ability to learn from a limited number of samples and correctly approximate the target state on the rest of the space, drops abruptly when frustration is increased. We also show that learning the sign structure is considerably more difficult than learning amplitudes. Finally, we conclude that the main issue to be addressed at this stage, in order to use the method of NQS for simulating realistic models, is that of generalization rather than expressibility.",
+    "authors": [],
+    "year": 2019,
+    "venue": "arXiv (Cornell University)",
+    "type": "preprint",
+    "citation_count": 19,
+    "fwci": null,
+    "topics": [
+      {
+        "id": "T11804",
+        "name": "Quantum many-body systems",
+        "score": 0.9998000264167786
+      },
+      {
+        "id": "T11965",
+        "name": "Quantum, superfluid, helium dynamics",
+        "score": 0.9966999888420105
+      },
+      {
+        "id": "T12611",
+        "name": "Neural Networks and Reservoir Computing",
+        "score": 0.9941999912261963
+      }
+    ],
+    "keywords": [
+      "Generalization",
+      "Ansatz",
+      "Wave function",
+      "Quantum",
+      "Hilbert space",
+      "Sign (mathematics)",
+      "Magnet",
+      "Quantum state",
+      "Space (punctuation)",
+      "Computer science"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.48550/arxiv.1907.08186",
+    "rcs": 7,
+    "rcs_reasoning": "Direct empirical evidence that NQS generalization deteriorates abruptly with frustration and that sign learning is harder than amplitude learning. It identifies a close failure mechanism, although it studies supervised wavefunction fitting rather than VMC trapping.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.1016/j.cma.2026.118761",
+    "doi": "10.1016/j.cma.2026.118761",
+    "arxiv_id": "2510.23501",
+    "openalex_id": "W7125244977",
+    "ss_paper_id": null,
+    "title": "Training deep physics-informed Kolmogorov–Arnold networks",
+    "abstract": "Since their introduction, Kolmogorov-Arnold Networks (KANs) have been successfully applied across several domains, with physics-informed machine learning (PIML) emerging as one of the areas where they have thrived. In the PIML setting, Chebyshev-based physics-informed KANs (cPIKANs) have become the standard due to their computational efficiency. However, like their multilayer perceptron-based counterparts, cPIKANs face significant challenges when scaled to depth, leading to training instabilities that limit their applicability to several PDE problems. To address this, we propose a basis-agnostic, Glorot-like initialization scheme that preserves activation variance and yields substantial improvements in stability and accuracy over the default initialization of cPIKANs. Inspired by the PirateNet architecture, we further introduce Residual-Gated Adaptive KANs (RGA KANs), designed to mitigate divergence in deep cPIKANs where initialization alone is not sufficient. Through empirical tests and information bottleneck analysis, we show that RGA KANs successfully traverse all training phases, unlike baseline cPIKANs, which stagnate in the diffusion phase in specific PDE settings. Evaluations on nine standard forward PDE benchmarks under a fixed training pipeline with adaptive components demonstrate that RGA KANs consistently outperform parameter-matched cPIKANs and PirateNets - often by several orders of magnitude - while remaining stable in settings where the others diverge.",
+    "authors": [],
+    "year": 2026,
+    "venue": "Computer Methods in Applied Mechanics and Engineering",
+    "type": "article",
+    "citation_count": 5,
+    "fwci": 26.9338,
+    "topics": [
+      {
+        "id": "T11206",
+        "name": "Model Reduction and Neural Networks",
+        "score": 0.6668999791145325
+      },
+      {
+        "id": "T11804",
+        "name": "Quantum many-body systems",
+        "score": 0.09809999912977219
+      },
+      {
+        "id": "T12611",
+        "name": "Neural Networks and Reservoir Computing",
+        "score": 0.06369999796152115
+      }
+    ],
+    "keywords": [
+      "Initialization",
+      "Bottleneck",
+      "Pipeline (software)",
+      "Traverse",
+      "Divergence (linguistics)",
+      "Stability (learning theory)",
+      "Training (meteorology)",
+      "Limit (mathematics)",
+      "Variance (accounting)"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.1016/j.cma.2026.118761",
+    "rcs": 7,
+    "rcs_reasoning": "Direct empirical evidence that deep cPIKAN baselines stagnate in a training phase or diverge, while initialization and residual-gated changes restore stability across nine PDE benchmarks. Highly relevant to KAN-side trapping, though not an NQS study.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex",
+      "crossref"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.1088/2632-2153/adcb88",
+    "doi": "10.1088/2632-2153/adcb88",
+    "arxiv_id": null,
+    "openalex_id": "W4409318485",
+    "ss_paper_id": null,
+    "title": "Retentive neural quantum states: efficient ansätze for ab initio quantum chemistry",
+    "abstract": "Abstract Neural-network quantum states (NQS) has emerged as a powerful application of quantum-inspired deep learning for variational Monte Carlo methods, offering a competitive alternative to existing techniques for identifying ground states of quantum problems. A significant advancement toward improving the practical scalability of NQS has been the incorporation of autoregressive models, most recently transformers, as variational ansätze. Transformers learn sequence information with greater expressiveness than recurrent models, but at the cost of increased time complexity with respect to sequence length. We explore the use of the retentive network (RetNet), a recurrent alternative to transformers, as an ansatz for solving electronic ground state problems in ab initio quantum chemistry. Unlike transformers, RetNets overcome this time complexity bottleneck by processing data in parallel during training, and recurrently during inference. We give a simple computational cost estimate of the RetNet and directly compare it with similar estimates for transformers, establishing a clear threshold ratio of problem-to-model size past which the RetNet’s time complexity outperforms that of the transformer. Though this efficiency comes at the expense of decreased expressiveness relative to the transformer, we overcome this gap through training strategies that leverage the autoregressive structure of the model—namely, variational neural annealing. Our findings support the RetNet as a means of improving the time complexity of NQS without sacrificing accuracy. We provide further evidence that the ablative improvements of neural annealing extend beyond the RetNet architecture, suggesting it would serve as an effective general training strategy for autoregressive NQS.",
+    "authors": [],
+    "year": 2025,
+    "venue": "Machine Learning Science and Technology",
+    "type": "article",
+    "citation_count": 3,
+    "fwci": 1.1048,
+    "topics": [
+      {
+        "id": "T12748",
+        "name": "Molecular spectroscopy and chirality",
+        "score": 0.9552000164985657
+      }
+    ],
+    "keywords": [
+      "Ab initio",
+      "Quantum",
+      "Quantum chemistry",
+      "Quantum chemical",
+      "Computational chemistry",
+      "Chemistry",
+      "Ab initio quantum chemistry methods",
+      "Quantum mechanics",
+      "Physics",
+      "Organic chemistry"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.1088/2632-2153/adcb88",
+    "rcs": 7,
+    "rcs_reasoning": "Direct autoregressive-NQS evidence that probability support can collapse to an overly small determinant subspace; entropy annealing helps avoid suboptimal local minima in quantum-chemistry ground-state searches.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex",
+      "crossref"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.48550/arxiv.2308.09664",
+    "doi": "10.48550/arxiv.2308.09664",
+    "arxiv_id": "2308.09664",
+    "openalex_id": "W4386044167",
+    "ss_paper_id": null,
+    "title": "Variational optimization of the amplitude of neural-network quantum many-body ground states",
+    "abstract": "Neural-network quantum states (NQSs), variationally optimized by combining traditional methods and deep learning techniques, is a new way to find quantum many-body ground states and gradually becomes a competitor of traditional variational methods. However, there are still some difficulties in the optimization of NQSs, such as local minima, slow convergence, and sign structure optimization. Here, we split a quantum many-body variational wave function into a multiplication of a real-valued amplitude neural network and a sign structure, and focus on the optimization of the amplitude network while keeping the sign structure fixed. The amplitude network is a convolutional neural network (CNN) with residual blocks, namely a ResNet. Our method is tested on three typical quantum many-body systems. The obtained ground state energies are lower than or comparable to those from traditional variational Monte Carlo (VMC) methods and density matrix renormalization group (DMRG). Surprisingly, for the frustrated Heisenberg $J_1$-$J_2$ model, our results are better than those of the complex-valued CNN in the literature, implying that the sign structure of the complex-valued NQS is difficult to be optimized. We will study the optimization of the sign structure of NQSs in the future.",
+    "authors": [],
+    "year": 2023,
+    "venue": "arXiv (Cornell University)",
+    "type": "preprint",
+    "citation_count": 2,
+    "fwci": null,
+    "topics": [
+      {
+        "id": "T11804",
+        "name": "Quantum many-body systems",
+        "score": 0.993399977684021
+      },
+      {
+        "id": "T10682",
+        "name": "Quantum Computing Algorithms and Architecture",
+        "score": 0.9697999954223633
+      },
+      {
+        "id": "T10382",
+        "name": "Quantum and electron transport phenomena",
+        "score": 0.9448000192642212
+      }
+    ],
+    "keywords": [
+      "Maxima and minima",
+      "Artificial neural network",
+      "Quantum",
+      "Sign (mathematics)",
+      "Convolutional neural network",
+      "Wave function",
+      "Computer science",
+      "Gradient descent",
+      "Amplitude",
+      "Ground state"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.48550/arxiv.2308.09664",
+    "rcs": 7,
+    "rcs_reasoning": "Direct NQS optimization evidence identifying local minima, slow convergence, and difficult sign learning; it demonstrates that fixing the sign while optimizing amplitude can outperform a complex CNN on frustrated J1-J2 systems.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.1103/physrevresearch.5.023101",
+    "doi": "10.1103/physrevresearch.5.023101",
+    "arxiv_id": null,
+    "openalex_id": "W4376610060",
+    "ss_paper_id": null,
+    "title": "Understanding and eliminating spurious modes in variational Monte Carlo using collective variables",
+    "abstract": "The use of neural network parametrizations to represent the ground state in variational Monte Carlo (VMC) calculations has generated intense interest in recent years. However, as we demonstrate in the context of the periodic Heisenberg spin chain, this approach can produce unreliable wave function approximations. One of the most obvious signs of failure is the occurrence of random, persistent spikes in the energy estimate during training. These energy spikes are caused by regions of configuration space that are over-represented by the wave function density, which are called ``spurious modes'' in the machine learning literature. After exploring these spurious modes in detail, we demonstrate that a collective-variable-based penalization yields a substantially more robust training procedure, preventing the formation of spurious modes and improving the accuracy of energy estimates. Because the penalization scheme is cheap to implement and is not specific to the particular model studied here, it can be extended to other applications of VMC where a reasonable choice of collective variable is available.",
+    "authors": [],
+    "year": 2023,
+    "venue": "Physical Review Research",
+    "type": "article",
+    "citation_count": 2,
+    "fwci": 0.2907,
+    "topics": [
+      {
+        "id": "T11804",
+        "name": "Quantum many-body systems",
+        "score": 0.9994000196456909
+      },
+      {
+        "id": "T11206",
+        "name": "Model Reduction and Neural Networks",
+        "score": 0.9977999925613403
+      },
+      {
+        "id": "T10591",
+        "name": "Theoretical and Computational Physics",
+        "score": 0.9975000023841858
+      }
+    ],
+    "keywords": [
+      "Spurious relationship",
+      "Monte Carlo method",
+      "Context (archaeology)",
+      "Statistical physics",
+      "Energy (signal processing)",
+      "Wave function",
+      "Variable (mathematics)",
+      "Artificial neural network",
+      "Function (biology)",
+      "Variational Monte Carlo"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.1103/physrevresearch.5.023101",
+    "rcs": 7,
+    "rcs_reasoning": "Direct NQS/VMC sampling pathology: poorly sampled spurious high-probability modes survive optimization and produce persistent failures, establishing a sampler-induced route to apparently converged suboptimal states.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex",
+      "crossref"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.48550/arxiv.2608.18065",
+    "doi": "10.48550/arxiv.2608.18065",
+    "arxiv_id": "2608.18065",
+    "openalex_id": "W7203750186",
+    "ss_paper_id": null,
+    "title": "Quantum Geometric Tensor Preconditioning for Stable Training of Recurrent Neural Quantum States",
+    "abstract": "Neural Quantum States (NQS) provide a powerful neural network-based variational framework for representing many-body wave functions and solving for ground states. Recurrent Neural Networks (RNNs) are particularly promising owing to their relatively low computational cost and their autoregressive property, which enables perfect sampling. Recently, RNNs have been reported to be unstable under curvature-based optimizers such as the minimum-step stochastic reconfiguration (minSR) method. In this paper, we address this perceived limitation and show that minSR can be stabilized through simple regularization techniques, enabling robust training of RNN-based NQS with only a few samples. Our approach outperforms the Adam optimizer on the one-dimensional transverse-field Ising model and the one-dimensional cluster state, and provides competitive results on the two-dimensional Heisenberg and $J_1-J_2$ models. This work offers a promising pathway for using modern optimization techniques with autoregressive NQS to address open questions in quantum simulation.",
+    "authors": [],
+    "year": 2026,
+    "venue": "arXiv (Cornell University)",
+    "type": "preprint",
+    "citation_count": 0,
+    "fwci": null,
+    "topics": [
+      {
+        "id": "T11804",
+        "name": "Quantum many-body systems",
+        "score": 0.9165999889373779
+      },
+      {
+        "id": "T10682",
+        "name": "Quantum Computing Algorithms and Architecture",
+        "score": 0.03579999879002571
+      },
+      {
+        "id": "T11948",
+        "name": "Machine Learning in Materials Science",
+        "score": 0.026200000196695328
+      }
+    ],
+    "keywords": [
+      "Recurrent neural network",
+      "Quantum",
+      "Ising model",
+      "Regularization (linguistics)",
+      "Artificial neural network",
+      "Autoregressive model",
+      "Quantum computer",
+      "Tensor (intrinsic definition)"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.48550/arxiv.2608.18065",
+    "rcs": 7,
+    "rcs_reasoning": "Highly relevant to recurrent autoregressive NQS: it directly reports minSR instability and demonstrates regularized stabilization on 2D Heisenberg and J1-J2 systems. It addresses training instability rather than a specific favored classical state.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.48550/arxiv.2608.12465",
+    "doi": "10.48550/arxiv.2608.12465",
+    "arxiv_id": "2608.12465",
+    "openalex_id": "W7203463293",
+    "ss_paper_id": null,
+    "title": "Superconductivity in the $t$-$t'$ Hubbard Model from Symmetry-Preserving Neural-Network Quantum States",
+    "abstract": "Despite its fundamental importance in the theory of strongly correlated electrons, the nature of the ground state of the two-dimensional doped Hubbard model remains intensely debated. Variational approaches provide a powerful route to this problem, but their conclusions can depend sensitively on the chosen wave-function parameterization, the mean-field initialization, or the pinning fields used to guide the optimization, as well as on boundary conditions. This can favor one type of symmetry breaking over another, making it difficult to distinguish the genuine interplay of intertwined or competing orders from biases induced by the variational parameterization. Here, we introduce the Symmetry-Preserving Backflow Pairing (SBP) ansatz, a neural-network wave function that respects translational symmetry by construction and thereby avoids these broken-symmetry minima. The SBP ansatz reaches state-of-the-art variational energies for the $t$-$t'$ Hubbard model on lattices up to $24\\times24$ with $504$ electrons, below those of competing pure stripe solutions. By extrapolating to the thermodynamic limit, we find robust evidence for $d$-wave superconducting order, resolving a long-standing question about the $1/8$-doped model at $t'/t=-0.2$ and $U/t=8.0$. Built on general principles of symmetry and locality, the SBP wave function provides a broadly applicable variational representation for challenging interacting fermionic systems.",
+    "authors": [],
+    "year": 2026,
+    "venue": "arXiv (Cornell University)",
+    "type": "preprint",
+    "citation_count": 0,
+    "fwci": null,
+    "topics": [
+      {
+        "id": "T11804",
+        "name": "Quantum many-body systems",
+        "score": 0.3797999918460846
+      },
+      {
+        "id": "T10037",
+        "name": "Physics of Superconductivity and Magnetism",
+        "score": 0.24860000610351562
+      },
+      {
+        "id": "T10657",
+        "name": "Topological Materials and Phenomena",
+        "score": 0.16030000150203705
+      }
+    ],
+    "keywords": [
+      "Hubbard model",
+      "Ansatz",
+      "Pairing",
+      "Superconductivity",
+      "Symmetry (geometry)",
+      "Wave function",
+      "Ground state",
+      "Translational symmetry",
+      "Function (biology)"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.48550/arxiv.2608.12465",
+    "rcs": 7,
+    "rcs_reasoning": "Direct evidence that wavefunction parameterization, mean-field initialization, and pinning fields can favor one broken-symmetry solution and create misleading variational minima. The symmetry-preserving ansatz is designed specifically to avoid those minima.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.48550/arxiv.2501.16371",
+    "doi": "10.48550/arxiv.2501.16371",
+    "arxiv_id": "2501.16371",
+    "openalex_id": "W4406935608",
+    "ss_paper_id": null,
+    "title": "Optimizing the Optimizer for Physics-Informed Neural Networks and Kolmogorov-Arnold Networks",
+    "abstract": "Physics-Informed Neural Networks (PINNs) have revolutionized the computation of PDE solutions by integrating partial differential equations (PDEs) into the neural network's training process as soft constraints, becoming an important component of the scientific machine learning (SciML) ecosystem. More recently, physics-informed Kolmogorv-Arnold networks (PIKANs) have also shown to be effective and comparable in accuracy with PINNs. In their current implementation, both PINNs and PIKANs are mainly optimized using first-order methods like Adam, as well as quasi-Newton methods such as BFGS and its low-memory variant, L-BFGS. However, these optimizers often struggle with highly non-linear and non-convex loss landscapes, leading to challenges such as slow convergence, local minima entrapment, and (non)degenerate saddle points. In this study, we investigate the performance of Self-Scaled BFGS (SSBFGS), Self-Scaled Broyden (SSBroyden) methods and other advanced quasi-Newton schemes, including BFGS and L-BFGS with different line search strategies. These methods dynamically rescale updates based on historical gradient information, thus enhancing training efficiency and accuracy. We systematically compare these optimizers using both PINNs and PIKANs on key challenging PDEs, including the Burgers, Allen-Cahn, Kuramoto-Sivashinsky, Ginzburg-Landau, and Stokes equations. Additionally, we evaluate the performance of SSBFGS and SSBroyden for Deep Operator Network (DeepONet) architectures, demonstrating their effectiveness for data-driven operator learning. Our findings provide state-of-the-art results with orders-of-magnitude accuracy improvements without the use of adaptive weights or any other enhancements typically employed in PINNs.",
+    "authors": [],
+    "year": 2025,
+    "venue": "arXiv (Cornell University)",
+    "type": "preprint",
+    "citation_count": 0,
+    "fwci": null,
+    "topics": [
+      {
+        "id": "T10320",
+        "name": "Neural Networks and Applications",
+        "score": 0.9832000136375427
+      },
+      {
+        "id": "T13650",
+        "name": "Computational Physics and Python Applications",
+        "score": 0.9722999930381775
+      }
+    ],
+    "keywords": [
+      "Artificial neural network",
+      "Statistical physics",
+      "Computer science",
+      "Cognitive science",
+      "Mathematical economics",
+      "Management science",
+      "Artificial intelligence",
+      "Theoretical physics",
+      "Physics",
+      "Psychology"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.48550/arxiv.2501.16371",
+    "rcs": 7,
+    "rcs_reasoning": "Direct pure-KAN evidence: PIKAN optimization is explicitly studied under nonconvex landscapes with slow convergence, local-minimum entrapment, and saddle points, with advanced quasi-Newton methods proposed as mitigation. It is PDE work, not NQS.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.48550/arxiv.2411.07144",
+    "doi": "10.48550/arxiv.2411.07144",
+    "arxiv_id": "2411.07144",
+    "openalex_id": "W4404402986",
+    "ss_paper_id": null,
+    "title": "Autoregressive neural quantum states of Fermi Hubbard models",
+    "abstract": "Neural quantum states (NQS) have emerged as a powerful ansatz for variational quantum Monte Carlo studies of strongly-correlated systems. Here, we apply recurrent neural networks (RNNs) and autoregressive transformer neural networks to the Fermi-Hubbard and the (non-Hermitian) Hatano-Nelson-Hubbard models in one and two dimensions. In both cases, we observe that the convergence of the RNN ansatz is challenged when increasing the interaction strength. We present a physically-motivated and easy-to-implement strategy for improving the optimization, namely, by ramping of the model parameters. Furthermore, we investigate the advantages and disadvantages of the autoregressive sampling property of both network architectures. For the Hatano-Nelson-Hubbard model, we identify convergence issues that stem from the autoregressive sampling scheme in combination with the non-Hermitian nature of the model. Our findings provide insights into the challenges of the NQS approach and make the first step towards exploring strongly-correlated electrons using this ansatz.",
+    "authors": [],
+    "year": 2024,
+    "venue": "arXiv (Cornell University)",
+    "type": "preprint",
+    "citation_count": 0,
+    "fwci": null,
+    "topics": [
+      {
+        "id": "T12611",
+        "name": "Neural Networks and Reservoir Computing",
+        "score": 0.8590999841690063
+      },
+      {
+        "id": "T10320",
+        "name": "Neural Networks and Applications",
+        "score": 0.8468000292778015
+      },
+      {
+        "id": "T11804",
+        "name": "Quantum many-body systems",
+        "score": 0.7741000056266785
+      }
+    ],
+    "keywords": [
+      "Hubbard model",
+      "Autoregressive model",
+      "Quantum",
+      "Physics",
+      "Statistical physics",
+      "Quantum mechanics",
+      "Mathematics",
+      "Econometrics",
+      "Superconductivity"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.48550/arxiv.2411.07144",
+    "rcs": 7,
+    "rcs_reasoning": "Direct autoregressive RNN/transformer NQS evidence that convergence worsens with interaction strength and that parameter ramping helps; it also isolates sampling-related convergence failures. Very relevant mechanistically, though it does not report a Néel preference.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.48550/arxiv.2512.07800",
+    "doi": "10.48550/arxiv.2512.07800",
+    "arxiv_id": null,
+    "openalex_id": "W7111194484",
+    "ss_paper_id": null,
+    "title": "Trapped Fermions Through Kolmogorov-Arnold Wavefunctions",
+    "abstract": "We investigate a variational Monte Carlo framework for trapped one-dimensional mixture of spin-$\\frac{1}{2}$ fermions using Kolmogorov-Arnold networks (KANs) to construct universal neural-network wavefunction ansätze. The method can, in principle, achieve arbitrary accuracy, limited only by the Monte Carlo sampling and was checked against exact results at sub-percent precision. For attractive interactions, it captures pairing effects, and in the impurity case it agrees with known results. We present a method of systematic transfer learning in the number of network parameters, allowing for efficient training for a target precision. We vastly increase the efficiency of the method by incorporating the short-distance behavior of the wavefunction into the ansätz without biasing the method.",
+    "authors": [],
+    "year": 2025,
+    "venue": "arXiv (Cornell University)",
+    "type": "preprint",
+    "citation_count": 0,
+    "fwci": null,
+    "topics": [
+      {
+        "id": "T11804",
+        "name": "Quantum many-body systems",
+        "score": 0.5242999792098999
+      },
+      {
+        "id": "T10037",
+        "name": "Physics of Superconductivity and Magnetism",
+        "score": 0.06610000133514404
+      },
+      {
+        "id": "T10425",
+        "name": "Cold Atom Physics and Bose-Einstein Condensates",
+        "score": 0.05079999938607216
+      }
+    ],
+    "keywords": [
+      "Wave function",
+      "Fermion",
+      "Monte Carlo method",
+      "Pairing",
+      "Quantum Monte Carlo",
+      "Sampling (signal processing)",
+      "Variational Monte Carlo",
+      "Function (biology)"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.48550/arxiv.2512.07800",
+    "rcs": 7,
+    "rcs_reasoning": "Direct KAN-VMC neural wavefunction counterevidence: the full text explicitly reports no observed ergodicity breakdown and no wavefunction trapped in a local energy minimum. Scope is one-dimensional trapped fermions, not lattice spins.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.1088/1361-648x/ac43ff",
+    "doi": "10.1088/1361-648x/ac43ff",
+    "arxiv_id": "2111.04243",
+    "openalex_id": "W3214333459",
+    "ss_paper_id": null,
+    "title": "Learning a compass spin model with neural network quantum states",
+    "abstract": "Neural network quantum states provide a novel representation of the many-body states of interacting quantum systems and open up a promising route to solve frustrated quantum spin models that evade other numerical approaches. Yet its capacity to describe complex magnetic orders with large unit cells has not been demonstrated, and its performance in a rugged energy landscape has been questioned. Here we apply restricted Boltzmann machines (RBMs) and stochastic gradient descent to seek the ground states of a compass spin model on the honeycomb lattice, which unifies the Kitaev model, Ising model and the quantum 120° model with a single tuning parameter. We report calculation results on the variational energy, order parameters and correlation functions. The phase diagram obtained is in good agreement with the predictions of tensor network ansatz, demonstrating the capacity of RBMs in learning the ground states of frustrated quantum spin Hamiltonians. The limitations of the calculation are discussed. A few strategies are outlined to address some of the challenges in machine learning frustrated quantum magnets.",
+    "authors": [],
+    "year": 2021,
+    "venue": "Journal of Physics Condensed Matter",
+    "type": "article",
+    "citation_count": 0,
+    "fwci": 0.0,
+    "topics": [
+      {
+        "id": "T11804",
+        "name": "Quantum many-body systems",
+        "score": 0.9275000095367432
+      },
+      {
+        "id": "T11682",
+        "name": "Advanced Condensed Matter Physics",
+        "score": 0.021199999377131462
+      },
+      {
+        "id": "T10037",
+        "name": "Physics of Superconductivity and Magnetism",
+        "score": 0.012900000438094139
+      }
+    ],
+    "keywords": [
+      "Ising model",
+      "Boltzmann machine",
+      "Quantum",
+      "Restricted Boltzmann machine",
+      "Spin (aerodynamics)",
+      "Quantum annealing",
+      "Tensor (intrinsic definition)",
+      "Spin network",
+      "Artificial neural network",
+      "Quantum network"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.1088/1361-648x/ac43ff",
+    "rcs": 7,
+    "rcs_reasoning": "Direct 2D spin-model NQS study reporting rapid local-minimum convergence and stalling, with simple Neel-ordered regimes much easier and more robust than competing spin-liquid or bond-ordered regimes.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex",
+      "crossref"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.1103/physrevb.100.125124",
+    "doi": "10.1103/physrevb.100.125124",
+    "arxiv_id": "1903.06713",
+    "openalex_id": "W2921586812",
+    "ss_paper_id": null,
+    "title": "Two-dimensional frustrated J1−J2 model studied with neural network quantum states",
+    "abstract": "The use of artificial neural networks to represent quantum wave functions has recently attracted interest as a way to solve complex many-body problems. The potential of these variational parametrizations has been supported by analytical and numerical evidence in controlled benchmarks. While approaching the end of the early research phase in this field, it becomes increasingly important to show how neural-network states perform for models and physical problems that constitute a clear open challenge for other many-body computational methods. In this paper, we start addressing this aspect, concentrating on a presently unsolved model describing two-dimensional frustrated magnets. Using a fully convolutional neural network model as a variational ans\\\"atz, we study the frustrated spin-1/$2{J}_{1}\\text{\\ensuremath{-}}{J}_{2}$ Heisenberg model on the square lattice. We demonstrate that the resulting predictions for both ground-state energies and properties are competitive with, and often improve upon, existing state-of-the-art methods. In a relatively small region in the parameter space, corresponding to the maximally frustrated regime, our ans\\\"atz exhibits comparatively good but not the best performance. The gap between the complexity of the models adopted here and those routinely adopted in deep-learning applications is, however, still substantial, such that further improvements in future generations of neural-network quantum states are likely to be expected.",
+    "authors": [],
+    "year": 2019,
+    "venue": "Physical review. B./Physical review. B",
+    "type": "article",
+    "citation_count": 252,
+    "fwci": 16.6168,
+    "topics": [
+      {
+        "id": "T11804",
+        "name": "Quantum many-body systems",
+        "score": 0.9993000030517578
+      },
+      {
+        "id": "T10025",
+        "name": "Black Holes and Theoretical Physics",
+        "score": 0.9969000220298767
+      },
+      {
+        "id": "T10224",
+        "name": "Quantum Chromodynamics and Particle Interactions",
+        "score": 0.9969000220298767
+      }
+    ],
+    "keywords": [
+      "Algorithm",
+      "Computer science"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.1103/physrevb.100.125124",
+    "rcs": 6,
+    "rcs_reasoning": "A foundational square-lattice J1-J2 NQS benchmark that reports a persistent performance gap in the maximally frustrated regime. It establishes suboptimal NQS performance there, but does not directly diagnose local-minimum or favored-state trapping.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex",
+      "crossref"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.1103/physrevb.108.054410",
+    "doi": "10.1103/physrevb.108.054410",
+    "arxiv_id": null,
+    "openalex_id": "W4385666680",
+    "ss_paper_id": null,
+    "title": "High-accuracy variational Monte Carlo for frustrated magnets with deep neural networks",
+    "abstract": "Establishing quantum spin liquid physics in microscopic models is a daunting task due to a variety of competing low-energy states, requiring sophisticated computational approaches to find the true ground state. Here, the authors present such a technique, based on neural networks with space-group symmetry, to obtain significantly improved ground-state wave functions of frustrated Heisenberg models. The authors also use this approach to find excited states and provide a blueprint for testing analytical predictions from spin-liquid theories.",
+    "authors": [],
+    "year": 2023,
+    "venue": "Physical review. B./Physical review. B",
+    "type": "article",
+    "citation_count": 61,
+    "fwci": 9.6238,
+    "topics": [
+      {
+        "id": "T11682",
+        "name": "Advanced Condensed Matter Physics",
+        "score": 1.0
+      },
+      {
+        "id": "T10037",
+        "name": "Physics of Superconductivity and Magnetism",
+        "score": 0.9991999864578247
+      },
+      {
+        "id": "T11804",
+        "name": "Quantum many-body systems",
+        "score": 0.9990000128746033
+      }
+    ],
+    "keywords": [
+      "Variational Monte Carlo",
+      "Statistical physics",
+      "Quantum Monte Carlo",
+      "Monte Carlo method",
+      "Ground state",
+      "Variety (cybernetics)",
+      "Artificial neural network",
+      "Symmetry (geometry)",
+      "Blueprint",
+      "Wave function"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.1103/physrevb.108.054410",
+    "rcs": 6,
+    "rcs_reasoning": "Directly treats competing low-energy states in square and triangular frustrated Heisenberg models with symmetry-aware deep NQS. It mainly demonstrates how architecture and symmetry can overcome earlier failures rather than documenting a specific trapping event.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex",
+      "crossref"
+    ],
+    "discovery_path": null,
+    "is_oa": false
+  },
+  {
+    "paper_id": "10.1038/s42005-024-01732-4",
+    "doi": "10.1038/s42005-024-01732-4",
+    "arxiv_id": null,
+    "openalex_id": "W4401264276",
+    "ss_paper_id": null,
+    "title": "A simple linear algebra identity to optimize large-scale neural network quantum states",
+    "abstract": "Abstract Neural-network architectures have been increasingly used to represent quantum many-body wave functions. These networks require a large number of variational parameters and are challenging to optimize using traditional methods, as gradient descent. Stochastic reconfiguration (SR) has been effective with a limited number of parameters, but becomes impractical beyond a few thousand parameters. Here, we leverage a simple linear algebra identity to show that SR can be employed even in the deep learning scenario. We demonstrate the effectiveness of our method by optimizing a Deep Transformer architecture with 3 × 105parameters, achieving state-of-the-art ground-state energy in theJ1–J2Heisenberg model atJ2/J1 = 0.5 on the 10 × 10 square lattice, a challenging benchmark in highly-frustrated magnetism. This work marks a significant step forward in the scalability and efficiency of SR for neural-network quantum states, making them a promising method to investigate unknown quantum phases of matter, where other methods struggle.",
+    "authors": [],
+    "year": 2024,
+    "venue": "Communications Physics",
+    "type": "article",
+    "citation_count": 57,
+    "fwci": 12.9274,
+    "topics": [
+      {
+        "id": "T10682",
+        "name": "Quantum Computing Algorithms and Architecture",
+        "score": 0.9984999895095825
+      },
+      {
+        "id": "T10320",
+        "name": "Neural Networks and Applications",
+        "score": 0.9969000220298767
+      },
+      {
+        "id": "T12611",
+        "name": "Neural Networks and Reservoir Computing",
+        "score": 0.9958999752998352
+      }
+    ],
+    "keywords": [
+      "Simple (philosophy)",
+      "Linear algebra",
+      "Artificial neural network",
+      "Scale (ratio)",
+      "Algebra over a field",
+      "Quantum",
+      "Identity (music)",
+      "Computer science",
+      "Mathematics",
+      "Pure mathematics"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.1038/s42005-024-01732-4",
+    "rcs": 6,
+    "rcs_reasoning": "Directly studies scalable stochastic-reconfiguration optimization of a deep Transformer NQS on the square-lattice J1-J2 model at maximal frustration. It addresses optimization difficulty but emphasizes a successful method rather than documenting trapping in a particular suboptimal state.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex",
+      "crossref"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.1109/access.2024.3504962",
+    "doi": "10.1109/access.2024.3504962",
+    "arxiv_id": "2407.17611",
+    "openalex_id": "W4404627985",
+    "ss_paper_id": null,
+    "title": "Adaptive Training of Grid-Dependent Physics-Informed Kolmogorov-Arnold Networks",
+    "abstract": "Physics-Informed Neural Networks (PINNs) have emerged as a robust framework for solving Partial Differential Equations (PDEs) by approximating their solutions via neural networks and imposing physics-based constraints on the loss function. Traditionally, Multilayer Perceptrons (MLPs) have been the neural network of choice, with significant progress made in optimizing their training. Recently, Kolmogorov-Arnold Networks (KANs) were introduced as a viable alternative, with the potential of offering better interpretability and efficiency while requiring fewer parameters. In this paper, we present a fast JAX-based implementation of grid-dependent Physics-Informed Kolmogorov-Arnold Networks (PIKANs) for solving PDEs, achieving up to 84 times faster training times than the original KAN implementation. We propose an adaptive training scheme for PIKANs, introducing an adaptive state transition technique to avoid loss function peaks between grid extensions, and a methodology for designing PIKANs with alternative basis functions. Through comparative experiments, we demonstrate that the adaptive features significantly enhance solution accuracy, decreasing the L2 error relative to the reference solution by up to 43.02%. For the studied forward PDE problems, our methodology approaches or surpasses the results obtained from architectures that utilize up to 8.5 times more parameters, highlighting the potential of adaptive, grid-dependent PIKANs as a superior alternative in scientific and engineering applications.",
+    "authors": [],
+    "year": 2024,
+    "venue": "IEEE Access",
+    "type": "article",
+    "citation_count": 52,
+    "fwci": 11.9795,
+    "topics": [
+      {
+        "id": "T10320",
+        "name": "Neural Networks and Applications",
+        "score": 0.9695000052452087
+      },
+      {
+        "id": "T12814",
+        "name": "Gaussian Processes and Bayesian Inference",
+        "score": 0.9362000226974487
+      },
+      {
+        "id": "T13650",
+        "name": "Computational Physics and Python Applications",
+        "score": 0.9161999821662903
+      }
+    ],
+    "keywords": [
+      "Computer science",
+      "Grid",
+      "Training (meteorology)",
+      "Artificial intelligence",
+      "Physics",
+      "Mathematics"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.1109/access.2024.3504962",
+    "rcs": 6,
+    "rcs_reasoning": "Directly isolates KAN training pathologies around spline-grid extensions and optimizer-state resets, then demonstrates a state-transition remedy. Strong instability evidence, though the failure is a loss spike rather than a proved local minimum.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex",
+      "crossref"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.1109/tit.2025.3588401",
+    "doi": "10.1109/tit.2025.3588401",
+    "arxiv_id": null,
+    "openalex_id": "W4412404316",
+    "ss_paper_id": null,
+    "title": "On the Convergence of (Stochastic) Gradient Descent for Kolmogorov–Arnold Networks",
+    "abstract": "Kolmogorov–Arnold Networks (KANs), a recently proposed neural network architecture, have gained significant attention in the deep learning community, due to their potential as a viable alternative to multi-layer perceptrons (MLPs) and their broad applicability to various scientific tasks. Empirical investigations demonstrate that KANs optimized via stochastic gradient descent (SGD) are capable of achieving near-zero training loss in various machine learning (e.g., regression, classification, and time series forecasting, etc.) and scientific tasks (e.g., solving partial differential equations). In this paper, we provide a theoretical explanation for the empirical success by conducting a rigorous convergence analysis of gradient descent (GD) and SGD for two-layer KANs in solving both regression and physics-informed tasks. For regression problems, we establish using the neural tangent kernel perspective that GD achieves global linear convergence of the objective function when the hidden dimension of KANs is sufficiently large. We further extend these results to SGD, demonstrating a similar global convergence in expectation. Additionally, we analyze the global convergence of GD and SGD for physics-informed KANs, which unveils additional challenges due to the more complex loss structure. This is the first work establishing the global convergence guarantees for GD and SGD applied to optimize KANs and physics-informed KANs.",
+    "authors": [],
+    "year": 2025,
+    "venue": "IEEE Transactions on Information Theory",
+    "type": "article",
+    "citation_count": 3,
+    "fwci": 6.1752,
+    "topics": [
+      {
+        "id": "T11022",
+        "name": "Spectral Theory in Mathematical Physics",
+        "score": 0.992900013923645
+      },
+      {
+        "id": "T11476",
+        "name": "Graph theory and applications",
+        "score": 0.9817000031471252
+      },
+      {
+        "id": "T10792",
+        "name": "Matrix Theory and Algorithms",
+        "score": 0.9739999771118164
+      }
+    ],
+    "keywords": [
+      "Convergence (economics)",
+      "Stochastic gradient descent",
+      "Gradient descent",
+      "Stochastic process",
+      "Computer science",
+      "Mathematics",
+      "Applied mathematics",
+      "Artificial neural network",
+      "Artificial intelligence",
+      "Statistics"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.1109/tit.2025.3588401",
+    "rcs": 6,
+    "rcs_reasoning": "Important counterevidence: proves global linear convergence for sufficiently wide two-layer KANs under restrictive tangent-kernel, smoothness, width, and step-size assumptions, showing trapping is not inevitable.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex",
+      "crossref"
+    ],
+    "discovery_path": null,
+    "is_oa": false
+  },
+  {
+    "paper_id": "10.1103/physrevb.104.104407",
+    "doi": "10.1103/physrevb.104.104407",
+    "arxiv_id": "2011.02986",
+    "openalex_id": "W3097111082",
+    "ss_paper_id": null,
+    "title": "Kinetic samplers for neural quantum states",
+    "abstract": "Neural quantum states are a recently introduced class of variational many-body wave functions that are very flexible in approximating diverse quantum states. Optimization of an NQS ansatz requires sampling from the corresponding probability distribution defined by squared wave function amplitude. For this purpose, we propose to use kinetic sampling protocols and demonstrate that in many important cases such methods lead to much smaller autocorrelation times than the Metropolis-Hastings sampling algorithm while still allowing to easily implement lattice symmetries (unlike autoregressive models). We also use uniform manifold approximation and projection algorithm to construct two-dimensional isometric embedding of Markov chains and show that kinetic sampling helps attain a more homogeneous and ergodic coverage of the Hilbert space basis.",
+    "authors": [],
+    "year": 2021,
+    "venue": "Physical review. B./Physical review. B",
+    "type": "article",
+    "citation_count": 1,
+    "fwci": 0.1278,
+    "topics": [
+      {
+        "id": "T11804",
+        "name": "Quantum many-body systems",
+        "score": 0.9988999962806702
+      },
+      {
+        "id": "T11177",
+        "name": "Spectroscopy and Quantum Chemical Studies",
+        "score": 0.9933000206947327
+      },
+      {
+        "id": "T10581",
+        "name": "Neural dynamics and brain function",
+        "score": 0.9923999905586243
+      }
+    ],
+    "keywords": [
+      "Ansatz",
+      "Mathematics",
+      "Hilbert space",
+      "Ergodic theory",
+      "Quantum",
+      "Embedding",
+      "Quantum state",
+      "Autocorrelation",
+      "Statistical physics",
+      "Wave function"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.1103/physrevb.104.104407",
+    "rcs": 6,
+    "rcs_reasoning": "Direct NQS sampling study showing that ordinary Metropolis-Hastings can have poor autocorrelation and Hilbert-space coverage, while kinetic samplers improve ergodicity. This supports a sampling-trap mechanism rather than parameter-space local minima specifically.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex",
+      "crossref"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.1145/3743128",
+    "doi": "10.1145/3743128",
+    "arxiv_id": null,
+    "openalex_id": "W4411095744",
+    "ss_paper_id": null,
+    "title": "A Survey on Kolmogorov-Arnold Network",
+    "abstract": "This review study explores the theoretical foundations, evolution, applications, and future potential of Kolmogorov–Arnold Networks (KAN), a neural network model inspired by the Kolmogorov–Arnold representation theorem. KANs set themselves apart from traditional neural networks by employing learnable, spline-parameterized functions rather than fixed activation functions, allowing for flexible and interpretable representations of high-dimensional functions. The review explores Kan’s architectural strengths, including adaptive edge-based activation functions that enhance parameter efficiency and scalability across varied applications such as time series forecasting, computational biomedicine, and graph learning. Key advancements including Temporal-KAN (T-KAN), FastKAN, and Partial Differential Equation (PDE) KAN illustrate KAN’s growing applicability in dynamic environments, significantly improving interpretability, computational efficiency, and adaptability for complex function approximation tasks. Moreover, the article discusses KANs integration with other architectures, such as convolutional, recurrent, and transformer-based models, showcasing its versatility in complementing established neural networks for tasks that require hybrid approaches. Despite its strengths, KAN faces computational challenges in high-dimensional and noisy data settings, sparking continued research into optimization strategies, regularization techniques, and hybrid models. This article highlights KANs expanding role in modern neural architectures and outlines future directions to enhance its computational efficiency, interpretability, and scalability in data-intensive applications.",
+    "authors": [
+      {
+        "name": "Shriyank Somvanshi",
+        "orcid": "https://orcid.org/0009-0008-3723-0607",
+        "affiliation": "Texas State University",
+        "country": "US",
+        "is_first": true,
+        "is_corresponding": false
+      },
+      {
+        "name": "Syed Aaqib Javed",
+        "orcid": "https://orcid.org/0000-0001-5866-035X",
+        "affiliation": "Texas State University",
+        "country": "US",
+        "is_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Md Monzurul Islam",
+        "orcid": "https://orcid.org/0009-0007-3670-6100",
+        "affiliation": "Texas State University",
+        "country": "US",
+        "is_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Diwas Pandit",
+        "orcid": "https://orcid.org/0009-0005-8481-2851",
+        "affiliation": "Texas State University",
+        "country": "US",
+        "is_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Subasish Das",
+        "orcid": "https://orcid.org/0000-0002-1671-2753",
+        "affiliation": "Texas State University",
+        "country": "US",
+        "is_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "year": 2025,
+    "venue": "ACM Computing Surveys",
+    "type": "article",
+    "citation_count": 147,
+    "fwci": 161.5299,
+    "topics": [
+      {
+        "id": "T10320",
+        "name": "Neural Networks and Applications",
+        "score": 0.9983000159263611
+      },
+      {
+        "id": "T13062",
+        "name": "Cognitive Computing and Networks",
+        "score": 0.9879999756813049
+      },
+      {
+        "id": "T12002",
+        "name": "Computability, Logic, AI Algorithms",
+        "score": 0.9825000166893005
+      }
+    ],
+    "keywords": [
+      "Computer science"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.1145/3743128",
+    "rcs": 5,
+    "rcs_reasoning": "Broad KAN survey covering optimization challenges and hybrid recurrent variants. Useful secondary context, but it is not primary controlled evidence of local-minimum or favored-state trapping.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.3389/frai.2024.1462952",
+    "doi": "10.3389/frai.2024.1462952",
+    "arxiv_id": null,
+    "openalex_id": "W4406406188",
+    "ss_paper_id": null,
+    "title": "SineKAN: Kolmogorov-Arnold Networks using sinusoidal activation functions",
+    "abstract": "Recent work has established an alternative to traditional multi-layer perceptron neural networks in the form of Kolmogorov-Arnold Networks (KAN). The general KAN framework uses learnable activation functions on the edges of the computational graph followed by summation on nodes. The learnable edge activation functions in the original implementation are basis spline functions (B-Spline). Here, we present a model in which learnable grids of B-Spline activation functions are replaced by grids of re-weighted sine functions (SineKAN). We evaluate numerical performance of our model on a benchmark vision task. We show that our model can perform better than or comparable to B-Spline KAN models and an alternative KAN implementation based on periodic cosine and sine functions representing a Fourier Series. Further, we show that SineKAN has numerical accuracy that could scale comparably to dense neural networks (DNNs). Compared to the two baseline KAN models, SineKAN achieves a substantial speed increase at all hidden layer sizes, batch sizes, and depths. Current advantage of DNNs due to hardware and software optimizations are discussed along with theoretical scaling. Additionally, properties of SineKAN compared to other KAN implementations and current limitations are also discussed.",
+    "authors": [
+      {
+        "name": "Eric A. F. Reinhardt",
+        "orcid": null,
+        "affiliation": "University of Alabama",
+        "country": "US",
+        "is_first": true,
+        "is_corresponding": true
+      },
+      {
+        "name": "Dinesh P. Ramakrishnan",
+        "orcid": null,
+        "affiliation": "University of Alabama",
+        "country": "US",
+        "is_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Sergei V Gleyzer",
+        "orcid": "https://orcid.org/0000-0002-6222-8102",
+        "affiliation": "University of Alabama",
+        "country": "US",
+        "is_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "year": 2025,
+    "venue": "Frontiers in Artificial Intelligence",
+    "type": "article",
+    "citation_count": 35,
+    "fwci": 39.3575,
+    "topics": [
+      {
+        "id": "T10320",
+        "name": "Neural Networks and Applications",
+        "score": 0.9994000196456909
+      },
+      {
+        "id": "T10036",
+        "name": "Advanced Neural Network Applications",
+        "score": 0.9948999881744385
+      },
+      {
+        "id": "T11307",
+        "name": "Domain Adaptation and Few-Shot Learning",
+        "score": 0.9948999881744385
+      }
+    ],
+    "keywords": [
+      "Sine",
+      "Trigonometric functions",
+      "Perceptron",
+      "Activation function",
+      "Computer science",
+      "Benchmark (surveying)",
+      "Algorithm",
+      "Spline (mechanical)",
+      "Scaling",
+      "Artificial neural network"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.3389/frai.2024.1462952",
+    "rcs": 5,
+    "rcs_reasoning": "Relevant KAN-variant stability study: identifies depth-related activation value collapse and strong initialization/hyperparameter sensitivity, but does not directly demonstrate convergence to a task-specific suboptimal state.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.1103/ybgv-35jm",
+    "doi": "10.1103/ybgv-35jm",
+    "arxiv_id": null,
+    "openalex_id": "W4415532050",
+    "ss_paper_id": null,
+    "title": "Design principles of deep translationally symmetric neural quantum states for frustrated magnets",
+    "abstract": "Deep neural-network quantum states have emerged as a leading method for studying the ground states of quantum magnets. Successful architectures exploit translational symmetry, but the root of their effectiveness and differences between architectures remain unclear. Here, we apply the ConvNext architecture, designed to incorporate elements of transformers into convolutional networks, to quantum many-body ground states. We find that it is remarkably similar to the factored vision transformer, which has been employed successfully for several frustrated spin systems, allowing us to relate this architecture to more conventional convolutional networks. Through a series of numerical experiments, we design the ConvNext to achieve greatest performance at lowest computational cost, and then apply this network to the Shastry-Sutherland and J 1 − J 2 models, obtaining variational energies comparable to the state of the art, providing a blueprint for network design choices of translationally symmetric architectures to tackle challenging ground-state problems in frustrated magnetism.",
+    "authors": [
+      {
+        "name": "Rajah P. Nutakki",
+        "orcid": "https://orcid.org/0000-0002-6900-2480",
+        "affiliation": "Centre National de la Recherche Scientifique",
+        "country": "FR",
+        "is_first": true,
+        "is_corresponding": false
+      },
+      {
+        "name": "Ahmedeo Shokry",
+        "orcid": null,
+        "affiliation": "Centre National de la Recherche Scientifique",
+        "country": "FR",
+        "is_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Filippo Vicentini",
+        "orcid": "https://orcid.org/0000-0003-3333-3648",
+        "affiliation": "Centre National de la Recherche Scientifique",
+        "country": "FR",
+        "is_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "year": 2025,
+    "venue": "Physical Review Research",
+    "type": "article",
+    "citation_count": 2,
+    "fwci": 1.148,
+    "topics": [
+      {
+        "id": "T10037",
+        "name": "Physics of Superconductivity and Magnetism",
+        "score": 0.9991999864578247
+      },
+      {
+        "id": "T11804",
+        "name": "Quantum many-body systems",
+        "score": 0.9983999729156494
+      },
+      {
+        "id": "T10382",
+        "name": "Quantum and electron transport phenomena",
+        "score": 0.9975000023841858
+      }
+    ],
+    "keywords": [
+      "Quantum",
+      "Ground state",
+      "Design elements and principles",
+      "Blueprint",
+      "Quantum state",
+      "Quantum computer",
+      "Convolutional neural network",
+      "Magnet"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.1103/ybgv-35jm",
+    "rcs": 5,
+    "rcs_reasoning": "Relevant frustrated-magnet NQS architecture study emphasizing translational symmetry, but the abstract reports successful design and competitive energies rather than suboptimal-state preference or trapping.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.48550/arxiv.2608.21291",
+    "doi": "10.48550/arxiv.2608.21291",
+    "arxiv_id": "2608.21291",
+    "openalex_id": "W7204101142",
+    "ss_paper_id": null,
+    "title": "Neural quantum states in condensed matter: advances, best practices, and prospects",
+    "abstract": "Neural quantum states provide flexible variational representations of quantum many-body wave functions by combining neural-network parametrizations with Monte Carlo sampling. In this perspective, we review recent advances in their application to condensed-matter systems, focusing on frustrated quantum magnets, interacting lattice fermions, and non-equilibrium dynamics. We discuss the architectures, symmetry constraints, optimization methods, and sampling strategies underlying state-of-the-art calculations, and summarize practical guidelines for reliable simulations. We also examine the principal remaining challenges, including learning non-trivial sign and phase structures, controlling variational bias, enforcing physical symmetries, scaling optimization to large networks, and achieving stable real-time evolution. Finally, we outline promising directions in which neural quantum states may extend the reach of classical simulations of strongly correlated quantum matter.",
+    "authors": [
+      {
+        "name": "Jonas B. Rigo",
+        "orcid": "https://orcid.org/0000-0003-3906-7985",
+        "affiliation": null,
+        "country": null,
+        "is_first": true,
+        "is_corresponding": false
+      },
+      {
+        "name": "Björn J. Wurst",
+        "orcid": null,
+        "affiliation": null,
+        "country": null,
+        "is_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Rajah Nutakki",
+        "orcid": null,
+        "affiliation": null,
+        "country": null,
+        "is_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Markus Schmitt",
+        "orcid": null,
+        "affiliation": null,
+        "country": null,
+        "is_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Dante Kennes",
+        "orcid": null,
+        "affiliation": null,
+        "country": null,
+        "is_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "year": 2026,
+    "venue": "arXiv (Cornell University)",
+    "type": "preprint",
+    "citation_count": 0,
+    "fwci": null,
+    "topics": [
+      {
+        "id": "T11804",
+        "name": "Quantum many-body systems",
+        "score": 0.9775000214576721
+      },
+      {
+        "id": "T11948",
+        "name": "Machine Learning in Materials Science",
+        "score": 0.008700000122189522
+      },
+      {
+        "id": "T10657",
+        "name": "Topological Materials and Phenomena",
+        "score": 0.0027000000700354576
+      }
+    ],
+    "keywords": [
+      "Quantum",
+      "Scaling",
+      "Quantum state",
+      "Quantum Monte Carlo",
+      "Principal (computer security)",
+      "Wave function",
+      "Lattice (music)",
+      "Symmetry (geometry)"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.48550/arxiv.2608.21291",
+    "rcs": 5,
+    "rcs_reasoning": "A timely NQS perspective covering variational bias, sign/phase learning, symmetry, optimization, and sampling. It is useful synthesis, but the abstract does not present direct experiments on suboptimal-state trapping.",
+    "rcs_flag": "recent_unindexed",
+    "sources": [
+      "openalex"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.1038/s41598-026-52365-2",
+    "doi": "10.1038/s41598-026-52365-2",
+    "arxiv_id": null,
+    "openalex_id": "W7161033763",
+    "ss_paper_id": null,
+    "title": "KANs for deuteron wave function approximation with simplified chiral EFT",
+    "abstract": "This study introduces Kolmogorov-Arnold Networks (KANs) as an innovative framework for variational Monte Carlo (VMC) calculations of the deuteron ground state, serving as a proof of concept toward computationally demanding larger nuclear systems, using a leading-order Chiral Effective Field Theory (EFT) potential. KANs leverage trainable spline activations to provide superior flexibility in approximating short-range cusps and enhanced smoothness in high-order derivatives, directly addressing key challenges in quantum wave function representation. We employ VMC with the Adam optimizer to sample the KAN-parameterized wave function and compute energy and spatial observables. The optimized results yield a binding energy of \\(\\:E=-2.2246\\pm\\:0.0012\\) MeV, a mean radius of \\(\\:\\langle r \\rangle=1.96\\pm\\:0.03\\) fm, and a root-mean-square radius of \\(\\:\\langle {r}^{2}{ \\rangle}^{1/2}=2.14\\pm\\:0.04\\) fm, showing excellent agreement with reference Hulthen and GFMC calculations (relative energy deviation < 0.2%). Crucially, a direct performance comparison reveals that the KAN-based model converges ~ 10x faster in wall-clock time and captures the short-range cusp behavior more accurately and stably than a comparable multilayer perceptron (MLP), eliminating the need for ad hoc cusp-correction terms. These results confirm KAN’s capability to accurately model the non-trivial short-range dynamics of nuclear interactions. As a proof of concept for systems where computational cost becomes a genuine bottleneck, this work establishes KAN-VMC as a highly promising, scalable approach for future ab initio studies of larger nuclear systems, such as 4 He, and for extensions to higher chiral orders (NLO/NNLO).",
+    "authors": [
+      {
+        "name": "H. Khalili",
+        "orcid": "https://orcid.org/0000-0002-2839-4158",
+        "affiliation": "Arak University",
+        "country": "IR",
+        "is_first": true,
+        "is_corresponding": true
+      },
+      {
+        "name": "Ali Shabani",
+        "orcid": null,
+        "affiliation": "Arak University",
+        "country": "IR",
+        "is_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Mahdi Azad Marzabadi",
+        "orcid": null,
+        "affiliation": "Arak University",
+        "country": "IR",
+        "is_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Mahdi Khalili",
+        "orcid": null,
+        "affiliation": "University of Houston",
+        "country": "US",
+        "is_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "year": 2026,
+    "venue": "Scientific Reports",
+    "type": "article",
+    "citation_count": 0,
+    "fwci": 0.0,
+    "topics": [
+      {
+        "id": "T10224",
+        "name": "Quantum Chromodynamics and Particle Interactions",
+        "score": 0.6460000276565552
+      },
+      {
+        "id": "T10093",
+        "name": "Nuclear physics research studies",
+        "score": 0.18880000710487366
+      },
+      {
+        "id": "T10048",
+        "name": "Particle physics theoretical and experimental studies",
+        "score": 0.033900000154972076
+      }
+    ],
+    "keywords": [
+      "Wave function",
+      "Deuterium",
+      "Function (biology)",
+      "Structure function"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.1038/s41598-026-52365-2",
+    "rcs": 5,
+    "rcs_reasoning": "A direct KAN-VMC wavefunction application, but it reports smooth, stable, faster convergence and no suboptimal-state trapping. It is valuable counterevidence, though only for a simplified two-body deuteron problem.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex"
+    ],
+    "discovery_path": null,
+    "is_oa": true
+  },
+  {
+    "paper_id": "10.1103/zj4l-h6nv",
+    "doi": "10.1103/zj4l-h6nv",
+    "arxiv_id": null,
+    "openalex_id": "W4416685869",
+    "ss_paper_id": null,
+    "title": "Kolmogorov-Arnold wavefunctions",
+    "abstract": "This work investigates Kolmogorov-Arnold network-based (KAN) wave-function Ans\\\"atz as viable representations for quantum Monte Carlo simulations. Through systematic analysis of one-dimensional model systems, we evaluate their computational efficiency and representational power against established methods. Our numerical experiments suggest some efficient training methods and we explore how the computational cost scales with desired precision, particle number, and system parameters. Roughly speaking, KANs seem to be 10 times cheaper computationally than other neural-network-based Ans\\\"atz. We also introduce a novel approach for handling strong short-range potentials---a persistent challenge for many numerical techniques---which generalizes efficiently to higher-dimensional, physically relevant systems with short-ranged strong potentials common in atomic and nuclear physics.",
+    "authors": [
+      {
+        "name": "Paulo F. Bedaque",
+        "orcid": "https://orcid.org/0000-0001-5210-9997",
+        "affiliation": "University of Maryland, College Park",
+        "country": "US",
+        "is_first": true,
+        "is_corresponding": true
+      },
+      {
+        "name": "Jacob Cigliano",
+        "orcid": "https://orcid.org/0009-0004-0889-1271",
+        "affiliation": "University of Maryland, College Park",
+        "country": "US",
+        "is_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Hersh Kumar",
+        "orcid": "https://orcid.org/0000-0002-0660-3107",
+        "affiliation": "University of Maryland, College Park",
+        "country": "US",
+        "is_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Srijit Paul",
+        "orcid": "https://orcid.org/0000-0001-8951-7898",
+        "affiliation": "University of Maryland, College Park",
+        "country": "US",
+        "is_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Suryansh Rajawat",
+        "orcid": null,
+        "affiliation": "University of Maryland, College Park",
+        "country": "US",
+        "is_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "year": 2025,
+    "venue": "Physical Review C",
+    "type": "article",
+    "citation_count": 0,
+    "fwci": 0.0,
+    "topics": [
+      {
+        "id": "T11804",
+        "name": "Quantum many-body systems",
+        "score": 0.3027999997138977
+      },
+      {
+        "id": "T10682",
+        "name": "Quantum Computing Algorithms and Architecture",
+        "score": 0.19179999828338623
+      },
+      {
+        "id": "T11948",
+        "name": "Machine Learning in Materials Science",
+        "score": 0.06270000338554382
+      }
+    ],
+    "keywords": [
+      "Wave function",
+      "Work (physics)",
+      "Quantum Monte Carlo",
+      "Quantum",
+      "Monte Carlo method",
+      "Power (physics)"
+    ],
+    "tldr": null,
+    "influential_citation_count": null,
+    "doi_url": "https://doi.org/10.1103/zj4l-h6nv",
+    "rcs": 5,
+    "rcs_reasoning": "A direct spline-KAN variational Monte Carlo wavefunction paper, but it reports efficient convergence and staged training rather than favored-state trapping. It is related intersection evidence without the target failure mode.",
+    "rcs_flag": null,
+    "sources": [
+      "openalex"
+    ],
+    "discovery_path": null,
+    "is_oa": false
+  }
+]

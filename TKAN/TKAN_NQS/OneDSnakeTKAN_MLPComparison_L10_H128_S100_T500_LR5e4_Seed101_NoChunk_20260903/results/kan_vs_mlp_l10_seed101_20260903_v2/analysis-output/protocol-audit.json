@@ -1,0 +1,53 @@
+{
+  "matched_protocol_fields": [
+    "lattice_size",
+    "num_spins",
+    "boundary_condition",
+    "hamiltonian",
+    "j",
+    "num_bonds",
+    "units",
+    "sub_kan_input_dim",
+    "sub_kan_output_dim",
+    "tkan_branches",
+    "samples_per_step",
+    "steps",
+    "learning_rate",
+    "learning_rate_schedule",
+    "optimizer",
+    "training_diagonal_weight",
+    "training_off_diagonal_weight",
+    "gradient_clip",
+    "probability_clipping",
+    "chunking",
+    "fallback",
+    "seed",
+    "use_complex",
+    "apply_marshall_sign",
+    "h_symmetries_u1",
+    "l_symmetries_c4v",
+    "spin_parity",
+    "local_energy_batching",
+    "evaluation_samples",
+    "evaluation_seed",
+    "evaluation_batching",
+    "parameter_count"
+  ],
+  "protocol_mismatches": {},
+  "trainable_parameters_per_arm": [
+    51250,
+    51250
+  ],
+  "branch_trainables_per_arm": [
+    34,
+    34
+  ],
+  "shared_tensor_groups": 12,
+  "chunking": false,
+  "fallback": false,
+  "gradient_clip": null,
+  "probability_clipping": false,
+  "training_rows_per_arm": 500,
+  "fresh_evaluation_samples_per_arm": 2000,
+  "inferential_statistics_performed": false
+}

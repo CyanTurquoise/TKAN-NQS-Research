@@ -1,0 +1,133 @@
+{
+  "experiment": "original_moss_periodic_l10_h69_s100_t500_lr5e4_seed101_gpu_20260829",
+  "model": "Moss/Square periodic_cMDRNNWavefunction with MDPeriodic",
+  "source_model_modified": false,
+  "source_copy_runtime_compatibility": "TF_USE_LEGACY_KERAS=1; no source patch",
+  "lattice_size_x": 10,
+  "lattice_size_y": 10,
+  "num_spins": 100,
+  "boundary_condition": "periodic",
+  "hamiltonian": "nearest-neighbour square AF Heisenberg",
+  "coupling_j": 1.0,
+  "num_bonds": 200,
+  "rnn_cell": "MDPeriodic",
+  "hidden_units": 69,
+  "samples_per_step": 100,
+  "steps": 500,
+  "learning_rate": 0.0005,
+  "learning_rate_schedule": "constant",
+  "optimizer": "Adam",
+  "gradient_clip": [
+    -10.0,
+    10.0
+  ],
+  "seed_count": 1,
+  "seed": 101,
+  "parameter_formula": "12*H^2 + 22*H + 4",
+  "expected_parameter_count": 58654,
+  "use_complex": true,
+  "apply_marshall_sign": false,
+  "h_symmetries_u1": false,
+  "l_symmetries_c4v": false,
+  "spin_parity": false,
+  "annealing": false,
+  "temperature": 0.0,
+  "probability_clip": [
+    1e-10,
+    1.0
+  ],
+  "local_energy_batching": "all 100 samples by all 200 bonds",
+  "connected_configurations_per_step": 20000,
+  "energy_row_semantics": "row k is the local-energy sample used by optimizer update k; the final checkpoint is after update 500",
+  "independent_post_checkpoint_evaluation": false,
+  "source_dependencies": {
+    "RNN.py": {
+      "sha256": "e0c9d9948808dca5db7265d387ec1836a01c937ff1bbad76f38fc9bdf51ae65f",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/RNN.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/OriginalPeriodic_L10_H69_S100_T500_LR5e4_Seed101_GPU_20260829/source/RNN.py",
+      "byte_identical": true
+    },
+    "train.py": {
+      "sha256": "9e9059fe36c7f4f2bfc5e42c7b13ed1b60d6d84f8cfe555e120dd2ecb94bd6ee",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/train.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/OriginalPeriodic_L10_H69_S100_T500_LR5e4_Seed101_GPU_20260829/source/train.py",
+      "byte_identical": true
+    },
+    "energy.py": {
+      "sha256": "a59890e5f61a6d6e6318b4f9fda576dfe2608cc97d36d0eb004d632ef76064ce",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/energy.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/OriginalPeriodic_L10_H69_S100_T500_LR5e4_Seed101_GPU_20260829/source/energy.py",
+      "byte_identical": true
+    },
+    "interactions.py": {
+      "sha256": "63c466615b3f118ee2c4c4777611ff9e24af6149ef5bef30489136e1fecc9021",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/interactions.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/OriginalPeriodic_L10_H69_S100_T500_LR5e4_Seed101_GPU_20260829/source/interactions.py",
+      "byte_identical": true
+    },
+    "logger.py": {
+      "sha256": "ab639ff7c3bc53da827c0ed553718be3624c6ee1f85f9698f5c8a10d11c47b3f",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/logger.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/OriginalPeriodic_L10_H69_S100_T500_LR5e4_Seed101_GPU_20260829/source/logger.py",
+      "byte_identical": true
+    },
+    "symmetries.py": {
+      "sha256": "15ae776423ae295eb4e1859729bc5cd164bbe77d2defe336cc0cf4cfb6618c04",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/symmetries.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/OriginalPeriodic_L10_H69_S100_T500_LR5e4_Seed101_GPU_20260829/source/symmetries.py",
+      "byte_identical": true
+    },
+    "utils.py": {
+      "sha256": "8183cac85a04ae5c2a98306b67d48386aa2899e978a5312c176def8101c7ea3e",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/utils.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/OriginalPeriodic_L10_H69_S100_T500_LR5e4_Seed101_GPU_20260829/source/utils.py",
+      "byte_identical": true
+    }
+  },
+  "started_at": "2026-08-29T21:24:18.611910+08:00",
+  "command": [
+    "run_experiment.py",
+    "--output",
+    "results/original_moss_periodic_l10_h69_s100_t500_lr5e4_seed101_gpu0_20260829"
+  ],
+  "python_version": "3.12.3",
+  "tensorflow_version": "2.17.1",
+  "tf_use_legacy_keras": "1",
+  "source_repo_git_head": "5f5cffa5cb0ede524e72e8620afb6f6924abf109",
+  "raw_result_path": "results/original_moss_periodic_l10_h69_s100_t500_lr5e4_seed101_gpu0_20260829/raw/AFHeisenberg/Square_no_MS/periodic/original_moss_periodic_l10_h69_s100_t500_lr5e4_seed101/nh69_scale1.0_rate0.0/N_100/No_Annealing_NoSymmetries/seed_101",
+  "nvidia_smi_before": [
+    "0, NVIDIA GeForce RTX 4090 D, 49140, 438, 0, 29",
+    "1, NVIDIA GeForce RTX 4090 D, 49140, 56, 0, 28"
+  ],
+  "cuda_visible_devices": "0",
+  "physical_gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "logical_gpus": [
+    "/device:GPU:0"
+  ],
+  "gpu_details": {
+    "compute_capability": [
+      8,
+      9
+    ],
+    "device_name": "NVIDIA GeForce RTX 4090 D"
+  },
+  "gpu_probe_device": "/job:localhost/replica:0/task:0/device:GPU:0",
+  "gpu_probe_sum": 1073741824.0,
+  "tensorflow_build_info": {
+    "cpu_compiler": "/usr/lib/llvm-17/bin/clang",
+    "cuda_compute_capabilities": [
+      "sm_60",
+      "sm_70",
+      "sm_80",
+      "sm_89",
+      "compute_90"
+    ],
+    "cuda_version": "12.3",
+    "cudnn_version": "8",
+    "is_cuda_build": true,
+    "is_rocm_build": false,
+    "is_tensorrt_build": true
+  }
+}

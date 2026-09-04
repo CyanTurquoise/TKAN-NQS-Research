@@ -1,0 +1,3 @@
+arm,training_seed,parameter_count,fresh_total_energy_per_site,fresh_total_energy_mc_se,fresh_diagonal_energy_per_site,fresh_offdiagonal_energy_per_site,exact_neel_fraction,unique_fraction,mean_conditional_entropy_nats,mean_max_conditional_probability,mean_connected_ratio_magnitude,mean_connected_phase_cosine
+baseline,101,56540,-0.49919936060905457,9.141637162849228e-05,-0.4991550147533417,-4.437370807863772e-05,0.9585,0.01,0.007660020608454943,0.9972928166389465,0.0006169105763547122,0.4704028069972992
+offdiagonal_only,101,56540,-0.12500903010368347,0.0012607677853513851,-0.10059000551700592,-0.024419033899903297,0.0,1.0,0.5702981948852539,0.7000627517700195,0.683045506477356,-0.058020371943712234

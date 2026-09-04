@@ -1,0 +1,20 @@
+{
+  "model": "one_dimensional_snake_tkan_nqs",
+  "system": "square_j1_j2",
+  "lattice_size": 10,
+  "boundary_condition": "periodic",
+  "j1": 1.0,
+  "j2": 0.5,
+  "units": 128,
+  "tkan_branches": 1,
+  "sub_kan_input_dim": 2,
+  "sub_kan_output_dim": 2,
+  "seed": 101,
+  "steps": 10,
+  "samples_per_step": 100,
+  "energy_sample_chunk": 2,
+  "bond_chunk": 32,
+  "learning_rate": 0.00005,
+  "requested_evaluation_samples": 10000,
+  "evaluation_status": "discarded_by_user"
+}

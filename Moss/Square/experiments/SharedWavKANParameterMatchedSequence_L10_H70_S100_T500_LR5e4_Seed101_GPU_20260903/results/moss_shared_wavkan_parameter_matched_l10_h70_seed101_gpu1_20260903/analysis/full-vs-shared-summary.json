@@ -1,0 +1,62 @@
+{
+  "comparison": "full per-edge WavKAN versus per-output shared scale/translation; primary cross-run metric is each arm's last-10 delta versus its own fresh control",
+  "training_seeds_per_arm": 1,
+  "inferential_statistics_performed": false,
+  "input_hashes": {
+    "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/results/moss_wavkan_component_sequence_l10_h70_seed101_gpu1_20260903/analysis/numeric-summary.json": "913e45de6f3963a6d13466f4b0f8560ab7e7ce83105c8577e762012f04a48332",
+    "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/results/moss_wavkan_component_sequence_l10_h70_seed101_gpu1_20260903/analysis/direct-to-original-contrasts.json": "973005ac550ef23e562939d5ec01d93b4b90788d8b7108a16ab562e9a8b45c93",
+    "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANParameterMatchedSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/results/moss_shared_wavkan_parameter_matched_l10_h70_seed101_gpu1_20260903/analysis/numeric-summary.json": "a6d7dab38dfe6ab7a06d9ef0a8f8ca783581a9127b8d513932e3910d8f5f8723",
+    "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANParameterMatchedSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/results/moss_shared_wavkan_parameter_matched_l10_h70_seed101_gpu1_20260903/analysis/direct-to-original-contrasts.json": "32a100eb9554b75d9ecb5ad0e88add5e5861bd1e7ab27fa74fecf64897eda8da"
+  },
+  "script_sha256": "2954fce1e486edaa5ad5ce84d24de710ec983c8258c0e98ef9ed77d9098ee31d",
+  "rows": [
+    {
+      "arm": "wavkan_candidate_W",
+      "placement": "Candidate W",
+      "full_parameter_count": 100664,
+      "shared_parameter_count": 60484,
+      "parameter_reduction": 40180,
+      "parameter_reduction_fraction": 0.3991496463482477,
+      "full_last_10_energy_per_site": -0.6582851562500001,
+      "shared_last_10_energy_per_site": -0.6579850158691406,
+      "full_last_10_effect_vs_own_control": -0.005072708129882808,
+      "shared_last_10_effect_vs_own_control": -0.005403465270996111,
+      "shared_minus_full_effect": -0.00033075714111330257,
+      "full_post_trace_step_seconds": 3.789779775845025,
+      "shared_post_trace_step_seconds": 3.4626133059690853,
+      "shared_over_full_step_time": 0.9136713769065935
+    },
+    {
+      "arm": "wavkan_update_Wg",
+      "placement": "Update Wg",
+      "full_parameter_count": 100664,
+      "shared_parameter_count": 60484,
+      "parameter_reduction": 40180,
+      "parameter_reduction_fraction": 0.3991496463482477,
+      "full_last_10_energy_per_site": -0.6559260635375976,
+      "shared_last_10_energy_per_site": -0.6563093414306642,
+      "full_last_10_effect_vs_own_control": -0.002713615417480386,
+      "shared_last_10_effect_vs_own_control": -0.0037277908325197284,
+      "shared_minus_full_effect": -0.0010141754150393423,
+      "full_post_trace_step_seconds": 3.594262469985442,
+      "shared_post_trace_step_seconds": 3.459183252407219,
+      "shared_over_full_step_time": 0.9624180986485469
+    },
+    {
+      "arm": "wavkan_carry_Wmerge",
+      "placement": "Carry Wmerge",
+      "full_parameter_count": 99544,
+      "shared_parameter_count": 60484,
+      "parameter_reduction": 39060,
+      "parameter_reduction_fraction": 0.39238929518604837,
+      "full_last_10_energy_per_site": -0.6569503860473633,
+      "shared_last_10_energy_per_site": -0.649405647277832,
+      "full_last_10_effect_vs_own_control": -0.003737937927246082,
+      "shared_last_10_effect_vs_own_control": 0.0031759033203124787,
+      "shared_minus_full_effect": 0.006913841247558561,
+      "full_post_trace_step_seconds": 3.599336545787498,
+      "shared_post_trace_step_seconds": 3.3793854708662012,
+      "shared_over_full_step_time": 0.938891217277607
+    }
+  ]
+}

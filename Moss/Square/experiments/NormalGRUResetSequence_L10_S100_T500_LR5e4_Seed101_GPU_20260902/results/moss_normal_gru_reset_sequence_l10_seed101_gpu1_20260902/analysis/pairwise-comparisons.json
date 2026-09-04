@@ -1,0 +1,56 @@
+{
+  "comparisons": [
+    {
+      "comparison": "normal_gru_h70_minus_original_moss_h70",
+      "left_arm": "normal_gru_h70",
+      "right_arm": "original_moss_h70",
+      "parameter_difference_left_minus_right": -23870,
+      "parameter_ratio_left_over_right": 0.6044345751027442,
+      "final_energy_difference_left_minus_right": 0.1552414321899414,
+      "last_10_energy_difference_left_minus_right": 0.15906510925292977,
+      "last_50_energy_difference_left_minus_right": 0.16133481216430656,
+      "recorded_training_time_ratio_left_over_right": 1.1477609931258008,
+      "post_trace_median_ratio_left_over_right": 1.1769368121857007,
+      "comparison_scope": "same width; cell topology and 39.56% lower parameter count are confounded"
+    },
+    {
+      "comparison": "normal_gru_h91_minus_normal_gru_h70",
+      "left_arm": "normal_gru_h91",
+      "right_arm": "normal_gru_h70",
+      "parameter_difference_left_minus_right": 24318,
+      "parameter_ratio_left_over_right": 1.666721500246751,
+      "final_energy_difference_left_minus_right": -0.0010817337036132524,
+      "last_10_energy_difference_left_minus_right": -0.001563694000244198,
+      "last_50_energy_difference_left_minus_right": -0.0014227546691894521,
+      "recorded_training_time_ratio_left_over_right": 1.075126598340594,
+      "post_trace_median_ratio_left_over_right": 1.1114482545088629,
+      "comparison_scope": "same conventional cell; hidden width and capacity differ"
+    },
+    {
+      "comparison": "normal_gru_h91_minus_original_moss_h70",
+      "left_arm": "normal_gru_h91",
+      "right_arm": "original_moss_h70",
+      "parameter_difference_left_minus_right": 448,
+      "parameter_ratio_left_over_right": 1.0074241018162535,
+      "final_energy_difference_left_minus_right": 0.15415969848632816,
+      "last_10_energy_difference_left_minus_right": 0.15750141525268557,
+      "last_50_energy_difference_left_minus_right": 0.1599120574951171,
+      "recorded_training_time_ratio_left_over_right": 1.2339883722473641,
+      "post_trace_median_ratio_left_over_right": 1.3081043655710225,
+      "comparison_scope": "near-parameter-matched cross-cell comparison; recurrence topology differs"
+    },
+    {
+      "comparison": "sine_reset_gru_h91_minus_normal_gru_h91",
+      "left_arm": "sine_reset_gru_h91",
+      "right_arm": "normal_gru_h91",
+      "parameter_difference_left_minus_right": 5280,
+      "parameter_ratio_left_over_right": 1.0868535333596525,
+      "final_energy_difference_left_minus_right": 0.00029304504394528363,
+      "last_10_energy_difference_left_minus_right": 6.527709960946204e-05,
+      "last_50_energy_difference_left_minus_right": -0.00012369155883784622,
+      "recorded_training_time_ratio_left_over_right": 2.5842145135485395,
+      "post_trace_median_ratio_left_over_right": 2.0510975847563864,
+      "comparison_scope": "same H=91 base and exact shared initial function; reset correction adds 5,280 parameters"
+    }
+  ]
+}

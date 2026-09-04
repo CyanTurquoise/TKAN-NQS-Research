@@ -1,0 +1,41 @@
+{
+  "arms": [
+    "exact_moss",
+    "tkan_memory_only",
+    "kan_output_only",
+    "full_hybrid"
+  ],
+  "parameter_counts": {
+    "exact_moss": 105950,
+    "tkan_memory_only": 105950,
+    "kan_output_only": 105950,
+    "full_hybrid": 105950
+  },
+  "nontrainable_parameter_counts": {
+    "exact_moss": 160,
+    "tkan_memory_only": 160,
+    "kan_output_only": 160,
+    "full_hybrid": 160
+  },
+  "all_tensor_hashes_paired": true,
+  "wavefunction_errors": {
+    "exact_moss": {
+      "max_abs_logp_error_vs_anchor": 0.0,
+      "max_abs_logpsi_error_vs_anchor": 0.0
+    },
+    "tkan_memory_only": {
+      "max_abs_logp_error_vs_anchor": 0.0,
+      "max_abs_logpsi_error_vs_anchor": 0.0
+    },
+    "kan_output_only": {
+      "max_abs_logp_error_vs_anchor": 0.0,
+      "max_abs_logpsi_error_vs_anchor": 0.0
+    },
+    "full_hybrid": {
+      "max_abs_logp_error_vs_anchor": 0.0,
+      "max_abs_logpsi_error_vs_anchor": 0.0
+    }
+  },
+  "anchor_manual_cell_max_abs_error": 0.0,
+  "l2_probability_normalization_error": 1.1920928955078125e-07
+}

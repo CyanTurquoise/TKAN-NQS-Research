@@ -1,0 +1,101 @@
+{
+  "arms": [
+    "reset_off_tied",
+    "reset_off_independent",
+    "reset_on_tied",
+    "reset_on_independent"
+  ],
+  "execution": "sequential on the same visible CUDA GPU",
+  "cuda_visible_devices": "1",
+  "started_at": "2026-09-02T07:00:25.793696+08:00",
+  "finished_at": "2026-09-02T07:04:34.065561+08:00",
+  "total_wall_seconds": 248.27186002023518,
+  "runs": [
+    {
+      "arm": "reset_off_tied",
+      "output": "results/moss_reset_init_factorial_l10_seed101_gpu1_20260902/reset_off_tied",
+      "command": [
+        "/path/to/local-home/\u684c\u9762/TKAN/TKAN/Env/MossTF217/bin/python",
+        "-u",
+        "-B",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/MossResetInitFactorial_L10_S100_T500_LR5e4_Seed101_GPU_20260902/run_experiment.py",
+        "--arm",
+        "reset_off_tied",
+        "--output",
+        "results/moss_reset_init_factorial_l10_seed101_gpu1_20260902/reset_off_tied",
+        "--initialization",
+        "initializations/moss_factorial_seed101.npz",
+        "--initialization-manifest",
+        "initializations/moss_factorial_seed101.json"
+      ],
+      "started_at": "2026-09-02T07:00:25.793724+08:00",
+      "finished_at": "2026-09-02T07:01:27.934338+08:00",
+      "process_wall_seconds": 62.140624310821295
+    },
+    {
+      "arm": "reset_off_independent",
+      "output": "results/moss_reset_init_factorial_l10_seed101_gpu1_20260902/reset_off_independent",
+      "command": [
+        "/path/to/local-home/\u684c\u9762/TKAN/TKAN/Env/MossTF217/bin/python",
+        "-u",
+        "-B",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/MossResetInitFactorial_L10_S100_T500_LR5e4_Seed101_GPU_20260902/run_experiment.py",
+        "--arm",
+        "reset_off_independent",
+        "--output",
+        "results/moss_reset_init_factorial_l10_seed101_gpu1_20260902/reset_off_independent",
+        "--initialization",
+        "initializations/moss_factorial_seed101.npz",
+        "--initialization-manifest",
+        "initializations/moss_factorial_seed101.json"
+      ],
+      "started_at": "2026-09-02T07:01:27.934398+08:00",
+      "finished_at": "2026-09-02T07:02:29.923383+08:00",
+      "process_wall_seconds": 61.98899262864143
+    },
+    {
+      "arm": "reset_on_tied",
+      "output": "results/moss_reset_init_factorial_l10_seed101_gpu1_20260902/reset_on_tied",
+      "command": [
+        "/path/to/local-home/\u684c\u9762/TKAN/TKAN/Env/MossTF217/bin/python",
+        "-u",
+        "-B",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/MossResetInitFactorial_L10_S100_T500_LR5e4_Seed101_GPU_20260902/run_experiment.py",
+        "--arm",
+        "reset_on_tied",
+        "--output",
+        "results/moss_reset_init_factorial_l10_seed101_gpu1_20260902/reset_on_tied",
+        "--initialization",
+        "initializations/moss_factorial_seed101.npz",
+        "--initialization-manifest",
+        "initializations/moss_factorial_seed101.json"
+      ],
+      "started_at": "2026-09-02T07:02:29.923429+08:00",
+      "finished_at": "2026-09-02T07:03:32.108566+08:00",
+      "process_wall_seconds": 62.18514447379857
+    },
+    {
+      "arm": "reset_on_independent",
+      "output": "results/moss_reset_init_factorial_l10_seed101_gpu1_20260902/reset_on_independent",
+      "command": [
+        "/path/to/local-home/\u684c\u9762/TKAN/TKAN/Env/MossTF217/bin/python",
+        "-u",
+        "-B",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/MossResetInitFactorial_L10_S100_T500_LR5e4_Seed101_GPU_20260902/run_experiment.py",
+        "--arm",
+        "reset_on_independent",
+        "--output",
+        "results/moss_reset_init_factorial_l10_seed101_gpu1_20260902/reset_on_independent",
+        "--initialization",
+        "initializations/moss_factorial_seed101.npz",
+        "--initialization-manifest",
+        "initializations/moss_factorial_seed101.json"
+      ],
+      "started_at": "2026-09-02T07:03:32.108613+08:00",
+      "finished_at": "2026-09-02T07:04:34.065543+08:00",
+      "process_wall_seconds": 61.95693755429238
+    }
+  ],
+  "initialization": "initializations/moss_factorial_seed101.npz",
+  "initialization_manifest": "initializations/moss_factorial_seed101.json"
+}

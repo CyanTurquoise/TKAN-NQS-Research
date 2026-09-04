@@ -1,0 +1,37 @@
+{
+  "doi|10.1103/7rcs-pz1c": {
+    "rcs": 9,
+    "rcs_reasoning": "Full-text review confirms a KAN-based MADE with masked connections enforcing P(theta)=product_i P_i(theta_i|theta_<i), followed by sequential autoregressive resampling. This is the strongest peer-reviewed exact probabilistic-autoregression match, although it is feed-forward rather than LSTM/GRU recurrent.",
+    "rcs_flag": null
+  },
+  "doi|10.3390/app15115820": {
+    "rcs": 8,
+    "rcs_reasoning": "KAGRN is a peer-reviewed GRU-inspired recurrent KAN: affine sigmoid update/reset gates regulate a candidate state built from concatenated KARN outputs. It is a direct recurrent-cell precedent, though it is a forecasting ROM rather than a normalized autoregressive likelihood.",
+    "rcs_flag": null
+  },
+  "doi|10.21203/rs.3.rs-9853327/v1": {
+    "rcs": 7,
+    "rcs_reasoning": "Full text explicitly places spline KAN transformations in the GRU update gate, reset gate, and candidate state. This is the closest literal classical KAN-GRU gate replacement found, but it remains a non-peer-reviewed 2026 Research Square preprint.",
+    "rcs_flag": null
+  },
+  "doi|10.1109/qcnc69040.2026.00107": {
+    "rcs": 7,
+    "rcs_reasoning": "The paper replaces every LSTM affine gate/candidate transform with a QKAN mapping while retaining standard LSTM state equations. It is a direct peer-reviewed LSTM-gate precedent, but its KAN functions are quantum-inspired DARUAN modules rather than classical B-splines.",
+    "rcs_flag": null
+  },
+  "doi|10.1016/j.asoc.2026.115213": {
+    "rcs": 5,
+    "rcs_reasoning": "Full-text pseudocode shows two ordinary GRU or LSTM layers followed by a separate KAN readout and dense classifier. It is useful hybrid evidence but does not KAN-parameterize the recurrent gates or candidate state and is not an autoregressive density model.",
+    "rcs_flag": null
+  },
+  "doi|10.48550/arxiv.2601.02310": {
+    "rcs": 4,
+    "rcs_reasoning": "The preprint describes KAN-parameterized LSTM gates in one section, but its implementation section instead specifies a standard two-layer LSTM encoder plus KAN head; the linked repository also warns that its notebook does not work. Treat as unresolved, not reliable gate-level precedent.",
+    "rcs_flag": null
+  },
+  "arxiv|2606.19984": {
+    "rcs": 7,
+    "rcs_reasoning": "KARC establishes a direct KAN-inspired dynamical-memory framework using explicit basis expansions and closed-form reservoir training. It is relevant recurrent/temporal research, but it is neither an LSTM/GRU cell nor an explicit conditional-probability autoregressive model.",
+    "rcs_flag": "recent_unindexed"
+  }
+}

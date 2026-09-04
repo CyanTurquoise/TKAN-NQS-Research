@@ -1,0 +1,4 @@
+seed,variant_arm,parameter_difference,matched_500_last_10_difference,matched_500_last_50_difference,requested_endpoint_last_10_difference,requested_endpoint_definition,recorded_training_time_ratio,post_trace_step_time_ratio
+5808,wavkan_candidate_W,140,-0.0027089767456054403,-0.004760462951660105,0.020826587677001962,WavKAN step-500 last-10 minus original-Moss step-2000 last-10,17.036378267700933,73.01586801372736
+5808,wavkan_update_Wg,140,0.00173199081420905,-0.00026442108154295374,0.025267555236816452,WavKAN step-500 last-10 minus original-Moss step-2000 last-10,17.065917524630997,73.1650091118115
+5808,wavkan_carry_Wmerge,140,-0.0033502845764159517,-0.0016709999084472127,0.02018527984619145,WavKAN step-500 last-10 minus original-Moss step-2000 last-10,16.662498024258387,71.39428231970734

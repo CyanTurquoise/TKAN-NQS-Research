@@ -1,0 +1,18 @@
+{
+  "arm_id": "z2_5branch_layernorm",
+  "seed": 101,
+  "training_rows": 500,
+  "raw_parameter_count": 57648,
+  "effective_parameter_count": 28824,
+  "first_energy_per_site": 0.49968833923339845,
+  "final_energy_per_site": -0.5765058898925781,
+  "best_energy_per_site": -0.5860982894897461,
+  "best_energy_step": 469,
+  "last_10_mean_energy_per_site": -0.5756541938781738,
+  "last_10_sd_across_rows": 0.0040727107323085595,
+  "training_seconds": 376.6765925665386,
+  "training_duration": "6 min 16.7 s",
+  "training_wall_seconds": 376.6936046713963,
+  "first_step_seconds": 10.899550463072956,
+  "post_trace_median_step_seconds": 0.7322413153015077
+}

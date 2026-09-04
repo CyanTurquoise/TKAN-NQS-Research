@@ -1,0 +1,37 @@
+{
+  "comparison": "fresh_l6_parityaffect_rnn64_vs_corrected_tkan128",
+  "model": "rnn",
+  "lattice_size": 6,
+  "boundary_condition": "periodic",
+  "hamiltonian": "square_heisenberg",
+  "j1": 1.0,
+  "j2": 0.0,
+  "seed": 101,
+  "steps": 100,
+  "samples_per_step": 100,
+  "energy_sample_chunk": 2,
+  "bond_chunk": 32,
+  "learning_rate": 0.0005,
+  "rnn_units": 64,
+  "tkan_units": 128,
+  "tkan_branch_configs": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "tkan_sub_input_dim": 2,
+  "tkan_sub_output_dim": 2,
+  "parameter_count": 50564,
+  "first_energy_per_site": 0.3307340410020616,
+  "final_energy_per_site": -0.5228249761793349,
+  "best_energy_per_site": -0.5269148084852431,
+  "final_minus_first_energy_per_site": -0.8535590171813965,
+  "training_seconds": 322.1384184360504,
+  "wall_seconds": 324.58129692077637,
+  "checkpoint": "/path/to/local-home/\u684c\u9762/TKAN/TKAN/TKAN_NQS/MatchedL6_RNN64_TKAN128_100Steps/results/matched_l6_seed101_100steps_20260820/rnn_h64/checkpoint/model",
+  "trainable_variable_devices": [
+    "/job:localhost/replica:0/task:0/device:GPU:0"
+  ]
+}

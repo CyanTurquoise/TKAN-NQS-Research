@@ -1,0 +1,101 @@
+{
+  "arms": [
+    "moss_package",
+    "independent_heads",
+    "independent_heads_merge",
+    "fully_independent_package"
+  ],
+  "execution": "sequential on the same visible CUDA GPU",
+  "cuda_visible_devices": "1",
+  "started_at": "2026-09-02T21:38:22.222476+08:00",
+  "finished_at": "2026-09-02T21:42:29.976566+08:00",
+  "total_wall_seconds": 247.75408370792866,
+  "runs": [
+    {
+      "arm": "moss_package",
+      "output": "results/moss_init_package_sequence_l10_seed101_gpu1_20260902/moss_package",
+      "command": [
+        "/path/to/local-home/\u684c\u9762/TKAN/TKAN/Env/MossTF217/bin/python",
+        "-u",
+        "-B",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/MossInitPackageSequence_L10_S100_T500_LR5e4_Seed101_GPU_20260902/run_experiment.py",
+        "--arm",
+        "moss_package",
+        "--output",
+        "results/moss_init_package_sequence_l10_seed101_gpu1_20260902/moss_package",
+        "--initialization",
+        "initializations/moss_package_sequence_seed101.npz",
+        "--initialization-manifest",
+        "initializations/moss_package_sequence_seed101.json"
+      ],
+      "started_at": "2026-09-02T21:38:22.222508+08:00",
+      "finished_at": "2026-09-02T21:39:24.118424+08:00",
+      "process_wall_seconds": 61.895925242453814
+    },
+    {
+      "arm": "independent_heads",
+      "output": "results/moss_init_package_sequence_l10_seed101_gpu1_20260902/independent_heads",
+      "command": [
+        "/path/to/local-home/\u684c\u9762/TKAN/TKAN/Env/MossTF217/bin/python",
+        "-u",
+        "-B",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/MossInitPackageSequence_L10_S100_T500_LR5e4_Seed101_GPU_20260902/run_experiment.py",
+        "--arm",
+        "independent_heads",
+        "--output",
+        "results/moss_init_package_sequence_l10_seed101_gpu1_20260902/independent_heads",
+        "--initialization",
+        "initializations/moss_package_sequence_seed101.npz",
+        "--initialization-manifest",
+        "initializations/moss_package_sequence_seed101.json"
+      ],
+      "started_at": "2026-09-02T21:39:24.118471+08:00",
+      "finished_at": "2026-09-02T21:40:26.047228+08:00",
+      "process_wall_seconds": 61.92876240797341
+    },
+    {
+      "arm": "independent_heads_merge",
+      "output": "results/moss_init_package_sequence_l10_seed101_gpu1_20260902/independent_heads_merge",
+      "command": [
+        "/path/to/local-home/\u684c\u9762/TKAN/TKAN/Env/MossTF217/bin/python",
+        "-u",
+        "-B",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/MossInitPackageSequence_L10_S100_T500_LR5e4_Seed101_GPU_20260902/run_experiment.py",
+        "--arm",
+        "independent_heads_merge",
+        "--output",
+        "results/moss_init_package_sequence_l10_seed101_gpu1_20260902/independent_heads_merge",
+        "--initialization",
+        "initializations/moss_package_sequence_seed101.npz",
+        "--initialization-manifest",
+        "initializations/moss_package_sequence_seed101.json"
+      ],
+      "started_at": "2026-09-02T21:40:26.047270+08:00",
+      "finished_at": "2026-09-02T21:41:28.095014+08:00",
+      "process_wall_seconds": 62.0477535398677
+    },
+    {
+      "arm": "fully_independent_package",
+      "output": "results/moss_init_package_sequence_l10_seed101_gpu1_20260902/fully_independent_package",
+      "command": [
+        "/path/to/local-home/\u684c\u9762/TKAN/TKAN/Env/MossTF217/bin/python",
+        "-u",
+        "-B",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/MossInitPackageSequence_L10_S100_T500_LR5e4_Seed101_GPU_20260902/run_experiment.py",
+        "--arm",
+        "fully_independent_package",
+        "--output",
+        "results/moss_init_package_sequence_l10_seed101_gpu1_20260902/fully_independent_package",
+        "--initialization",
+        "initializations/moss_package_sequence_seed101.npz",
+        "--initialization-manifest",
+        "initializations/moss_package_sequence_seed101.json"
+      ],
+      "started_at": "2026-09-02T21:41:28.095063+08:00",
+      "finished_at": "2026-09-02T21:42:29.976549+08:00",
+      "process_wall_seconds": 61.881494459696114
+    }
+  ],
+  "initialization": "initializations/moss_package_sequence_seed101.npz",
+  "initialization_manifest": "initializations/moss_package_sequence_seed101.json"
+}

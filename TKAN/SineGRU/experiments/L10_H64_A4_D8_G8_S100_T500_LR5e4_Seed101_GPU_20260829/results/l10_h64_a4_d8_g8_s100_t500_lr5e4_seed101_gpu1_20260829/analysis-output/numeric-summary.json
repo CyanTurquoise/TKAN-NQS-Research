@@ -1,0 +1,22 @@
+{
+  "experiment": "sinegru_l10_h64_a4_d8_g8_s100_t500_lr5e4_seed101_gpu_20260829",
+  "seed_count": 1,
+  "seed": 101,
+  "first_energy_per_site": 0.01578074336051941,
+  "final_energy_per_site": -0.5000183486938476,
+  "best_energy_per_site": -0.5166176605224609,
+  "best_energy_step": 401,
+  "last_10_mean_energy_per_site": -0.49972172927856445,
+  "last_20_mean_energy_per_site": -0.49968139266967776,
+  "last_50_mean_energy_per_site": -0.4994587516784668,
+  "last_50_sd_across_steps": 0.0004255243077769589,
+  "training_seconds": 157.9671390336007,
+  "training_duration": "2 min 38.0 s",
+  "wall_seconds": 161.01297994609922,
+  "first_step_seconds": 82.50437624100596,
+  "post_trace_mean_step_seconds": 0.15122798154828604,
+  "post_trace_median_step_seconds": 0.15068839211016893,
+  "post_trace_steps_per_second": 6.612532877592543,
+  "parameter_count": 56540,
+  "gpu": "NVIDIA GeForce RTX 4090 D"
+}

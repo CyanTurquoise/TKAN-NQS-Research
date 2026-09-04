@@ -1,0 +1,48 @@
+{
+  "arm": "wavkan_carry_Wmerge",
+  "seed": 3353,
+  "snapshot": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/initializations/moss_seed3353.npz",
+  "snapshot_sha256": "dfa2f15b936a878ebcef844ec3e334ac11491d5f61259917d4b81af0854a0cb1",
+  "manifest": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/initializations/moss_seed3353.json",
+  "manifest_sha256": "3040048054ed4cecfbfa5e7df17c50c5429a7aa59de8a456df172ec5506efc04",
+  "retained_keys": [
+    "cell_W",
+    "cell_b",
+    "cell_Wg",
+    "cell_bg",
+    "amplitude_kernel",
+    "amplitude_bias",
+    "phase_kernel",
+    "phase_bias"
+  ],
+  "retained_tensor_sha256": {
+    "cell_W": "f97b3806480194d736a6a740f77cbf2560aff7a9cb369da9cd9a1e33b0a7d8da",
+    "cell_b": "c6ac0e99491f2dc7df5f2e18e41878e3f5d6a8e42360a2efa98c38d0dff32a40",
+    "cell_Wg": "f97b3806480194d736a6a740f77cbf2560aff7a9cb369da9cd9a1e33b0a7d8da",
+    "cell_bg": "c6ac0e99491f2dc7df5f2e18e41878e3f5d6a8e42360a2efa98c38d0dff32a40",
+    "amplitude_kernel": "75342d950ef5c7b85a0d34194cdf04667d610e568f20188b189d2a94a24a23c0",
+    "amplitude_bias": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+    "phase_kernel": "7ccbb14485e59da3204a77fd29213a8c6717ae5b5934c5d16c043c1e8781fd25",
+    "phase_bias": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+  },
+  "wavkan_initializer_seed": 6353,
+  "wavkan_tensor_sha256": {
+    "scale": "efb0f4bbc8be87a2fe90d59270f00912f60e4f0c5c66607f9ddd237694256d6a",
+    "translation": "1f6c9de2e555d5d589e1149fed58f9cbcc101739df97d4a4d694a13f1242c5b9",
+    "wavelet_weights": "d99fd2f23b98b80f13185a9fa2655a32d01f5b7303fa5e0aa6ca686bee14a0ac"
+  },
+  "wavkan_tensor_shapes": {
+    "scale": [
+      70,
+      1
+    ],
+    "translation": [
+      70,
+      1
+    ],
+    "wavelet_weights": [
+      70,
+      280
+    ]
+  }
+}

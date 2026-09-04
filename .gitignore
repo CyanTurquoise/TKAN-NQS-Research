@@ -1,0 +1,50 @@
+# Credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+*token*
+*secret*
+.agents/
+.codex/
+.vscode/
+
+# Environments and caches
+Env/
+env/
+venv/
+.venv/
+Fourier/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Large model/runtime artifacts
+checkpoint/
+checkpoints/
+*.data-*-of-*
+*.index
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.pkl
+*.tfrecord*
+events.out.tfevents.*
+
+# Generated media and raw logs
+*.log
+*.tmp
+*.status
+*.png
+*.svg
+*.pdf
+*.tif
+*.tiff
+*.html
+raw/
+figures/
+introduction_figures/
+final_plotting/
+analysis-output-pre-*/

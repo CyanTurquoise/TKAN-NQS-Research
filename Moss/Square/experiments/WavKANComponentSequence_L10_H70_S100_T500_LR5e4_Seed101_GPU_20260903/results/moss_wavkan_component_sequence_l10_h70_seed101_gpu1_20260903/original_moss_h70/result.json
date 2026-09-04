@@ -1,0 +1,307 @@
+{
+  "experiment": "moss_wavkan_component_sequence_l10_h70_s100_t500_lr5e4_seed101_gpu_20260903",
+  "arm": "original_moss_h70",
+  "arm_order": [
+    "original_moss_h70",
+    "wavkan_candidate_W",
+    "wavkan_update_Wg",
+    "wavkan_carry_Wmerge"
+  ],
+  "cell": "MDPeriodic",
+  "source_directory": "arms/original_moss/source",
+  "replacement": null,
+  "isolated_change": "none; fresh original Moss H70 control",
+  "parameter_formula": "12*H^2+22*H+4",
+  "parameter_count": 60344,
+  "nontrainable_count": 0,
+  "arms_are_independent_not_cumulative": true,
+  "source_model_modified": false,
+  "preserved_interface": "four_spin_inputs_and_four_hidden_states",
+  "preserved_recurrence": "h=u*tanh(candidate+b)+(1-u)*carry with only the declared map replaced",
+  "lattice_size_x": 10,
+  "lattice_size_y": 10,
+  "num_spins": 100,
+  "boundary_condition": "periodic",
+  "hamiltonian": "nearest-neighbour square AF Heisenberg",
+  "coupling_j": 1.0,
+  "num_bonds": 200,
+  "hidden_units": 70,
+  "local_hilbert_size": 2,
+  "samples_per_step": 100,
+  "steps": 500,
+  "learning_rate": 0.0005,
+  "learning_rate_schedule": "constant",
+  "optimizer": "Adam",
+  "gradient_clip": [
+    -10.0,
+    10.0
+  ],
+  "gradient_clip_semantics": "unchanged original Moss training behavior",
+  "probability_clip": [
+    1e-10,
+    1.0
+  ],
+  "probability_clip_semantics": "unchanged original Moss wavefunction behavior",
+  "chunk_size": null,
+  "chunking_active": false,
+  "local_energy_batching": "single full 100-sample by 200-bond call",
+  "connected_configurations_per_step": 20000,
+  "wavelet_family": null,
+  "wavelets_per_edge": null,
+  "morlet_omega0": null,
+  "wavelet_initializer_seed": null,
+  "wavelet_scale_parameterization": null,
+  "wavelet_output_bias": null,
+  "wavelet_batch_normalization": null,
+  "wavelet_base_path": null,
+  "wavelet_defensive_epsilon": null,
+  "wavelet_clipping_or_repair": null,
+  "official_wavkan_deviations": [],
+  "seed_count": 1,
+  "seed": 101,
+  "use_complex": true,
+  "apply_marshall_sign": false,
+  "h_symmetries_u1": false,
+  "l_symmetries_c4v": false,
+  "spin_parity": false,
+  "annealing": false,
+  "temperature": 0.0,
+  "energy_row_semantics": "row k is the local-energy sample used by optimizer update k; the final checkpoint is after update 500",
+  "independent_post_checkpoint_evaluation": false,
+  "initialization_metadata": {
+    "snapshot": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/MossResetInitFactorial_L10_S100_T500_LR5e4_Seed101_GPU_20260902/initializations/moss_factorial_seed101.npz",
+    "snapshot_sha256": "3d53e05e1478bda8d275513252fa5069131dcb2a3377f5a1b8a84b220dcf9da6",
+    "manifest": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/MossResetInitFactorial_L10_S100_T500_LR5e4_Seed101_GPU_20260902/initializations/moss_factorial_seed101.json",
+    "manifest_sha256": "49b45e03a72eb5ea62870a927f795aa3e3596b4fe7d3d69a85efe62aa6888ccd",
+    "original_rnn_sha256": "e0c9d9948808dca5db7265d387ec1836a01c937ff1bbad76f38fc9bdf51ae65f",
+    "candidate_update_kernel_exact_equal": true,
+    "retained_tensor_pairing": "bitwise assignment before original preflight sampling"
+  },
+  "source_dependencies": {
+    "original_moss_h70/RNN.py": {
+      "sha256": "e0c9d9948808dca5db7265d387ec1836a01c937ff1bbad76f38fc9bdf51ae65f",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/RNN.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/arms/original_moss/source/RNN.py",
+      "byte_identical": true,
+      "intentionally_modified": false
+    },
+    "original_moss_h70/train.py": {
+      "sha256": "9e9059fe36c7f4f2bfc5e42c7b13ed1b60d6d84f8cfe555e120dd2ecb94bd6ee",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/train.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/arms/original_moss/source/train.py",
+      "byte_identical": true,
+      "intentionally_modified": false
+    },
+    "original_moss_h70/energy.py": {
+      "sha256": "a59890e5f61a6d6e6318b4f9fda576dfe2608cc97d36d0eb004d632ef76064ce",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/energy.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/arms/original_moss/source/energy.py",
+      "byte_identical": true,
+      "intentionally_modified": false
+    },
+    "original_moss_h70/interactions.py": {
+      "sha256": "63c466615b3f118ee2c4c4777611ff9e24af6149ef5bef30489136e1fecc9021",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/interactions.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/arms/original_moss/source/interactions.py",
+      "byte_identical": true,
+      "intentionally_modified": false
+    },
+    "original_moss_h70/logger.py": {
+      "sha256": "ab639ff7c3bc53da827c0ed553718be3624c6ee1f85f9698f5c8a10d11c47b3f",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/logger.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/arms/original_moss/source/logger.py",
+      "byte_identical": true,
+      "intentionally_modified": false
+    },
+    "original_moss_h70/symmetries.py": {
+      "sha256": "15ae776423ae295eb4e1859729bc5cd164bbe77d2defe336cc0cf4cfb6618c04",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/symmetries.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/arms/original_moss/source/symmetries.py",
+      "byte_identical": true,
+      "intentionally_modified": false
+    },
+    "original_moss_h70/utils.py": {
+      "sha256": "8183cac85a04ae5c2a98306b67d48386aa2899e978a5312c176def8101c7ea3e",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/utils.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/arms/original_moss/source/utils.py",
+      "byte_identical": true,
+      "intentionally_modified": false
+    },
+    "experiment/initialization.py": {
+      "sha256": "7fa4888e4dc7d34d95ba1d5a22519c67b25cf5b39490b3e6e8c384264a66abcb",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/initialization.py",
+      "intentionally_modified": true
+    },
+    "experiment/protocol.py": {
+      "sha256": "3f877d6f8464a6444f6309932eeedd120deb8b6ab75560a3628c091ad8aa3a1d",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/protocol.py",
+      "intentionally_modified": true
+    },
+    "experiment/run_experiment.py": {
+      "sha256": "2d6706e783c20d7f0092c954a158fe29812f6fac9d5cf00a2eb0de35e7f9743d",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/run_experiment.py",
+      "intentionally_modified": true
+    },
+    "experiment/run_all.py": {
+      "sha256": "21e8744137202cc9d9e3d3e57eba47389a7d5db936cc655348551b6b46d61957",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/run_all.py",
+      "intentionally_modified": true
+    },
+    "experiment/analyze_results.py": {
+      "sha256": "c3b35a8a45c92ef5248a25637b3b9f8e5d39b181b94a372b2b15de13964b7933",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/analyze_results.py",
+      "intentionally_modified": true
+    }
+  },
+  "started_at": "2026-09-03T06:36:20.441363+08:00",
+  "command": [
+    "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/run_experiment.py",
+    "--arm",
+    "original_moss_h70",
+    "--output",
+    "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/results/moss_wavkan_component_sequence_l10_h70_seed101_gpu1_20260903/original_moss_h70",
+    "--initialization",
+    "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/MossResetInitFactorial_L10_S100_T500_LR5e4_Seed101_GPU_20260902/initializations/moss_factorial_seed101.npz"
+  ],
+  "python_version": "3.12.3",
+  "tensorflow_version": "2.17.1",
+  "tf_use_legacy_keras": "1",
+  "source_repo_git_head": "5f5cffa5cb0ede524e72e8620afb6f6924abf109",
+  "raw_result_path": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/results/moss_wavkan_component_sequence_l10_h70_seed101_gpu1_20260903/original_moss_h70/raw/AFHeisenberg/Square_no_MS/periodic/moss_wavkan_component_original_moss_h70_seed101/nh70_scale1.0_rate0.0/N_100/No_Annealing_NoSymmetries/seed_101",
+  "nvidia_smi_before": [
+    "0, NVIDIA GeForce RTX 4090 D, 49140, 590, 2, 33",
+    "1, NVIDIA GeForce RTX 4090 D, 49140, 970, 2, 30"
+  ],
+  "cuda_visible_devices": "1",
+  "physical_gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "logical_gpus": [
+    "/device:GPU:0"
+  ],
+  "gpu_details": {
+    "compute_capability": [
+      8,
+      9
+    ],
+    "device_name": "NVIDIA GeForce RTX 4090 D"
+  },
+  "gpu_probe_device": "/job:localhost/replica:0/task:0/device:GPU:0",
+  "gpu_probe_sum": 1073741824.0,
+  "tensorflow_build_info": {
+    "cpu_compiler": "/usr/lib/llvm-17/bin/clang",
+    "cuda_compute_capabilities": [
+      "sm_60",
+      "sm_70",
+      "sm_80",
+      "sm_89",
+      "compute_90"
+    ],
+    "cuda_version": "12.3",
+    "cudnn_version": "8",
+    "is_cuda_build": true,
+    "is_rocm_build": false,
+    "is_tensorrt_build": true
+  },
+  "training_rows": 500,
+  "first_energy_per_site": 0.47646987915039063,
+  "final_energy_per_site": -0.6528114318847656,
+  "best_energy_per_site": -0.6593177795410157,
+  "best_energy_step": 472,
+  "last_10_mean_energy_per_site": -0.6532124481201173,
+  "last_20_mean_energy_per_site": -0.6537340621948242,
+  "last_50_mean_energy_per_site": -0.6535361450195312,
+  "recorded_step_seconds": 64.26054167747498,
+  "train_call_wall_seconds": 66.02607237175107,
+  "first_step_seconds": 27.07729458808899,
+  "post_trace_mean_step_seconds": 0.07451552522923044,
+  "post_trace_median_step_seconds": 0.07374978065490723,
+  "post_trace_steps_per_second": 13.420022162143022,
+  "wall_seconds": 66.236406840384,
+  "finished_at": "2026-09-03T06:37:26.677773+08:00",
+  "nvidia_smi_after": [
+    "0, NVIDIA GeForce RTX 4090 D, 49140, 590, 4, 33",
+    "1, NVIDIA GeForce RTX 4090 D, 49140, 1476, 54, 36"
+  ],
+  "wavkan_final": null,
+  "trainable_variables": [
+    {
+      "name": "RNN/W_RNN:0",
+      "shape": [
+        288,
+        70
+      ],
+      "parameters": 20160,
+      "device": "/job:localhost/replica:0/task:0/device:GPU:0"
+    },
+    {
+      "name": "RNN/b_RNN:0",
+      "shape": [
+        70
+      ],
+      "parameters": 70,
+      "device": "/job:localhost/replica:0/task:0/device:GPU:0"
+    },
+    {
+      "name": "RNN/Wg_RNN:0",
+      "shape": [
+        288,
+        70
+      ],
+      "parameters": 20160,
+      "device": "/job:localhost/replica:0/task:0/device:GPU:0"
+    },
+    {
+      "name": "RNN/bg_RNN:0",
+      "shape": [
+        70
+      ],
+      "parameters": 70,
+      "device": "/job:localhost/replica:0/task:0/device:GPU:0"
+    },
+    {
+      "name": "RNN/Wmerge_RNN:0",
+      "shape": [
+        280,
+        70
+      ],
+      "parameters": 19600,
+      "device": "/job:localhost/replica:0/task:0/device:GPU:0"
+    },
+    {
+      "name": "RNNWF_dense/kernel:0",
+      "shape": [
+        70,
+        2
+      ],
+      "parameters": 140,
+      "device": "/job:localhost/replica:0/task:0/device:GPU:0"
+    },
+    {
+      "name": "RNNWF_dense/bias:0",
+      "shape": [
+        2
+      ],
+      "parameters": 2,
+      "device": "/job:localhost/replica:0/task:0/device:GPU:0"
+    },
+    {
+      "name": "RNNWF_dense_phase/kernel:0",
+      "shape": [
+        70,
+        2
+      ],
+      "parameters": 140,
+      "device": "/job:localhost/replica:0/task:0/device:GPU:0"
+    },
+    {
+      "name": "RNNWF_dense_phase/bias:0",
+      "shape": [
+        2
+      ],
+      "parameters": 2,
+      "device": "/job:localhost/replica:0/task:0/device:GPU:0"
+    }
+  ],
+  "checkpoint_directory": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/results/moss_wavkan_component_sequence_l10_h70_seed101_gpu1_20260903/original_moss_h70/raw/AFHeisenberg/Square_no_MS/periodic/moss_wavkan_component_original_moss_h70_seed101/nh70_scale1.0_rate0.0/N_100/No_Annealing_NoSymmetries/seed_101"
+}

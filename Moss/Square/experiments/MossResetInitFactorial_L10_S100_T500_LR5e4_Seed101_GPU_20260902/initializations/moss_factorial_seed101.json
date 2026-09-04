@@ -1,0 +1,140 @@
+{
+  "seed": 101,
+  "tensorflow_version": "2.17.1",
+  "python_version": "3.12.3",
+  "tf_use_legacy_keras": "1",
+  "original_rnn_source": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/RNN.py",
+  "original_rnn_sha256": "e0c9d9948808dca5db7265d387ec1836a01c937ff1bbad76f38fc9bdf51ae65f",
+  "snapshot": "initializations/moss_factorial_seed101.npz",
+  "snapshot_sha256": "3d53e05e1478bda8d275513252fa5069131dcb2a3377f5a1b8a84b220dcf9da6",
+  "candidate_update_kernel_exact_equal": true,
+  "candidate_update_bias_exact_equal": true,
+  "candidate_update_kernel_correlation": 0.9999999999999998,
+  "candidate_independent_update_correlation": -0.001291751483988438,
+  "tensor_metadata": {
+    "cell_W": {
+      "shape": [
+        288,
+        70
+      ],
+      "dtype": "float32",
+      "sha256": "08e9df21f902f88dd6c290ff56c5639848f5118b793f5e706c6bfee595d3bd68"
+    },
+    "cell_b": {
+      "shape": [
+        70
+      ],
+      "dtype": "float32",
+      "sha256": "486de880064274ccefe541c5f586c421a150be3c1426f83679377c5aa28c869a"
+    },
+    "cell_Wg": {
+      "shape": [
+        288,
+        70
+      ],
+      "dtype": "float32",
+      "sha256": "08e9df21f902f88dd6c290ff56c5639848f5118b793f5e706c6bfee595d3bd68"
+    },
+    "cell_bg": {
+      "shape": [
+        70
+      ],
+      "dtype": "float32",
+      "sha256": "486de880064274ccefe541c5f586c421a150be3c1426f83679377c5aa28c869a"
+    },
+    "cell_Wmerge": {
+      "shape": [
+        280,
+        70
+      ],
+      "dtype": "float32",
+      "sha256": "c5d4f363e58c0fed8fc06771b39e901b7a286a0197878f8fad00e04236ead50e"
+    },
+    "amplitude_kernel": {
+      "shape": [
+        70,
+        2
+      ],
+      "dtype": "float32",
+      "sha256": "f3a736416e853478042e892218f4d1ea971068e2ac23b5d9dd6ff15bdebc47b0"
+    },
+    "amplitude_bias": {
+      "shape": [
+        2
+      ],
+      "dtype": "float32",
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    },
+    "phase_kernel": {
+      "shape": [
+        70,
+        2
+      ],
+      "dtype": "float32",
+      "sha256": "41063a045b7b8867abccb6dfd4f57e473280915a12fe990ef1e12635058a3dbf"
+    },
+    "phase_bias": {
+      "shape": [
+        2
+      ],
+      "dtype": "float32",
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    },
+    "independent_update_kernel": {
+      "shape": [
+        288,
+        70
+      ],
+      "dtype": "float32",
+      "sha256": "6b01d8833e526dc929613b2ea43b50d803e73557f0881f937a2bcd0db471b207"
+    },
+    "independent_update_bias": {
+      "shape": [
+        70
+      ],
+      "dtype": "float32",
+      "sha256": "5bed5c417203c4581a614d3f59842aebfbf407cf7697e7920b2f7c4de0986963"
+    },
+    "reset_kernel": {
+      "shape": [
+        288,
+        70
+      ],
+      "dtype": "float32",
+      "sha256": "08aae20393272102152261e16f457f653d4ff2c2525eba8352891924c036152d"
+    },
+    "reset_bias": {
+      "shape": [
+        70
+      ],
+      "dtype": "float32",
+      "sha256": "04c6b80f2b6ebe39abbc89e2915065f7942c9cf0e9dd7e6e66a1f60c6d86c018"
+    }
+  },
+  "reference_configurations": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      1.0,
+      0.0
+    ]
+  ],
+  "reference_log_probability": [
+    -2.6035969257354736,
+    -2.8407044410705566
+  ],
+  "reference_log_psi_real": [
+    -1.3017984628677368,
+    -1.4203522205352783
+  ],
+  "reference_log_psi_imag": [
+    -0.6684674024581909,
+    -0.4581119120121002
+  ]
+}

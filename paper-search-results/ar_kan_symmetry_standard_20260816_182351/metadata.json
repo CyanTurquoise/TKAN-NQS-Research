@@ -1,0 +1,18 @@
+{
+  "search_id": "ar_kan_symmetry_standard_20260816_182351",
+  "query": "search the related work about the autoregressive model with KAN (Kolmogorov-Arnold Networks), focusing on AR-KAN structure, periodicity, parity, special symmetry, physics applications, and open-source code",
+  "tier": "standard",
+  "wall_clock_total_s": 594.2,
+  "papers_evaluated": 174,
+  "papers_in_kg": 174,
+  "highly_relevant_count": 17,
+  "closely_related_count": 41,
+  "coverage_estimate": 0.967,
+  "coverage_ci": [
+    0.887,
+    1.0
+  ],
+  "generated_at": "2026-08-16T18:42:40.709027",
+  "skill_version": "paper-search-pro/2.0",
+  "stop_reason": null
+}

@@ -1,0 +1,182 @@
+{
+  "experiment": "half_bias_winner_full_z2_l10_h128_s100_t500_seed101_no_chunk_20260826",
+  "model": "half_bias_winner_full_global_spin_flip_z2",
+  "derived_copy_on_write": true,
+  "parent_source_modified": false,
+  "structural_config": {
+    "units": 128,
+    "branch_count": 5,
+    "branch_input_dimension": 4,
+    "branch_output_dimension": 8,
+    "branch_transform": "pair_equivariant_shallow_sinekan_g8",
+    "sine_grid_size": 8,
+    "causal_traversal": "retained_snake_plus_vertical_frontiers",
+    "row_turn_spin_reset": true,
+    "vertical_periodic_spin_path": true,
+    "vertical_periodic_hidden_path": true,
+    "hidden_context_branch_maps": true,
+    "kan_candidate_coupling": "invariant_trainable_scalar",
+    "kan_cell_write": "invariant_trainable_scalar",
+    "wrap_hidden_scales": "five_invariant_trainable_scalars",
+    "probability_kernel_initial_scale": 0.12,
+    "forget_bias_initial_value": 0.5,
+    "grid_policy": "fixed_sine_grid_no_adaptive_update"
+  },
+  "symmetry": {
+    "group": "Z2",
+    "nonidentity_configuration_action": "s_i -> 1 - s_i at every fixed site",
+    "site_permutation": false,
+    "feature_representation": "adjacent_pair_regular_representation",
+    "scope": "full_model",
+    "character": 1,
+    "enforcement": "forward_time_Reynolds_projection",
+    "projected_maps": [
+      "SineKAN frequency rows amplitude kernels and biases",
+      "main input recurrent kernels and gate bias",
+      "branch input state and hidden-context kernels",
+      "upper-spin and periodic-boundary-spin kernels",
+      "branch output and state coefficients",
+      "branch aggregation kernel and bias",
+      "probability and phase heads"
+    ],
+    "invariant_scalars": [
+      "candidate_kan_scale",
+      "kan_cell_write_scale",
+      "five branch_vertical_wrap_hidden_scale entries"
+    ]
+  },
+  "lattice_size": 10,
+  "num_spins": 100,
+  "num_bonds": 200,
+  "boundary_condition": "periodic",
+  "hamiltonian": "square_nearest_neighbour_af_heisenberg",
+  "j1": 1.0,
+  "j2": 0.0,
+  "units": 128,
+  "samples_per_step": 100,
+  "steps": 500,
+  "learning_rate": 0.0005,
+  "learning_rate_schedule": "constant",
+  "optimizer": "Adam",
+  "gradient_clip": [
+    -10.0,
+    10.0
+  ],
+  "seed": 101,
+  "local_energy_batching": "all_samples_all_bonds",
+  "connected_configuration_shape_before_reshape": [
+    100,
+    200,
+    100
+  ],
+  "connected_configuration_shape_after_reshape": [
+    20000,
+    100
+  ],
+  "connected_configurations_per_step": 20000,
+  "chunking": false,
+  "grid_update_steps": [],
+  "raw_parameter_count": 60475,
+  "effective_parameter_count": 30241,
+  "parent_raw_parameter_count": 60475,
+  "use_complex": true,
+  "internal_global_spin_flip_z2": true,
+  "global_spin_flip_z2": true,
+  "apply_marshall_sign": false,
+  "h_symmetries_u1": false,
+  "l_symmetries_c4v": false,
+  "spatial_parity": false,
+  "legacy_spin_parity": false,
+  "spin_parity_orbit_averaging": false,
+  "evaluation_performed": false,
+  "primary_metric": "last_10_mean_energy_per_site",
+  "paired_interpretation": "This arm changes the half-bias parent's hypothesis class through exact internal Z2 constraints and halves many effective degrees of freedom; it is not a capacity-matched performance attribution.",
+  "parent_reference_last_10_energy_per_site": -0.649488410949707,
+  "energy_row_semantics": "row k is sampled before optimizer update k; row 500 is after 499 updates",
+  "failure_policy": "no_retry_no_resume_no_repair_no_fallback",
+  "source_dependencies": {
+    "TKAN/TKAN_NQS/Option05_ForgetBiasInitHalf_L10_H128_S100_T500_Seed101_NoChunk_20260826/forget_bias_model.py": {
+      "sha256": "001c727c0dce711bc9710d4fd59c4676c7247ff289f15070293575d9ccc3d986",
+      "role": "immutable retained half-bias parent model",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ForgetBiasInitHalf_L10_H128_S100_T500_Seed101_NoChunk_20260826/protocol.py": {
+      "sha256": "5e790d2101a5a3b17db5c67192285476625f99d18dade11f3465c98fb98afa3a",
+      "role": "immutable retained half-bias parent protocol",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ForgetBiasInitHalf_L10_H128_S100_T500_Seed101_NoChunk_20260826/results/option05_forget_bias_init_half_l10_h128_s100_t500_seed101_no_chunk_20260826/training.csv": {
+      "sha256": "d97117eb2ef70872a43e439980862cb86831a04a75bb7e5163607af0bbdde473",
+      "role": "locked retained half-bias trajectory",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ForgetBiasInitHalf_L10_H128_S100_T500_Seed101_NoChunk_20260826/results/option05_forget_bias_init_half_l10_h128_s100_t500_seed101_no_chunk_20260826/result.json": {
+      "sha256": "ddaec04c4b43e5782dbfb56a54f725ded7fd53c5dbee00477885dff531f9a29f",
+      "role": "locked retained half-bias result",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/experimental_tkan.py": {
+      "sha256": "1493c6d06c0fca75d5f54ce052468661591540fb5263b6fe540f048bc2cf949c",
+      "role": "immutable parent SineKAN equations and initialization",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_VerticalWrapSpinHidden_L10_H128_S100_T500_Seed101_NoChunk_20260826/vertical_wrap_hidden_model.py": {
+      "sha256": "8e7d68a9aedba679b171e99f2f941d6f02fc3fb617e61d55ca51d16342415879",
+      "role": "immutable retained causal traversal and wrap-hidden equations",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/EKAN_Z2_Option05_NoChunk_L10_H128_S100_T200_Seeds101_103_20260824/z2_ekan.py": {
+      "sha256": "50408b2b64d9dfe7bc4642a03b47ec1adcf017760db4783c2e7615b28e40d4a5",
+      "role": "audited adjacent-pair Z2 Reynolds projector reference",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/physics.py": {
+      "sha256": "9d0ec0574343009f7d5b2b611c3260cebdf102ea903fe7dcfb174fa9aa9c560c",
+      "role": "immutable full-batch periodic Heisenberg local energy",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/train.py": {
+      "sha256": "8f132462fab4807f8d89840e9bcc0d6cc229d94492f6575ce7b96a549e9ad169",
+      "role": "immutable full-batch VMC update",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/HalfBiasWinner_FullZ2_L10_H128_S100_T500_Seed101_NoChunk_20260826/z2_model.py": {
+      "sha256": "82caa855d0793f023db68d813525cddb477b0eef572d690d5253b46ff11526b8",
+      "role": "executed full-Z2 half-bias model",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/HalfBiasWinner_FullZ2_L10_H128_S100_T500_Seed101_NoChunk_20260826/protocol.py": {
+      "sha256": "737104903bb6500389457ac69abaaa5d400e104d9fed93bfa15615b322e9c1fe",
+      "role": "executed locked protocol",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/HalfBiasWinner_FullZ2_L10_H128_S100_T500_Seed101_NoChunk_20260826/run_experiment.py": {
+      "sha256": "2882dd2d9063a8ec7f2b15b7ff66e686f812e22ffc2399b0cfa6e65a5e190884",
+      "role": "executed full-batch runner",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/HalfBiasWinner_FullZ2_L10_H128_S100_T500_Seed101_NoChunk_20260826/LITERATURE_RATIONALE.md": {
+      "sha256": "613a411b870f67dcf2d30de9be42817e24ce8025a2e41865e33e53716168e33e",
+      "role": "symmetry and transfer boundary",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/HalfBiasWinner_FullZ2_L10_H128_S100_T500_Seed101_NoChunk_20260826/README.md": {
+      "sha256": "babe0a42f35f11b788dde3384a5008a5d1d5e3bc9b803ceb03f673a8f04eada1",
+      "role": "experiment contract and verification guide",
+      "verification": "recorded_at_launch"
+    }
+  },
+  "started_at": "2026-08-26T04:44:04.823339+08:00",
+  "python_version": "3.12.3",
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.14.0",
+  "cuda_visible_devices": "1",
+  "visible_gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "print_every": 10,
+  "preflight_symmetry_errors": {
+    "max_global_flip_log_probability_error": 0.0,
+    "max_global_flip_complex_log_psi_error": 7.62939453125e-06
+  }
+}

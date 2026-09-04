@@ -1,0 +1,13 @@
+{
+  "FIGURE_CONTRACT.md": "7d09d9c3e393541fbde66fd49d9599fed3cb5a433f1afdbb1e609c935de13150",
+  "README.md": "2d57eddf48ef8bd380e65183eb9de66d61f0dc1d930e9a7a6d59f0811d9e816d",
+  "analyze_results.py": "da451f6a623e0b7b052db9580bac8b1b15a5184cc931583de8e16e562cba0f07",
+  "model.py": "94673dd4a7236bc8eb08fe9944c102b972c41e9aa8714d047e4dcdb9b7b1c245",
+  "protocol.py": "b25b7bcf438c415ad23171b3b072861492f2e65f60eaa1bb6255aeb8c199ddc7",
+  "run_experiment.py": "9221123322ae547c309824e68432b943467ecc31e28e5d28ab4b0432c4e51768",
+  "scripts/run_position_xy.sh": "698e9bb5cc3320a2ee8fedf9c41128a9a5da9f364d7bec2efdf8da63d6ab5fef",
+  "tests/conftest.py": "170555a37b3fd72e0d1d0ac0e071066bc76299538a2876d34d6fa29095bcbc24",
+  "tests/test_completed_results.py": "0a6326212633db3593631510279a9a252cea829d741f9600693f2297a60439c3",
+  "tests/test_position_model.py": "44d58981d04bcdc757b0cb46129740f75101522cde5d18c9c23e7cabbceefeb1",
+  "verify_sources.py": "29fe78b2a5e3fd75eeba2bfe1e479bd54efc24ab3738d3271e95c75863bf3f11"
+}

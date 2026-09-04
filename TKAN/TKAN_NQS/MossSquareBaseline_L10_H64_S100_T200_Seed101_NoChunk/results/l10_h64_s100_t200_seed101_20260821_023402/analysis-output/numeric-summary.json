@@ -1,0 +1,16 @@
+{
+  "experiment": "moss_square_baseline_l10_h64_s100_t200_seed101_no_chunk",
+  "seed_count": 1,
+  "seed": 101,
+  "chunking_enabled": false,
+  "first_energy_per_site": 0.4693227005004883,
+  "final_energy_per_site": -0.4683818817138672,
+  "best_energy_per_site": -0.4702302551269531,
+  "best_energy_step": 197,
+  "last_10_mean_energy_per_site": -0.46729750823974603,
+  "training_seconds": 27.682442665100098,
+  "training_duration": "0 min 27.7 s",
+  "first_step_seconds": 17.056425094604492,
+  "post_trace_median_step_seconds": 0.05064249038696289,
+  "parameter_count": 50564
+}

@@ -1,0 +1,91 @@
+{
+  "experiment": "bspline_vs_sinekan_l10_h128_s100_t500_seed101_no_chunk_20260825",
+  "arm_id": "wide_bspline",
+  "model_option_id": "option_02_wide_spline",
+  "source_model_modified": false,
+  "structural_config": {
+    "name": "spline_k5_a4_d8_shared_projection_initializer",
+    "units": 128,
+    "sub_kan_input_dim": 4,
+    "sub_kan_output_dim": 8,
+    "branch_specs": [
+      {
+        "kind": "spline",
+        "spline_order": 0
+      },
+      {
+        "kind": "spline",
+        "spline_order": 1
+      },
+      {
+        "kind": "spline",
+        "spline_order": 2
+      },
+      {
+        "kind": "spline",
+        "spline_order": 3
+      },
+      {
+        "kind": "spline",
+        "spline_order": 4
+      }
+    ],
+    "independent_projection_initializers": false,
+    "phase_head": "dense"
+  },
+  "lattice_size": 10,
+  "num_spins": 100,
+  "num_bonds": 200,
+  "boundary_condition": "periodic",
+  "hamiltonian": "square_nearest_neighbour_af_heisenberg",
+  "j1": 1.0,
+  "j2": 0.0,
+  "units": 128,
+  "samples_per_step": 100,
+  "steps": 500,
+  "learning_rate": 0.0005,
+  "learning_rate_schedule": "constant",
+  "optimizer": "Adam",
+  "gradient_clip": [
+    -10.0,
+    10.0
+  ],
+  "seed": 101,
+  "local_energy_batching": "all_samples_all_bonds",
+  "connected_configurations_per_step": 20000,
+  "parameter_count": 57388,
+  "use_complex": true,
+  "apply_marshall_sign": false,
+  "h_symmetries_u1": false,
+  "l_symmetries_c4v": false,
+  "spin_parity": false,
+  "evaluation_performed": false,
+  "energy_row_semantics": "row k is sampled before optimizer update k; row 500 is after 499 updates",
+  "source_dependencies": {
+    "TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/model.py": {
+      "sha256": "62718326d926b8a4d0ac18d10d23f82313e4f7534ba7e8eacbbc1e6479d2c1e8",
+      "role": "unchanged option definitions and autoregressive NQS wrapper"
+    },
+    "TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/experimental_tkan.py": {
+      "sha256": "1493c6d06c0fca75d5f54ce052468661591540fb5263b6fe540f048bc2cf949c",
+      "role": "unchanged B-spline and SineKAN TKAN cells"
+    },
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/physics.py": {
+      "sha256": "9d0ec0574343009f7d5b2b611c3260cebdf102ea903fe7dcfb174fa9aa9c560c",
+      "role": "unchanged full-batch periodic Heisenberg local energy"
+    },
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/train.py": {
+      "sha256": "8f132462fab4807f8d89840e9bcc0d6cc229d94492f6575ce7b96a549e9ad169",
+      "role": "unchanged full-batch VMC update implementation"
+    }
+  },
+  "started_at": "2026-08-25T20:44:48.921298+08:00",
+  "python_version": "3.12.3",
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.14.0",
+  "cuda_visible_devices": "0",
+  "visible_gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "print_every": 10
+}

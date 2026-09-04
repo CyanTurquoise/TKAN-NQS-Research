@@ -1,0 +1,11 @@
+{
+  "steps_completed": 10,
+  "first_energy_per_site": 0.4947720718383789,
+  "final_energy_per_site": 0.49201278686523436,
+  "best_energy_per_site": 0.49201278686523436,
+  "final_minus_first_energy_per_site": -0.002759284973144538,
+  "training_seconds": 286.7554178237915,
+  "post_trace_mean_step_seconds": 16.625491910510593,
+  "checkpoint_written": false,
+  "evaluation_status": "discarded_by_user"
+}

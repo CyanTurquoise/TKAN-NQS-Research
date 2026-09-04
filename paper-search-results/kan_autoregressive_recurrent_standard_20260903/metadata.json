@@ -1,0 +1,18 @@
+{
+  "search_id": "kan_autoregressive_recurrent_standard_20260903",
+  "query": "Research on autoregressive models related to Kolmogorov-Arnold Networks, with preference for LSTM- or GRU-inspired architectures",
+  "tier": "standard",
+  "wall_clock_total_s": 10.2,
+  "papers_evaluated": 179,
+  "papers_in_kg": 179,
+  "highly_relevant_count": 13,
+  "closely_related_count": 36,
+  "coverage_estimate": 0.667,
+  "coverage_ci": [
+    0.58,
+    0.784
+  ],
+  "generated_at": "2026-09-03T08:02:26.576634",
+  "skill_version": "paper-search-pro/2.0",
+  "stop_reason": "budget_max_papers (179/180); discovery_curve_fit_failed"
+}

@@ -1,0 +1,2 @@
+experiment,seed_count,seed,chunking_enabled,first_energy_per_site,final_energy_per_site,best_energy_per_site,best_energy_step,last_10_mean_energy_per_site,training_seconds,training_duration,first_step_seconds,post_trace_median_step_seconds,parameter_count
+moss_square_baseline_l10_h64_s100_t200_seed101_no_chunk,1,101,False,0.4693227005004883,-0.4683818817138672,-0.4702302551269531,197,-0.46729750823974603,27.682442665100098,0 min 27.7 s,17.056425094604492,0.05064249038696289,50564

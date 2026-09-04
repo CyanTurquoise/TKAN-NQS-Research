@@ -1,0 +1,9 @@
+{
+  "parityAffect/model.py": "61a75df391773184b4ab67d759cb10a74900c553f4d272ba6f234e4abacb3896",
+  "parityAffect/physics.py": "951afdddc79e64f5e2639c2ccaa78582f241af50d46d01dd05491eec1f479683",
+  "parityAffect/train.py": "8e4b9d4ddbd95ce879c1eeaec8069f81a8adf984c81d90363aed07f3ea498e40",
+  "parityAffect/evaluate.py": "8ee551bbddb2a91f35d5d92fa48f0b416569e449de8992881c73ea60da887b5b",
+  "parityAffect/protocol.py": "994290163331307c2dba111c5f6e77b58c09c0ef633c5791a783555f3b14dcad",
+  "parityAffect/run_experiment.py": "717b31e595f9394e1d52fa542361d642d652aa869b58029ea8a695f2362f52c2",
+  "TKAN/OriginalModel/tkan/tkan.py": "8e82d5655eb709e2b354c45ebc81f3c26d0f7a7a4a2bed486a6f7c0cf5ceaed5"
+}

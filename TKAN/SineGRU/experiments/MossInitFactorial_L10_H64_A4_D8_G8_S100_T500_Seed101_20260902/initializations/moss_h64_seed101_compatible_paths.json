@@ -1,0 +1,140 @@
+{
+  "seed": 101,
+  "hidden_units": 64,
+  "tensorflow_version": "2.17.1",
+  "python_version": "3.12.3",
+  "tf_use_legacy_keras": "1",
+  "source_model": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/RNN.py",
+  "source_model_sha256": "e0c9d9948808dca5db7265d387ec1836a01c937ff1bbad76f38fc9bdf51ae65f",
+  "snapshot": "initializations/moss_h64_seed101_compatible_paths.npz",
+  "snapshot_sha256": "9ed5e4cf74a043e77751e659675a63a5baea5908a06b0b4a699d7128dd2a4cf6",
+  "checkpoint_loaded": false,
+  "optimizer_updates_before_snapshot": 0,
+  "snapshot_semantics": "fresh untrained original Moss initialization",
+  "mapping": {
+    "candidate_hidden_kernel": "MDPeriodic.W[8:, :]",
+    "update_hidden_kernel": "MDPeriodic.Wg[8:, :]",
+    "candidate_bias": "MDPeriodic.b",
+    "update_bias": "MDPeriodic.bg",
+    "merge_kernel": "MDPeriodic.Wmerge",
+    "amplitude_kernel": "periodic_cMDRNNWavefunction.dense.kernel",
+    "amplitude_bias": "periodic_cMDRNNWavefunction.dense.bias",
+    "phase_kernel": "periodic_cMDRNNWavefunction.dense_phase.kernel",
+    "phase_bias": "periodic_cMDRNNWavefunction.dense_phase.bias"
+  },
+  "candidate_update_kernel_exact_equal": true,
+  "candidate_update_bias_exact_equal": true,
+  "candidate_update_hidden_correlation": 0.9999999999999998,
+  "tensor_metadata": {
+    "candidate_hidden_kernel": {
+      "shape": [
+        256,
+        64
+      ],
+      "dtype": "float32",
+      "sha256": "5b5e629bdcd3080fedda1d24ceb1ce4224e0ded91095413ae96ae503cae2e9a7"
+    },
+    "update_hidden_kernel": {
+      "shape": [
+        256,
+        64
+      ],
+      "dtype": "float32",
+      "sha256": "5b5e629bdcd3080fedda1d24ceb1ce4224e0ded91095413ae96ae503cae2e9a7"
+    },
+    "candidate_bias": {
+      "shape": [
+        64
+      ],
+      "dtype": "float32",
+      "sha256": "25e4aff5e54cfa654b8818977888260190aa57457b32f8c34e0e16fa03a74bfd"
+    },
+    "update_bias": {
+      "shape": [
+        64
+      ],
+      "dtype": "float32",
+      "sha256": "25e4aff5e54cfa654b8818977888260190aa57457b32f8c34e0e16fa03a74bfd"
+    },
+    "merge_kernel": {
+      "shape": [
+        256,
+        64
+      ],
+      "dtype": "float32",
+      "sha256": "86779e183085ed62a6ba157112f7fc02d67750490422a575b18eb267ec84232b"
+    },
+    "amplitude_kernel": {
+      "shape": [
+        64,
+        2
+      ],
+      "dtype": "float32",
+      "sha256": "4a06f8d805a0987866ccb74c2b567d8fb83e3264e2b4dad703cb200edf0c9a20"
+    },
+    "amplitude_bias": {
+      "shape": [
+        2
+      ],
+      "dtype": "float32",
+      "sha256": "24e76ceeb26216c9cbcdc9cbb67490a1b8488806d54bbe5f18f665132cb815d3"
+    },
+    "phase_kernel": {
+      "shape": [
+        64,
+        2
+      ],
+      "dtype": "float32",
+      "sha256": "979a64508a338d7fef361535eaff3701e5ca56cdd039505e59167950dd69a87a"
+    },
+    "phase_bias": {
+      "shape": [
+        2
+      ],
+      "dtype": "float32",
+      "sha256": "24e76ceeb26216c9cbcdc9cbb67490a1b8488806d54bbe5f18f665132cb815d3"
+    },
+    "moss_full_candidate_kernel": {
+      "shape": [
+        264,
+        64
+      ],
+      "dtype": "float32",
+      "sha256": "b979904feff2fc1f540b784b4374cc9387a47b5af358c7629713fab5c13fe7ff"
+    },
+    "moss_full_update_kernel": {
+      "shape": [
+        264,
+        64
+      ],
+      "dtype": "float32",
+      "sha256": "b979904feff2fc1f540b784b4374cc9387a47b5af358c7629713fab5c13fe7ff"
+    }
+  },
+  "reference_configurations": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      1.0,
+      0.0
+    ]
+  ],
+  "reference_log_probability": [
+    -2.2676007747650146,
+    -2.852473735809326
+  ],
+  "reference_log_psi_real": [
+    -1.1338003873825073,
+    -1.426236867904663
+  ],
+  "reference_log_psi_imag": [
+    0.8462432622909546,
+    1.3725439310073853
+  ]
+}

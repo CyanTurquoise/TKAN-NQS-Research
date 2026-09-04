@@ -1,0 +1,26 @@
+{
+  "model": "coupling_conditioned_periodic_rnn",
+  "framework": "pytorch_2.11.0+cu128",
+  "hamiltonian": "square_j1_j2",
+  "j1": 1.0,
+  "couplings": [
+    0.0,
+    0.5
+  ],
+  "units": 128,
+  "samples": 100,
+  "energy_sample_chunk": 100,
+  "bond_chunk": 32,
+  "variance_weight": 0.01,
+  "gradient_weight": 0.001,
+  "learning_rate": 5e-05,
+  "eval_samples_per_coupling": 10000,
+  "eval_chunk": 100,
+  "dmrg_loss_enabled": false,
+  "apply_ms": false,
+  "h_symmetries": false,
+  "l_symmetries": false,
+  "seed": 991,
+  "initialization": "/path/to/local-home/\u684c\u9762/UHFRNN/parityAffect/RNN_PINN_J1J2_PhysicsOnly_PyTorch/tf_initialization_seed991.npz",
+  "initialization_sha256": "d978d422de8791b445900d5be95808d038f1db68daffc50d813508fd582ea99c"
+}

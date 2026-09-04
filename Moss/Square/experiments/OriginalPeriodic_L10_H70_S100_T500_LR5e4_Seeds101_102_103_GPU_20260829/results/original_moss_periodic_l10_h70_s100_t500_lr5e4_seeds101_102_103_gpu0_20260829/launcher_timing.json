@@ -1,0 +1,65 @@
+{
+  "seeds": [
+    101,
+    102,
+    103
+  ],
+  "execution": "sequential on the same visible CUDA GPU",
+  "cuda_visible_devices": "0",
+  "started_at": "2026-08-29T21:33:21.520471+08:00",
+  "finished_at": "2026-08-29T21:35:41.839254+08:00",
+  "total_wall_seconds": 140.31877664104104,
+  "runs": [
+    {
+      "seed": 101,
+      "output": "results/original_moss_periodic_l10_h70_s100_t500_lr5e4_seeds101_102_103_gpu0_20260829/seed_101",
+      "command": [
+        "/path/to/local-home/\u684c\u9762/TKAN/TKAN/Env/MossTF217/bin/python",
+        "-u",
+        "-B",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/OriginalPeriodic_L10_H70_S100_T500_LR5e4_Seeds101_102_103_GPU_20260829/run_experiment.py",
+        "--seed",
+        "101",
+        "--output",
+        "results/original_moss_periodic_l10_h70_s100_t500_lr5e4_seeds101_102_103_gpu0_20260829/seed_101"
+      ],
+      "started_at": "2026-08-29T21:33:21.520498+08:00",
+      "finished_at": "2026-08-29T21:34:08.402257+08:00",
+      "process_wall_seconds": 46.88176798587665
+    },
+    {
+      "seed": 102,
+      "output": "results/original_moss_periodic_l10_h70_s100_t500_lr5e4_seeds101_102_103_gpu0_20260829/seed_102",
+      "command": [
+        "/path/to/local-home/\u684c\u9762/TKAN/TKAN/Env/MossTF217/bin/python",
+        "-u",
+        "-B",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/OriginalPeriodic_L10_H70_S100_T500_LR5e4_Seeds101_102_103_GPU_20260829/run_experiment.py",
+        "--seed",
+        "102",
+        "--output",
+        "results/original_moss_periodic_l10_h70_s100_t500_lr5e4_seeds101_102_103_gpu0_20260829/seed_102"
+      ],
+      "started_at": "2026-08-29T21:34:08.402318+08:00",
+      "finished_at": "2026-08-29T21:34:55.093475+08:00",
+      "process_wall_seconds": 46.6911711958237
+    },
+    {
+      "seed": 103,
+      "output": "results/original_moss_periodic_l10_h70_s100_t500_lr5e4_seeds101_102_103_gpu0_20260829/seed_103",
+      "command": [
+        "/path/to/local-home/\u684c\u9762/TKAN/TKAN/Env/MossTF217/bin/python",
+        "-u",
+        "-B",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/OriginalPeriodic_L10_H70_S100_T500_LR5e4_Seeds101_102_103_GPU_20260829/run_experiment.py",
+        "--seed",
+        "103",
+        "--output",
+        "results/original_moss_periodic_l10_h70_s100_t500_lr5e4_seeds101_102_103_gpu0_20260829/seed_103"
+      ],
+      "started_at": "2026-08-29T21:34:55.093539+08:00",
+      "finished_at": "2026-08-29T21:35:41.839234+08:00",
+      "process_wall_seconds": 46.74570457590744
+    }
+  ]
+}

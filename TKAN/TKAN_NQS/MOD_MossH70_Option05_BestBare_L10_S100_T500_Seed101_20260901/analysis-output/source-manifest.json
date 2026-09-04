@@ -1,0 +1,114 @@
+{
+  "paper": {
+    "path": "/path/to/private-attachments/t2cg-kr7y.pdf",
+    "sha256": "b259f67cc45099844f14d017412e0ea6a2deaf76618539fac97f47922a94042a",
+    "doi": "10.1103/t2cg-kr7y"
+  },
+  "artifacts": [
+    {
+      "family": "Moss H70",
+      "role": "softmax_training",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/TKAN/TKAN_NQS/MossSquareBaseline_L10_H70_S100_T200_Seed101_NoChunk/results/l10_h70_s100_t500_seed101_bare_no_marshall_20260825/training.csv",
+      "sha256": "ff618237868a66a3ed8722ad74edd7854a8f52f8dae0352dc7d0f6a4f4644275",
+      "bytes": 71940
+    },
+    {
+      "family": "Moss H70",
+      "role": "softmax_result",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/TKAN/TKAN_NQS/MossSquareBaseline_L10_H70_S100_T200_Seed101_NoChunk/results/l10_h70_s100_t500_seed101_bare_no_marshall_20260825/result.json",
+      "sha256": "18e977b3a4523ed9437478acb09eb116384d5f23187039c8e6ae32b30a5f7db5",
+      "bytes": 3273
+    },
+    {
+      "family": "Moss H70",
+      "role": "mod_training",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/TKAN/TKAN_NQS/MOD_MossH70_Option05_BestBare_L10_S100_T500_Seed101_20260901/results/moss_h70_mod/training.csv",
+      "sha256": "be63cc2b1f558746a307beecca894f6acf70cfc2d10d4319426b0cb6b93cb07f",
+      "bytes": 73508
+    },
+    {
+      "family": "Moss H70",
+      "role": "mod_result",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/TKAN/TKAN_NQS/MOD_MossH70_Option05_BestBare_L10_S100_T500_Seed101_20260901/results/moss_h70_mod/result.json",
+      "sha256": "380384a90f92a427f30d6ff8efc5cb7175e13d5f19f42ad97934b0a6b282a277",
+      "bytes": 6729
+    },
+    {
+      "family": "Moss H70",
+      "role": "mod_protocol",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/TKAN/TKAN_NQS/MOD_MossH70_Option05_BestBare_L10_S100_T500_Seed101_20260901/results/moss_h70_mod/protocol.json",
+      "sha256": "6f2dd459f9b734ca4af25545c36c87ac5266f8b579ec17a53326e970bebec346",
+      "bytes": 5546
+    },
+    {
+      "family": "Option 5 H128",
+      "role": "softmax_training",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/TKAN/TKAN_NQS/BSpline_vs_SineKAN_L10_H128_S100_T500_Seed101_NoChunk_20260825/results/bspline_vs_sinekan_l10_h128_s100_t500_seed101_no_chunk_20260825/wide_sinekan/training.csv",
+      "sha256": "63199380384f99e0a85e6e2da9bbc442f960ef539f40025ef8ca5d7b6d318049",
+      "bytes": 73645
+    },
+    {
+      "family": "Option 5 H128",
+      "role": "softmax_result",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/TKAN/TKAN_NQS/BSpline_vs_SineKAN_L10_H128_S100_T500_Seed101_NoChunk_20260825/results/bspline_vs_sinekan_l10_h128_s100_t500_seed101_no_chunk_20260825/wide_sinekan/result.json",
+      "sha256": "ce5363cd5c96c09f3af51d21b1008aeee4b5b586050876fc2adaa8fe501fa7ff",
+      "bytes": 3715
+    },
+    {
+      "family": "Option 5 H128",
+      "role": "mod_training",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/TKAN/TKAN_NQS/MOD_MossH70_Option05_BestBare_L10_S100_T500_Seed101_20260901/results/option5_mod/training.csv",
+      "sha256": "31f7d4c134335ba4eb72efecee827152648c0681db4d38abbd3099ec5b864a97",
+      "bytes": 74715
+    },
+    {
+      "family": "Option 5 H128",
+      "role": "mod_result",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/TKAN/TKAN_NQS/MOD_MossH70_Option05_BestBare_L10_S100_T500_Seed101_20260901/results/option5_mod/result.json",
+      "sha256": "3bee75c160d5035485ac0d4c3e6335b7f60e500548cb54bee2aa85858d8c95d7",
+      "bytes": 7183
+    },
+    {
+      "family": "Option 5 H128",
+      "role": "mod_protocol",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/TKAN/TKAN_NQS/MOD_MossH70_Option05_BestBare_L10_S100_T500_Seed101_20260901/results/option5_mod/protocol.json",
+      "sha256": "6e475ef47f257dfba15ddf34844080358835d4bf43d21f31f0aad006c7eedf0d",
+      "bytes": 5630
+    },
+    {
+      "family": "Best bare H128",
+      "role": "softmax_training",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/TKAN/TKAN_NQS/Option05_ForgetBiasInitHalf_L10_H128_S100_T500_Seed101_NoChunk_20260826/results/option05_forget_bias_init_half_l10_h128_s100_t500_seed101_no_chunk_20260826/training.csv",
+      "sha256": "d97117eb2ef70872a43e439980862cb86831a04a75bb7e5163607af0bbdde473",
+      "bytes": 73496
+    },
+    {
+      "family": "Best bare H128",
+      "role": "softmax_result",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/TKAN/TKAN_NQS/Option05_ForgetBiasInitHalf_L10_H128_S100_T500_Seed101_NoChunk_20260826/results/option05_forget_bias_init_half_l10_h128_s100_t500_seed101_no_chunk_20260826/result.json",
+      "sha256": "ddaec04c4b43e5782dbfb56a54f725ded7fd53c5dbee00477885dff531f9a29f",
+      "bytes": 10308
+    },
+    {
+      "family": "Best bare H128",
+      "role": "mod_training",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/TKAN/TKAN_NQS/MOD_MossH70_Option05_BestBare_L10_S100_T500_Seed101_20260901/results/best_bare_mod/training.csv",
+      "sha256": "3a5d43e17e91ffc947b467eb329420cab429463dfabdb51599972f48229e87cf",
+      "bytes": 73551
+    },
+    {
+      "family": "Best bare H128",
+      "role": "mod_result",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/TKAN/TKAN_NQS/MOD_MossH70_Option05_BestBare_L10_S100_T500_Seed101_20260901/results/best_bare_mod/result.json",
+      "sha256": "44ef0907b7334e317e153efab88445d04abded431b6492d2a02eec67504760ed",
+      "bytes": 10910
+    },
+    {
+      "family": "Best bare H128",
+      "role": "mod_protocol",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/TKAN/TKAN_NQS/MOD_MossH70_Option05_BestBare_L10_S100_T500_Seed101_20260901/results/best_bare_mod/protocol.json",
+      "sha256": "cff54107959a8710e357958a13d5868cbad81830c3e3f2d0e6e0d26acdced868",
+      "bytes": 9729
+    }
+  ]
+}

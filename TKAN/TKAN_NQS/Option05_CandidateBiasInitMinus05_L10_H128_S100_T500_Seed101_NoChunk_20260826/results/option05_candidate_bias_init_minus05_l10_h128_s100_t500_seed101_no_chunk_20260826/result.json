@@ -1,0 +1,186 @@
+{
+  "experiment": "option05_candidate_bias_init_minus_05_l10_h128_s100_t500_seed101_no_chunk_20260826",
+  "model": "option05_half_forget_bias_candidate_bias_minus_05",
+  "source_model_modified": false,
+  "isolated_change": {
+    "location": "initial packed main candidate-bias block",
+    "bias_slice": [
+      256,
+      384
+    ],
+    "parent_initial_value": 0.0,
+    "variant_initial_value": -0.5,
+    "trainable_parameters_added": 0,
+    "equations_changed": false,
+    "unchanged": [
+      "input-bias block remains zero",
+      "forget-bias block remains 0.5",
+      "sigmoid candidate activation",
+      "candidate_kan_scale and kan_cell_write_scale remain zero-start trainable scalars",
+      "all other initialized tensor values and model equations",
+      "0.12x probability head and phase head",
+      "Hamiltonian optimizer and VMC estimator"
+    ],
+    "evidence_boundary": "generic activation literature identifies nonzero-mean sigmoid drift, but no primary TKAN or NQS study prescribes a negative candidate bias; -0.5 is a conservative code-diagnostic probe"
+  },
+  "lattice_size": 10,
+  "num_spins": 100,
+  "num_bonds": 200,
+  "boundary_condition": "periodic",
+  "hamiltonian": "square_nearest_neighbour_af_heisenberg",
+  "j1": 1.0,
+  "j2": 0.0,
+  "units": 128,
+  "samples_per_step": 100,
+  "steps": 500,
+  "learning_rate": 0.0005,
+  "learning_rate_schedule": "constant",
+  "optimizer": "Adam",
+  "gradient_clip": [
+    -10.0,
+    10.0
+  ],
+  "seed": 101,
+  "local_energy_batching": "all_samples_all_bonds",
+  "connected_configurations_per_step": 20000,
+  "chunking": false,
+  "parameter_count": 60475,
+  "moss_parameter_count": 60344,
+  "parameter_difference_vs_moss": 131,
+  "use_complex": true,
+  "apply_marshall_sign": false,
+  "h_symmetries_u1": false,
+  "l_symmetries_c4v": false,
+  "spin_parity": false,
+  "global_spin_flip_z2": false,
+  "evaluation_performed": false,
+  "primary_metric": "last_10_mean_energy_per_site",
+  "advance_gate": {
+    "beat_forget_bias_parent": -0.649488410949707,
+    "complete_stage1_beat_moss": -0.6533686981201171,
+    "direction": "lower_is_better"
+  },
+  "energy_row_semantics": "row k is sampled before optimizer update k; row 500 is after 499 updates",
+  "source_dependencies": {
+    "TKAN/TKAN_NQS/Option05_ProbabilityHeadInitFine_L10_H128_S100_T500_Seed101_NoChunk_20260826/init_models.py": {
+      "sha256": "49a53b97840a3e9de6979f0d8d3dee60e30b8941f3ab9df1bf11104deb10c420",
+      "role": "unchanged 0.12x probability-head ancestor",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_KANCellWriteResidual_L10_H128_S100_T500_Seed101_NoChunk_20260825/cell_write_model.py": {
+      "sha256": "f4304d6b06ef203ab1d1574ca27d31ba0dc16e3b8d4124d64ada5c285034ef20",
+      "role": "unchanged candidate and cell-write equations",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_VerticalWrapSpinHidden_L10_H128_S100_T500_Seed101_NoChunk_20260826/vertical_wrap_hidden_model.py": {
+      "sha256": "8e7d68a9aedba679b171e99f2f941d6f02fc3fb617e61d55ca51d16342415879",
+      "role": "unchanged recurrent equations and traversal",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ForgetBiasInitHalf_L10_H128_S100_T500_Seed101_NoChunk_20260826/forget_bias_model.py": {
+      "sha256": "001c727c0dce711bc9710d4fd59c4676c7247ff289f15070293575d9ccc3d986",
+      "role": "unchanged half-forget-bias parent model",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ForgetBiasInitHalf_L10_H128_S100_T500_Seed101_NoChunk_20260826/protocol.py": {
+      "sha256": "5e790d2101a5a3b17db5c67192285476625f99d18dade11f3465c98fb98afa3a",
+      "role": "locked half-forget-bias parent protocol",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/physics.py": {
+      "sha256": "9d0ec0574343009f7d5b2b611c3260cebdf102ea903fe7dcfb174fa9aa9c560c",
+      "role": "unchanged full-batch Heisenberg local energy",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/train.py": {
+      "sha256": "8f132462fab4807f8d89840e9bcc0d6cc229d94492f6575ce7b96a549e9ad169",
+      "role": "unchanged full-batch VMC update",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ForgetBiasInitHalf_L10_H128_S100_T500_Seed101_NoChunk_20260826/results/option05_forget_bias_init_half_l10_h128_s100_t500_seed101_no_chunk_20260826/training.csv": {
+      "sha256": "d97117eb2ef70872a43e439980862cb86831a04a75bb7e5163607af0bbdde473",
+      "role": "locked half-forget-bias parent trajectory",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ForgetBiasInitHalf_L10_H128_S100_T500_Seed101_NoChunk_20260826/results/option05_forget_bias_init_half_l10_h128_s100_t500_seed101_no_chunk_20260826/result.json": {
+      "sha256": "ddaec04c4b43e5782dbfb56a54f725ded7fd53c5dbee00477885dff531f9a29f",
+      "role": "locked half-forget-bias parent result",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/MossSquareBaseline_L10_H70_S100_T200_Seed101_NoChunk/results/l10_h70_s100_t500_seed101_bare_no_marshall_20260825/result.json": {
+      "sha256": "18e977b3a4523ed9437478acb09eb116384d5f23187039c8e6ae32b30a5f7db5",
+      "role": "locked bare Moss comparison result",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_CandidateBiasInitMinus05_L10_H128_S100_T500_Seed101_NoChunk_20260826/candidate_bias_model.py": {
+      "sha256": "df790983b21985a8e4022976241dcebe7faa9e8e37b460b4070845eab2fda450",
+      "role": "executed candidate-bias initialization model",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/Option05_CandidateBiasInitMinus05_L10_H128_S100_T500_Seed101_NoChunk_20260826/protocol.py": {
+      "sha256": "99e61f270561a676565e5d3ccaac561610cb3f7ab81ac533d459c4a04b15edf8",
+      "role": "executed locked protocol",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/Option05_CandidateBiasInitMinus05_L10_H128_S100_T500_Seed101_NoChunk_20260826/run_experiment.py": {
+      "sha256": "50e66a4cfd45e2c2a14d0f94a297dd627d5904479261a5bfa3e78d8d52b50920",
+      "role": "executed full-batch runner",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/Option05_CandidateBiasInitMinus05_L10_H128_S100_T500_Seed101_NoChunk_20260826/LITERATURE_RATIONALE.md": {
+      "sha256": "0054f453daf6af1a3282f818909bb22b56b354137c7ad43bc52cfd18727bcdec",
+      "role": "primary literature and evidence boundary",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/Option05_CandidateBiasInitMinus05_L10_H128_S100_T500_Seed101_NoChunk_20260826/README.md": {
+      "sha256": "3f39bc82d522ed33975db1260d081be54e56f1729d4b8fbde2784ec8d5a93fd9",
+      "role": "experiment handoff and launch command",
+      "verification": "recorded_at_launch"
+    }
+  },
+  "started_at": "2026-08-26T03:34:47.333637+08:00",
+  "python_version": "3.12.3",
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.14.0",
+  "cuda_visible_devices": "0",
+  "visible_gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "print_every": 10,
+  "initial_statistics": {
+    "input_bias_mean": 0.0,
+    "forget_bias_mean": 0.5,
+    "candidate_bias_mean": -0.5,
+    "candidate_kan_scale": 0.0,
+    "kan_cell_write_scale": 0.0
+  },
+  "training_rows": 500,
+  "preflight_sample_shape": [
+    2,
+    100
+  ],
+  "first_energy_per_site": 0.4937348556518555,
+  "final_energy_per_site": -0.6422784423828125,
+  "best_energy_per_site": -0.6495086669921875,
+  "best_energy_step": 495,
+  "last_10_mean_energy_per_site": -0.6444348373413085,
+  "last_20_mean_energy_per_site": -0.6440516872406006,
+  "final_minus_first_energy_per_site": -1.136013298034668,
+  "final_sampled_entropy_proxy_nats": 59.336952209472656,
+  "last_10_mean_sampled_entropy_proxy_nats": 59.274783325195315,
+  "training_seconds": 149.81683922884986,
+  "training_wall_seconds": 149.83473494369537,
+  "first_step_seconds": 5.182346623390913,
+  "post_trace_median_step_seconds": 0.28724683076143265,
+  "wall_seconds": 153.9673769241199,
+  "finished_at": "2026-08-26T03:37:21.301026+08:00",
+  "checkpoint": "results/option05_candidate_bias_init_minus05_l10_h128_s100_t500_seed101_no_chunk_20260826/checkpoint/model",
+  "final_candidate_bias_mean": -0.49308159947395325,
+  "final_candidate_kan_scale": 0.06118650734424591,
+  "final_kan_cell_write_scale": 0.09836222976446152,
+  "trainable_variable_devices": [
+    "/job:localhost/replica:0/task:0/device:GPU:0"
+  ],
+  "beat_forget_bias_parent": false,
+  "stage1_gate_beat_moss": false
+}

@@ -1,0 +1,27 @@
+{
+  "variant": "baseline_softmax_adam",
+  "source_checkpoint": "/path/to/local-home/\u684c\u9762/TKAN/TKAN/SineGRU/experiments/L10_H64_A4_D8_G8_S100_T500_LR5e4_Seed101_GPU_20260829/results/l10_h64_a4_d8_g8_s100_t500_lr5e4_seed101_gpu1_20260829/checkpoint/model",
+  "cuda_visible_devices": "1",
+  "parameter_count": 56540,
+  "diagnostics": {
+    "samples": 100,
+    "seed": 1901,
+    "unique_configurations": 7,
+    "largest_configuration_fraction": 0.74,
+    "exact_neel_fraction": 0.91,
+    "mean_absolute_staggered_magnetization": 0.998199999332428,
+    "mean_absolute_magnetization": 0.0017999999690800905,
+    "entropy_proxy_nats": 1.0287505388259888,
+    "energy_per_site": -0.49843519926071167,
+    "energy_std_per_site": 0.005715297535061836,
+    "diagonal_per_site": -0.498199999332428,
+    "offdiagonal_real_per_site": -0.00023520672402810305,
+    "offdiagonal_imag_per_site": 8.217254799092188e-05,
+    "opposite_bond_fraction": 0.998199999332428,
+    "mean_ratio_magnitude_opposite": 0.00044531881576403975,
+    "median_ratio_magnitude_opposite": 6.195673449838068e-06,
+    "mean_cos_flip_phase_opposite": -0.2081160843372345,
+    "mean_circular_error_to_pi_radians": 1.3139203786849976,
+    "rms_circular_error_to_pi_radians": 1.5051900148391724
+  }
+}

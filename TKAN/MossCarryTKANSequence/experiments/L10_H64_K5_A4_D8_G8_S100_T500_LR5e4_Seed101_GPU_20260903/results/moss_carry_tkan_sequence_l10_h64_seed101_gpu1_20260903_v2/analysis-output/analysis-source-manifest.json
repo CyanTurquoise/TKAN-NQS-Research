@@ -1,0 +1,12 @@
+{
+  "TKAN/MossCarryTKANSequence/model.py": "4f3c6f878f64cbe9b9da8e616b9e2708cfdcea4c3ce6825deacf2be7a1a0b9b6",
+  "TKAN/MossCarryTKANSequence/nqs.py": "7b7b7a1df4e54c259a6565398817f9ec42d725784ccde376fd22f95f736fdb90",
+  "TKAN/MossCarryTKANSequence/initialization.py": "ea43c92c7f9123853808b154525ee9fa22c617ad7df75c80698a0101225920a4",
+  "experiment/protocol.py": "e36546de86c8a59413d59313eba38bb6490474af93b7c129d3744e81d4431c03",
+  "experiment/physics.py": "4847c549e831a0ddfd06f022c89d903c2387cf4e033a7aa37a565dc81a1918a4",
+  "experiment/train.py": "e3f6a0e75f7fd2f7d5a875f9f3eb222daeb6f00ac0a125a0a35c779764b5a279",
+  "experiment/run_experiment.py": "813e808ac0ea803b952512999807b72e294090aa63d132766a27ffae81d02ac3",
+  "experiment/evaluate_checkpoint.py": "265503f13bff42ffdc956d4f1606077f248925886dc76cfb0e612de4477a2040",
+  "experiment/run_all.py": "2c61ea0a204d5db3ef06ad1ce58773241a9c6d751095e6cc05f8a8b961d8bdc0",
+  "experiment/analyze_results.py": "9861bc23ed630f4c1a5d9a2371a957e5c4da74dfd6ae591d4bbcebeb22e5732e"
+}

@@ -1,0 +1,23 @@
+{
+  "avg4": {
+    "last_10_delta_vs_control": 0.009458740234375096,
+    "last_50_delta_vs_control": 0.011793270111083887,
+    "diagnostic_delta_vs_control": 0.0038286447525024414,
+    "timing_comparable_to_control": false,
+    "descriptive_last_10_improvement": false
+  },
+  "two_dir": {
+    "last_10_delta_vs_control": 0.058621334075927845,
+    "last_50_delta_vs_control": 0.06011390304565423,
+    "diagnostic_delta_vs_control": 0.05418497323989868,
+    "timing_comparable_to_control": false,
+    "descriptive_last_10_improvement": false
+  },
+  "four_dir": {
+    "last_10_delta_vs_control": 0.11568347930908207,
+    "last_50_delta_vs_control": 0.10816034469604474,
+    "diagnostic_delta_vs_control": 0.12485012412071228,
+    "timing_comparable_to_control": false,
+    "descriptive_last_10_improvement": false
+  }
+}

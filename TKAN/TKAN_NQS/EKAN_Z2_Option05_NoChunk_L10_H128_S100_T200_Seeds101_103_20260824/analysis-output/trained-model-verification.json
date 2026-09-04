@@ -1,0 +1,103 @@
+{
+  "checkpoints_verified": 9,
+  "experiment": "ekan_z2_staticgrid_option05_l10_h128_s100_t200_seeds101_103_20260824",
+  "rows": [
+    {
+      "arm_id": "baseline_option05",
+      "checkpoint": "results/ekan_z2_staticgrid_option05_l10_h128_s100_t200_seeds101_103_20260824/baseline_option05/seed_101/checkpoint/model",
+      "checkpoint_restored": true,
+      "experiment": "ekan_z2_staticgrid_option05_l10_h128_s100_t200_seeds101_103_20260824",
+      "maximum_global_log_probability_flip_error": 15.838287353515625,
+      "maximum_global_log_psi_flip_error": 40.853023529052734,
+      "scores_finite": true,
+      "seed": 101
+    },
+    {
+      "arm_id": "baseline_option05",
+      "checkpoint": "results/ekan_z2_staticgrid_option05_l10_h128_s100_t200_seeds101_103_20260824/baseline_option05/seed_102/checkpoint/model",
+      "checkpoint_restored": true,
+      "experiment": "ekan_z2_staticgrid_option05_l10_h128_s100_t200_seeds101_103_20260824",
+      "maximum_global_log_probability_flip_error": 6.4984588623046875,
+      "maximum_global_log_psi_flip_error": 28.44955825805664,
+      "scores_finite": true,
+      "seed": 102
+    },
+    {
+      "arm_id": "baseline_option05",
+      "checkpoint": "results/ekan_z2_staticgrid_option05_l10_h128_s100_t200_seeds101_103_20260824/baseline_option05/seed_103/checkpoint/model",
+      "checkpoint_restored": true,
+      "experiment": "ekan_z2_staticgrid_option05_l10_h128_s100_t200_seeds101_103_20260824",
+      "maximum_global_log_probability_flip_error": 19.86590576171875,
+      "maximum_global_log_psi_flip_error": 50.1219596862793,
+      "scores_finite": true,
+      "seed": 103
+    },
+    {
+      "arm_id": "dropin_z2_ekan",
+      "checkpoint": "results/ekan_z2_staticgrid_option05_l10_h128_s100_t200_seeds101_103_20260824/dropin_z2_ekan/seed_101/checkpoint/model",
+      "checkpoint_restored": true,
+      "experiment": "ekan_z2_staticgrid_option05_l10_h128_s100_t200_seeds101_103_20260824",
+      "maximum_branch_z2_error": 0.0,
+      "maximum_global_log_probability_flip_error": 1.773529052734375,
+      "maximum_global_log_psi_flip_error": 14.400422096252441,
+      "scores_finite": true,
+      "seed": 101
+    },
+    {
+      "arm_id": "dropin_z2_ekan",
+      "checkpoint": "results/ekan_z2_staticgrid_option05_l10_h128_s100_t200_seeds101_103_20260824/dropin_z2_ekan/seed_102/checkpoint/model",
+      "checkpoint_restored": true,
+      "experiment": "ekan_z2_staticgrid_option05_l10_h128_s100_t200_seeds101_103_20260824",
+      "maximum_branch_z2_error": 0.0,
+      "maximum_global_log_probability_flip_error": 3.0433120727539062,
+      "maximum_global_log_psi_flip_error": 24.502532958984375,
+      "scores_finite": true,
+      "seed": 102
+    },
+    {
+      "arm_id": "dropin_z2_ekan",
+      "checkpoint": "results/ekan_z2_staticgrid_option05_l10_h128_s100_t200_seeds101_103_20260824/dropin_z2_ekan/seed_103/checkpoint/model",
+      "checkpoint_restored": true,
+      "experiment": "ekan_z2_staticgrid_option05_l10_h128_s100_t200_seeds101_103_20260824",
+      "maximum_branch_z2_error": 0.0,
+      "maximum_global_log_probability_flip_error": 2.233489990234375,
+      "maximum_global_log_psi_flip_error": 15.914751052856445,
+      "scores_finite": true,
+      "seed": 103
+    },
+    {
+      "arm_id": "full_z2_ekan",
+      "checkpoint": "results/ekan_z2_staticgrid_option05_l10_h128_s100_t200_seeds101_103_20260824/full_z2_ekan/seed_101/checkpoint/model",
+      "checkpoint_restored": true,
+      "experiment": "ekan_z2_staticgrid_option05_l10_h128_s100_t200_seeds101_103_20260824",
+      "maximum_branch_z2_error": 0.0,
+      "maximum_global_log_probability_flip_error": 1.52587890625e-05,
+      "maximum_global_log_psi_flip_error": 7.62939453125e-06,
+      "scores_finite": true,
+      "seed": 101
+    },
+    {
+      "arm_id": "full_z2_ekan",
+      "checkpoint": "results/ekan_z2_staticgrid_option05_l10_h128_s100_t200_seeds101_103_20260824/full_z2_ekan/seed_102/checkpoint/model",
+      "checkpoint_restored": true,
+      "experiment": "ekan_z2_staticgrid_option05_l10_h128_s100_t200_seeds101_103_20260824",
+      "maximum_branch_z2_error": 0.0,
+      "maximum_global_log_probability_flip_error": 2.288818359375e-05,
+      "maximum_global_log_psi_flip_error": 1.1444091796875e-05,
+      "scores_finite": true,
+      "seed": 102
+    },
+    {
+      "arm_id": "full_z2_ekan",
+      "checkpoint": "results/ekan_z2_staticgrid_option05_l10_h128_s100_t200_seeds101_103_20260824/full_z2_ekan/seed_103/checkpoint/model",
+      "checkpoint_restored": true,
+      "experiment": "ekan_z2_staticgrid_option05_l10_h128_s100_t200_seeds101_103_20260824",
+      "maximum_branch_z2_error": 0.0,
+      "maximum_global_log_probability_flip_error": 1.52587890625e-05,
+      "maximum_global_log_psi_flip_error": 1.078959303413285e-05,
+      "scores_finite": true,
+      "seed": 103
+    }
+  ],
+  "z2_float32_tolerance": 3e-05
+}

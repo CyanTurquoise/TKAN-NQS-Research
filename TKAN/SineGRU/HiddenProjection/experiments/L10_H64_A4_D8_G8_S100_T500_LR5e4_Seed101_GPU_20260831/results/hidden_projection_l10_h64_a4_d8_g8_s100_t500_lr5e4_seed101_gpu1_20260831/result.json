@@ -1,0 +1,130 @@
+{
+  "experiment": "hidden_projection_l10_h64_a4_d8_g8_s100_t500_lr5e4_seed101_gpu_20260831",
+  "model": "PeriodicHiddenProjectionSineGRUNQS",
+  "source_model_modified": false,
+  "parent_model": "PeriodicSineGRUNQS",
+  "isolated_change": {
+    "branch_hidden_kernel": [
+      5,
+      256,
+      4
+    ],
+    "hidden_context": "concat_four_spatial_hidden_states",
+    "hidden_context_dim": 256,
+    "branch_input_dim_unchanged": 4,
+    "initializer": "GlorotUniform",
+    "initializer_seed_offset": 11,
+    "trainable_parameters_added_per_branch": 1024,
+    "trainable_parameters_added_total": 5120,
+    "bias_added": false
+  },
+  "lattice_size": 10,
+  "num_spins": 100,
+  "boundary_condition": "periodic",
+  "hamiltonian": "square_nearest_neighbour_af_heisenberg",
+  "j": 1.0,
+  "num_bonds": 200,
+  "hidden_units": 64,
+  "branch_input_dim": 4,
+  "branch_output_dim": 8,
+  "grid_size": 8,
+  "num_branches": 5,
+  "samples_per_step": 100,
+  "steps": 500,
+  "learning_rate": 0.0005,
+  "learning_rate_schedule": "constant",
+  "optimizer": "Adam",
+  "gradient_clip": null,
+  "seed": 101,
+  "parameter_count": 61660,
+  "use_complex": true,
+  "apply_marshall_sign": false,
+  "h_symmetries_u1": false,
+  "l_symmetries_c4v": false,
+  "spin_parity": false,
+  "local_energy_batching": "all_samples_all_bonds",
+  "connected_configurations_per_step": 20000,
+  "probability_clipping": false,
+  "evaluation_performed": false,
+  "energy_row_semantics": "row k is sampled before optimizer update k; the final row is before the final update and the checkpoint is after it",
+  "source_dependencies": {
+    "SineGRU/HiddenProjection/model.py": "4fda1e1ed1ef80155340b1cb2780cb7a0b80fe0a0b5e205dfd1b891ebb94c461",
+    "SineGRU/HiddenProjection/nqs.py": "bd78da8d6ac733ce760ab6f36acec25eb7d691d9fd279205862c2b8e23201d5e",
+    "SineGRU/model.py": "1789289d67a55c3a442cd8a885a95e1543c8359533c9fd746ce5637c973d5c1a",
+    "SineGRU/nqs.py": "989286fd8b83b62492b5f854f52183044fab2dfe842b7ac40853168b12e08967",
+    "experiment/physics.py": "c47e84d5b8fbb3e47ac90aae2fcd60a028327d81c6896031319ddbaf777c0c35",
+    "experiment/train.py": "0b4bca89de76fb929d41887e003189f2615c20817946d002c7ee544ccc603529",
+    "experiment/protocol.py": "b7ea1e79b2748f67556e42682d66fd44bdc7f42d26408c52f3e24b87b8916a7e",
+    "experiment/run_experiment.py": "0800379ee78aa9ac9f46fd38fd6cea7bd9d98bccb12a7f9947d15fda2de44b56"
+  },
+  "started_at": "2026-08-31T01:44:50.140746+08:00",
+  "command": [
+    "run_experiment.py",
+    "--lattice-size",
+    "10",
+    "--samples",
+    "100",
+    "--steps",
+    "500",
+    "--learning-rate",
+    "0.0005",
+    "--seed",
+    "101",
+    "--print-every",
+    "10",
+    "--output",
+    "results/hidden_projection_l10_h64_a4_d8_g8_s100_t500_lr5e4_seed101_gpu1_20260831"
+  ],
+  "python_version": "3.12.3",
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.14.0",
+  "cuda_visible_devices": "1",
+  "visible_physical_gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "visible_logical_gpus": [
+    "/device:GPU:0"
+  ],
+  "gpu_details": {
+    "compute_capability": [
+      8,
+      9
+    ],
+    "device_name": "NVIDIA GeForce RTX 4090 D"
+  },
+  "gpu_probe_device": "/job:localhost/replica:0/task:0/device:GPU:0",
+  "gpu_probe_sum": 134217728.0,
+  "print_every": 10,
+  "training_rows": 500,
+  "preflight_sample_shape": [
+    2,
+    100
+  ],
+  "preflight_log_probability_shape": [
+    2
+  ],
+  "preflight_log_amplitude_shape": [
+    2
+  ],
+  "first_energy_per_site": -0.010130394697189331,
+  "final_energy_per_site": -0.49809043884277343,
+  "best_energy_per_site": -0.5833069992065429,
+  "best_energy_step": 315,
+  "last_10_mean_energy_per_site": -0.4983506088256836,
+  "last_20_mean_energy_per_site": -0.4984121437072754,
+  "last_50_mean_energy_per_site": -0.49857285308837895,
+  "final_minus_first_energy_per_site": -0.4879600441455841,
+  "training_seconds": 180.01509759901091,
+  "training_wall_seconds": 180.6668362179771,
+  "setup_seconds": 3.070678780321032,
+  "first_step_seconds": 93.62608351092786,
+  "post_trace_mean_step_seconds": 0.17312427672962538,
+  "post_trace_median_step_seconds": 0.17273283377289772,
+  "post_trace_steps_per_second": 5.776197416620762,
+  "wall_seconds": 183.79000112926587,
+  "finished_at": "2026-08-31T01:47:53.930758+08:00",
+  "checkpoint": "results/hidden_projection_l10_h64_a4_d8_g8_s100_t500_lr5e4_seed101_gpu1_20260831/checkpoint/model",
+  "trainable_variable_devices": [
+    "/job:localhost/replica:0/task:0/device:GPU:0"
+  ]
+}

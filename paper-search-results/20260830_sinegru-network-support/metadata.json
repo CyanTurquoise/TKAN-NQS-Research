@@ -1,0 +1,18 @@
+{
+  "search_id": "20260830_sinegru-network-support",
+  "query": "Evidence that SineKAN, official TKAN, and recurrent-KAN modifications alleviate SineGRU trapping in a specific wrong state",
+  "tier": "quick",
+  "wall_clock_total_s": 60.0,
+  "papers_evaluated": 37,
+  "papers_in_kg": 37,
+  "highly_relevant_count": 2,
+  "closely_related_count": 9,
+  "coverage_estimate": 0.667,
+  "coverage_ci": [
+    0.58,
+    0.784
+  ],
+  "generated_at": "2026-08-30T21:31:55.790029",
+  "skill_version": "paper-search-pro/2.0",
+  "stop_reason": "quick-tier focused search; exact anchors verified; discovery curve fit failed"
+}

@@ -1,0 +1,20 @@
+{
+  "recorded_at_launch_date": "2026-08-12",
+  "baseline_source": {
+    "model.py": "61a75df391773184b4ab67d759cb10a74900c553f4d272ba6f234e4abacb3896",
+    "physics.py": "951afdddc79e64f5e2639c2ccaa78582f241af50d46d01dd05491eec1f479683",
+    "train.py": "8e4b9d4ddbd95ce879c1eeaec8069f81a8adf984c81d90363aed07f3ea498e40",
+    "evaluate.py": "8ee551bbddb2a91f35d5d92fa48f0b416569e449de8992881c73ea60da887b5b",
+    "run_experiment.py": "717b31e595f9394e1d52fa542361d642d652aa869b58029ea8a695f2362f52c2"
+  },
+  "pinn_source": {
+    "model.py": "0e4a4ade417ebe25aee4ab63d47960db2432869256af1e1240a7f60b4a32edd2",
+    "physics.py": "3393f0099f30b49cb2b23ab46712f82302c9fac9e5404319b219007b09f9e7cf",
+    "train.py": "7970a400a658ad63fa37eb809e61345f83945220b1faa85292207d441482abb7",
+    "evaluate.py": "7ee13bd3f2f377bce0f42820cc38c6f345ddbbbe026c1bedd0de7f8b93ff487a",
+    "run_experiment.py": "c1d02670eedc0698431ee309b3b9802d232c06a59fcd1f42f21b9b34abcd9ba7",
+    "tf_initialization_seed991.npz": "d978d422de8791b445900d5be95808d038f1db68daffc50d813508fd582ea99c"
+  },
+  "launcher": "ac54f206c7c898203add296d2589ccef467916ac9d3401c97409382c9586da26",
+  "note": "The PINN runner received metadata-only source edits after launch; its executed hash is recorded above."
+}

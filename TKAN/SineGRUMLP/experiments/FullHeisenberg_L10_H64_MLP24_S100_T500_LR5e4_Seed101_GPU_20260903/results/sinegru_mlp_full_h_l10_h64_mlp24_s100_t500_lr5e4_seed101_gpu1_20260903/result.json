@@ -1,0 +1,138 @@
+{
+  "experiment": "sinegru_mlp_full_heisenberg_l10_h64_seed101_20260903",
+  "model": "PeriodicMLPGRUNQS",
+  "parent_model": "PeriodicSineGRUNQS",
+  "parent_source_modified": false,
+  "intervention": "replace only five SineKAN transforms with five MLP transforms",
+  "branch_replacement": {
+    "input_dim": 4,
+    "hidden_dim": 24,
+    "output_dim": 8,
+    "hidden_activation": "tanh",
+    "hidden_bias": false,
+    "output_activation": "linear",
+    "output_bias": true,
+    "trainables_per_branch": 296
+  },
+  "shared_initialization": "bitwise copied from fresh native SineGRU seed 101",
+  "initialization_summary": {
+    "all_shared_tensors_bitwise_equal": true,
+    "shared_tensor_groups": 14,
+    "mlp_output_rms": 0.5056030750274658,
+    "sinekan_output_rms": 0.7807563543319702
+  },
+  "training_hamiltonian": "square_nearest_neighbour_af_heisenberg_full",
+  "training_diagonal_weight": 1.0,
+  "training_off_diagonal_weight": 1.0,
+  "lattice_size": 10,
+  "num_spins": 100,
+  "boundary_condition": "periodic",
+  "j": 1.0,
+  "num_bonds": 200,
+  "hidden_units": 64,
+  "branch_input_dim": 4,
+  "branch_output_dim": 8,
+  "replaced_grid_size": 8,
+  "num_branches": 5,
+  "mlp_hidden_units": 24,
+  "samples_per_step": 100,
+  "steps": 500,
+  "learning_rate": 0.0005,
+  "learning_rate_schedule": "constant",
+  "optimizer": "Adam",
+  "gradient_clip": null,
+  "probability_clipping": false,
+  "chunking": false,
+  "fallback": false,
+  "seed_count": 1,
+  "seed": 101,
+  "use_complex": true,
+  "apply_marshall_sign": false,
+  "h_symmetries_u1": false,
+  "l_symmetries_c4v": false,
+  "spin_parity": false,
+  "local_energy_batching": "single full 100-sample by 200-bond call",
+  "connected_configurations_per_step": 20000,
+  "energy_row_semantics": "row k is sampled before optimizer update k; full Heisenberg energy drives the gradient and components are stop-gradient diagnostics",
+  "independent_post_checkpoint_evaluation": true,
+  "evaluation_hamiltonian": "square_nearest_neighbour_af_heisenberg_full",
+  "evaluation_seed": 1901,
+  "evaluation_samples": 2000,
+  "evaluation_batching": "single full 2000-sample by 200-bond call",
+  "comparison_unit": "one independently trained seed",
+  "parameter_count": 56540,
+  "source_dependencies": {
+    "SineGRU/model.py": "1789289d67a55c3a442cd8a885a95e1543c8359533c9fd746ce5637c973d5c1a",
+    "SineGRU/nqs.py": "989286fd8b83b62492b5f854f52183044fab2dfe842b7ac40853168b12e08967",
+    "SineGRUMLP/model.py": "fae68bc1aba90b967b4c59a5155eecfea26745eadf241e6428ce4e7a5eb557cd",
+    "SineGRUMLP/nqs.py": "89ce9bda28191b90263d80511b4c4ec599cfe72b068cb8206f7fb26aead7413a",
+    "SineGRUMLP/initialization.py": "315dbc3d4aee16b83ed9ea48df5f2b3f855edd9735b47c31c8067c086ab5dc33",
+    "experiment/physics.py": "6de60fb371c49ebf841ff7c92b22324b661c7d8550e63617adb95e00276d66d9",
+    "experiment/train.py": "8260f7296e361048c5292f4160c84f615c883c47a29e6e46231eddb526117681",
+    "experiment/protocol.py": "b24f4b3aecd11bd2e52cf5cdff0e871d33e7b3633492e282b3f134ef5195a4b5",
+    "experiment/run_experiment.py": "05af30e6182e7b612a2356ce5887c2b10645015b213f58095826ae5c516a80d6",
+    "experiment/evaluate_checkpoint.py": "a6ab35c2c3b711db172e6283d97ff72325ad384bc76040fdaac1b0283a5e8255",
+    "experiment/analyze_results.py": "2432326e3fdd3889a0875eb7d76f5db235ed6728168d56b7d1f183d710af6cfa"
+  },
+  "started_at": "2026-09-03T07:21:00.975852+08:00",
+  "command": [
+    "run_experiment.py",
+    "--output",
+    "results/sinegru_mlp_full_h_l10_h64_mlp24_s100_t500_lr5e4_seed101_gpu1_20260903"
+  ],
+  "python_version": "3.12.3",
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.14.0",
+  "print_every": 10,
+  "cuda_visible_devices": "1",
+  "visible_physical_gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "visible_logical_gpus": [
+    "/device:GPU:0"
+  ],
+  "gpu_details": {
+    "compute_capability": [
+      8,
+      9
+    ],
+    "device_name": "NVIDIA GeForce RTX 4090 D"
+  },
+  "gpu_probe_device": "/job:localhost/replica:0/task:0/device:GPU:0",
+  "gpu_probe_sum": 134217728.0,
+  "nontrainable_parameter_count": 0,
+  "training_rows": 500,
+  "preflight_sample_shape": [
+    2,
+    100
+  ],
+  "preflight_log_probability_shape": [
+    2
+  ],
+  "preflight_log_amplitude_shape": [
+    2
+  ],
+  "first_energy_per_site": 0.3366328048706055,
+  "final_energy_per_site": -0.49968662261962893,
+  "best_energy_per_site": -0.5123545455932618,
+  "best_energy_step": 185,
+  "last_10_mean_energy_per_site": -0.4992821350097657,
+  "last_50_mean_energy_per_site": -0.49882627944946284,
+  "last_10_diagonal_energy_per_site": -0.4979099998474121,
+  "last_10_off_diagonal_energy_per_site": -0.0013721330091357232,
+  "last_50_diagonal_energy_per_site": -0.4980199981689452,
+  "last_50_off_diagonal_energy_per_site": -0.0008062821201980112,
+  "recorded_step_seconds": 205.45698623452336,
+  "first_step_seconds": 62.904449672438204,
+  "post_trace_mean_step_seconds": 0.2856764259761225,
+  "post_trace_median_step_seconds": 0.2852904824540019,
+  "checkpoint": "results/sinegru_mlp_full_h_l10_h64_mlp24_s100_t500_lr5e4_seed101_gpu1_20260903/checkpoint/model",
+  "evaluation_pending": false,
+  "trainable_variable_devices": [
+    "/job:localhost/replica:0/task:0/device:GPU:0"
+  ],
+  "wall_seconds": 211.2686885036528,
+  "finished_at": "2026-09-03T07:24:32.244540+08:00",
+  "evaluation_summary": "results/sinegru_mlp_full_h_l10_h64_mlp24_s100_t500_lr5e4_seed101_gpu1_20260903/evaluation/summary.json",
+  "evaluation_seconds": 5.195174369029701
+}

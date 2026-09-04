@@ -1,0 +1,85 @@
+{
+  "hamiltonian": "AFHeisenberg",
+  "j1": 1.0,
+  "j2": 0.0,
+  "boundary_condition": "periodic",
+  "apply_ms": false,
+  "use_complex": true,
+  "h_symmetries": false,
+  "l_symmetries": false,
+  "early_stop": false,
+  "arms": [
+    "baseline",
+    "zero",
+    "neel",
+    "stripe"
+  ],
+  "gpu_arms": {
+    "0": [
+      "neel",
+      "stripe"
+    ],
+    "1": [
+      "zero",
+      "baseline"
+    ]
+  },
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "sizes": [
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    24,
+    28,
+    32
+  ],
+  "stage_steps": {
+    "6": 137333,
+    "8": 84346,
+    "10": 52208,
+    "12": 32715,
+    "14": 20892,
+    "16": 13721,
+    "18": 9371,
+    "20": 6733,
+    "24": 4163,
+    "28": 3217,
+    "32": 2869
+  },
+  "units": 128,
+  "adapter_hidden": 139,
+  "residual_init": 0.001,
+  "samples": 100,
+  "num_energy_chunks": 50,
+  "bond_chunk": 32,
+  "transfer_learning_rate": 5e-05,
+  "l6_initial_learning_rate": 0.0005,
+  "l6_decay_start": 67665,
+  "l6_decay_half_rate": 6666,
+  "eval_samples": 10000,
+  "eval_chunks": {
+    "6": 20,
+    "8": 20,
+    "10": 20,
+    "12": 20,
+    "14": 20,
+    "16": 20,
+    "18": 20,
+    "20": 16,
+    "24": 8,
+    "28": 4,
+    "32": 2
+  },
+  "print_every": 100
+}

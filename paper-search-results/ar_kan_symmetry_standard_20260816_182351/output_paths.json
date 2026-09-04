@@ -1,0 +1,11 @@
+{
+  "curated_review": "/path/to/TKAN/paper-search-results/ar_kan_symmetry_standard_20260816_182351/curated_review.md",
+  "summary": "/path/to/TKAN/paper-search-results/ar_kan_symmetry_standard_20260816_182351/summary.md",
+  "curated_csv": "/path/to/TKAN/paper-search-results/ar_kan_symmetry_standard_20260816_182351/curated_sources.csv",
+  "report_html": "/path/to/TKAN/paper-search-results/ar_kan_symmetry_standard_20260816_182351/report.html",
+  "report_markdown": "/path/to/TKAN/paper-search-results/ar_kan_symmetry_standard_20260816_182351/report.md",
+  "bibtex": "/path/to/TKAN/paper-search-results/ar_kan_symmetry_standard_20260816_182351/papers.bib",
+  "ris": "/path/to/TKAN/paper-search-results/ar_kan_symmetry_standard_20260816_182351/papers.ris",
+  "csv": "/path/to/TKAN/paper-search-results/ar_kan_symmetry_standard_20260816_182351/papers.csv",
+  "json": "/path/to/TKAN/paper-search-results/ar_kan_symmetry_standard_20260816_182351/papers.json"
+}

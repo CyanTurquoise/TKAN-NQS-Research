@@ -1,0 +1,47 @@
+{
+  "experiment": "parityaffect_baseline_l10_h64_s100_t200_seed101",
+  "model": "parityAffect.PeriodicRNN",
+  "arm": "baseline",
+  "external_physics_features": false,
+  "lattice_size": 10,
+  "num_spins": 100,
+  "boundary_condition": "periodic",
+  "hamiltonian": "square_heisenberg",
+  "j1": 1.0,
+  "j2": 0.0,
+  "apply_marshall_sign": false,
+  "h_symmetries_u1": false,
+  "l_symmetries_c4v": false,
+  "units": 64,
+  "samples_per_step": 100,
+  "steps": 200,
+  "learning_rate": 0.0005,
+  "learning_rate_schedule": "constant",
+  "optimizer": "Adam",
+  "seed": 101,
+  "energy_sample_chunk": 2,
+  "num_energy_chunks": 50,
+  "bond_chunk": 32,
+  "print_every": 1,
+  "evaluation_performed": false,
+  "energy_row_semantics": "row k is sampled before optimizer update k; row 200 is after 199 updates",
+  "source_dependencies": {
+    "parityAffect/model.py": {
+      "sha256": "61a75df391773184b4ab67d759cb10a74900c553f4d272ba6f234e4abacb3896",
+      "role": "unchanged baseline RNN"
+    },
+    "parityAffect/physics.py": {
+      "sha256": "951afdddc79e64f5e2639c2ccaa78582f241af50d46d01dd05491eec1f479683",
+      "role": "unchanged periodic Heisenberg local energy"
+    },
+    "parityAffect/train.py": {
+      "sha256": "8e4b9d4ddbd95ce879c1eeaec8069f81a8adf984c81d90363aed07f3ea498e40",
+      "role": "unchanged VMC covariance-gradient update"
+    }
+  },
+  "started_at": "2026-08-21T01:04:13.719064+08:00",
+  "tensorflow_version": "2.21.0",
+  "visible_gpus": [
+    "/physical_device:GPU:0"
+  ]
+}

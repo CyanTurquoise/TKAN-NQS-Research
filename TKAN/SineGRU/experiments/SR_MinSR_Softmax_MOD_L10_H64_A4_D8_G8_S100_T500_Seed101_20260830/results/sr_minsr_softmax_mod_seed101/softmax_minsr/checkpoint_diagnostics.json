@@ -1,0 +1,21 @@
+{
+  "samples": 100,
+  "seed": 1901,
+  "unique_configurations": 100,
+  "largest_configuration_fraction": 0.01,
+  "exact_neel_fraction": 0.0,
+  "mean_absolute_staggered_magnetization": 0.2314000129699707,
+  "mean_absolute_magnetization": 0.055799998342990875,
+  "entropy_proxy_nats": 52.98573684692383,
+  "energy_per_site": -0.15968386828899384,
+  "energy_std_per_site": 0.0628415048122406,
+  "diagonal_per_site": -0.17759999632835388,
+  "offdiagonal_real_per_site": 0.01791614107787609,
+  "offdiagonal_imag_per_site": -0.0030379181262105703,
+  "opposite_bond_fraction": 0.6776000261306763,
+  "mean_ratio_magnitude_opposite": 0.5635401010513306,
+  "median_ratio_magnitude_opposite": 0.3027777075767517,
+  "mean_cos_flip_phase_opposite": 0.022951295599341393,
+  "mean_circular_error_to_pi_radians": 1.5992151498794556,
+  "rms_circular_error_to_pi_radians": 1.839581847190857
+}

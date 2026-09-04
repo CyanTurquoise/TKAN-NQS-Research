@@ -1,0 +1,10 @@
+{
+  "comparison": "option05_h118_vs_parityaffect_rnnh64",
+  "seed_count_per_model": 1,
+  "parameter_delta_tkan_minus_rnn": -656,
+  "parameter_relative_delta": -0.01297365714737758,
+  "final_energy_delta_tkan_minus_rnn": -0.05615451812744138,
+  "trailing_10_energy_delta_tkan_minus_rnn": -0.06125908279418957,
+  "training_time_ratio_tkan_over_rnn": 0.5217978818944289,
+  "inferential_statistics": false
+}

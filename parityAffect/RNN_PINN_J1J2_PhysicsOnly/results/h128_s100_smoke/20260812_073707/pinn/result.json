@@ -1,0 +1,72 @@
+{
+  "model": "coupling_conditioned_periodic_rnn",
+  "hamiltonian": "square_j1_j2",
+  "j1": 1.0,
+  "couplings": [
+    0.0,
+    0.5
+  ],
+  "units": 128,
+  "samples": 100,
+  "energy_sample_chunk": 2,
+  "variance_weight": 0.01,
+  "gradient_weight": 0.001,
+  "dmrg_loss_enabled": false,
+  "apply_ms": false,
+  "h_symmetries": false,
+  "l_symmetries": false,
+  "seed": 991,
+  "lattice_size": 2,
+  "parameters": 234805,
+  "steps": 1,
+  "final_training": {
+    "step": 1,
+    "loss_surrogate": -0.30903908610343933,
+    "mean_energy_per_site": 0.618354082107544,
+    "mean_variance_per_site": 0.04044956713914871,
+    "mean_gradient_residual_per_site": 0.037457577884197235,
+    "gradient_norm": 0.4434100389480591,
+    "mean_log_probability": -2.7641351222991943,
+    "step_seconds": 192.22937655448914,
+    "energy_g0p0_per_site": 0.49541178345680237,
+    "imaginary_energy_g0p0_per_site": 0.00029252140666358173,
+    "variance_g0p0_per_site": 0.02296559326350689,
+    "gradient_residual_g0p0_per_site": 0.036832306534051895,
+    "denergy_dg_g0p0": 1.9476845264434814,
+    "energy_g0p5_per_site": 0.7412963509559631,
+    "imaginary_energy_g0p5_per_site": 0.007014786824584007,
+    "variance_g0p5_per_site": 0.057933539152145386,
+    "gradient_residual_g0p5_per_site": 0.038082849234342575,
+    "denergy_dg_g0p5": 1.9832799434661865
+  },
+  "evaluation": [
+    {
+      "coupling": 0.0,
+      "samples": 100,
+      "energy": 1.9716384410858154,
+      "energy_imaginary": 0.00959717482328415,
+      "complex_variance": 0.17452532354027334,
+      "complex_standard_deviation": 0.41776228113638186,
+      "energy_per_site": 0.49290961027145386,
+      "energy_imaginary_per_site": 0.0023992937058210373,
+      "complex_variance_per_site": 0.043631330885068334,
+      "complex_standard_deviation_per_site": 0.10444057028409547,
+      "energy_stderr_per_site": 0.010444057028409547
+    },
+    {
+      "coupling": 0.5,
+      "samples": 100,
+      "energy": 2.945190668106079,
+      "energy_imaginary": -0.020970702171325684,
+      "complex_variance": 0.29056371823705807,
+      "complex_standard_deviation": 0.5390396258505102,
+      "energy_per_site": 0.7362976670265198,
+      "energy_imaginary_per_site": -0.005242675542831421,
+      "complex_variance_per_site": 0.07264092955926452,
+      "complex_standard_deviation_per_site": 0.13475990646262756,
+      "energy_stderr_per_site": 0.013475990646262755
+    }
+  ],
+  "checkpoint": "/path/to/local-home/\u684c\u9762/UHFRNN/parityAffect/RNN_PINN_J1J2_PhysicsOnly/results/h128_s100_smoke/20260812_073707/pinn/checkpoint/model",
+  "wall_seconds": 198.2139527797699
+}

@@ -1,0 +1,115 @@
+{
+  "experiment": "one_branch_tkan_nqs_kan_vs_mlp_l10_seed101_20260903",
+  "arm": "native_kan",
+  "arms": [
+    "native_kan",
+    "matched_mlp"
+  ],
+  "model": "UnclippedKANSnakeTKANNQS",
+  "intervention": "native one-branch KAN control",
+  "branch_kind": "KANLinear",
+  "branch_contract": [
+    2,
+    2
+  ],
+  "mlp_hidden_units": null,
+  "branch_trainables": 34,
+  "initialization_summary": {
+    "all_shared_tensors_bitwise_equal": true,
+    "shared_tensor_groups": 12,
+    "probe_shape": [
+      32,
+      2
+    ],
+    "mlp_output_shape": [
+      32,
+      2
+    ],
+    "kan_output_shape": [
+      32,
+      2
+    ],
+    "mlp_output_rms": 0.9101972579956055,
+    "kan_output_rms": 0.708956778049469,
+    "mlp_trainable_parameters": 34,
+    "kan_trainable_parameters": 34,
+    "mlp_nontrainable_parameters": 0,
+    "kan_nontrainable_parameters": 20
+  },
+  "lattice_size": 10,
+  "num_spins": 100,
+  "boundary_condition": "periodic",
+  "hamiltonian": "square_nearest_neighbour_af_heisenberg_full",
+  "j": 1.0,
+  "num_bonds": 200,
+  "units": 128,
+  "sub_kan_input_dim": 2,
+  "sub_kan_output_dim": 2,
+  "tkan_branches": 1,
+  "samples_per_step": 100,
+  "steps": 500,
+  "learning_rate": 0.0005,
+  "learning_rate_schedule": "constant",
+  "optimizer": "Adam",
+  "training_diagonal_weight": 1.0,
+  "training_off_diagonal_weight": 1.0,
+  "gradient_clip": null,
+  "probability_clipping": false,
+  "chunking": false,
+  "fallback": false,
+  "seed_count": 1,
+  "seed": 101,
+  "use_complex": true,
+  "apply_marshall_sign": false,
+  "h_symmetries_u1": false,
+  "l_symmetries_c4v": false,
+  "spin_parity": false,
+  "local_energy_batching": "single full 100-sample by 200-bond call",
+  "connected_configurations_per_step": 20000,
+  "energy_row_semantics": "row k is sampled before optimizer update k; full Heisenberg energy drives the gradient and components are stop-gradient diagnostics",
+  "independent_post_checkpoint_evaluation": true,
+  "evaluation_samples": 2000,
+  "evaluation_seed": 1901,
+  "evaluation_batching": "single full 2000-sample by 200-bond call",
+  "parameter_count": 51250,
+  "source_dependencies": {
+    "TKAN_NQS/OneDSnakeTKAN/model.py": "5feadae5d227e17731b59660d031bf99bfa6d54e38be0092562d4e081bbdc359",
+    "OriginalModel/tkan/tkan.py": "91117202c836552eb6393f56e6c496d42b0ec492e1cc1c3770e642de47516316",
+    "experiment/model.py": "4976c5b75579233fdcbbd9dc3d5440cce2c97896109ef6d86737d2310fbda454",
+    "experiment/physics.py": "f5cb0f367ed1cdd5454dabe74e83fbaed0ab43734ca2a5da07265fc9ad8141c2",
+    "experiment/train.py": "780720df8c5aca533344b2a34d2b8faa726219ac8a4306d63c9e8966ca406fb3",
+    "experiment/protocol.py": "b8246cfbef923e7642d335840409aef4ffc912d0785c5c307fb3220581bbea35",
+    "experiment/run_experiment.py": "fcb258030cad455e96982b3e390b49033b85146a0349d608f2dcf8b4d659ce62",
+    "experiment/evaluate_checkpoint.py": "cefc43330ce51cb440b29de685351eb1c462dcd4a4370169dd10f3b3b84d4a3a",
+    "experiment/analyze_results.py": "61b61d1c5da42eb7e14df52e3ffc0aa28e2f6e16f90323b17d889ce8ffb6a5fd"
+  },
+  "post_run_source_refresh": "analysis-only model import removed; numerical training and evaluation sources are unchanged",
+  "started_at": "2026-09-03T07:52:35.992925+08:00",
+  "command": [
+    "run_experiment.py",
+    "--arm",
+    "native_kan",
+    "--output",
+    "results/kan_vs_mlp_l10_seed101_20260903_v2/native_kan"
+  ],
+  "python_version": "3.12.3",
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.14.0",
+  "print_every": 10,
+  "cuda_visible_devices": "1",
+  "visible_physical_gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "visible_logical_gpus": [
+    "/device:GPU:0"
+  ],
+  "gpu_details": {
+    "compute_capability": [
+      8,
+      9
+    ],
+    "device_name": "NVIDIA GeForce RTX 4090 D"
+  },
+  "gpu_probe_device": "/job:localhost/replica:0/task:0/device:GPU:0",
+  "gpu_probe_sum": 134217728.0
+}

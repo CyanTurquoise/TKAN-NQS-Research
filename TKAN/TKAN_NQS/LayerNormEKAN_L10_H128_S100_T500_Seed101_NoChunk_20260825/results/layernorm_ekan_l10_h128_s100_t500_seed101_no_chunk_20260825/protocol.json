@@ -1,0 +1,82 @@
+{
+  "experiment": "layernorm_ekan_l10_h128_s100_t500_seed101_no_chunk_20260825",
+  "arm_id": "z2_5branch_layernorm",
+  "model_class": "AblationZ2TKANNQS",
+  "source_model_modified": false,
+  "structural_config": {
+    "units": 128,
+    "branch_count": 5,
+    "branch_input_dimension": 4,
+    "branch_output_dimension": 8,
+    "branch_transform": "z2_ekan_gated_bspline_plus_silu",
+    "normalization": "trainable_z2_pair_tied_layernorm",
+    "symmetry_group": "global_spin_flip_Z2",
+    "symmetry_scope": "full_model",
+    "ekan_grid_size": 3,
+    "ekan_spline_order": 3,
+    "ekan_grid_epsilon": 1.0,
+    "grid_update_steps": [],
+    "phase_convention": "learned_z2_projected_phase_head"
+  },
+  "lattice_size": 10,
+  "num_spins": 100,
+  "num_bonds": 200,
+  "boundary_condition": "periodic",
+  "hamiltonian": "square_nearest_neighbour_af_heisenberg",
+  "j1": 1.0,
+  "j2": 0.0,
+  "units": 128,
+  "samples_per_step": 100,
+  "steps": 500,
+  "learning_rate": 0.0005,
+  "learning_rate_schedule": "constant",
+  "optimizer": "Adam",
+  "gradient_clip": [
+    -10.0,
+    10.0
+  ],
+  "seed": 101,
+  "local_energy_batching": "all_samples_all_bonds",
+  "connected_configurations_per_step": 20000,
+  "raw_parameter_count": 57648,
+  "effective_parameter_count": 28824,
+  "use_complex": true,
+  "apply_marshall_sign": false,
+  "global_spin_flip_z2": true,
+  "h_symmetries_u1": false,
+  "l_symmetries_c4v": false,
+  "spin_parity_orbit_averaging": false,
+  "evaluation_performed": false,
+  "energy_row_semantics": "row k is sampled before optimizer update k; row 500 is after 499 updates",
+  "source_dependencies": {
+    "TKAN/TKAN_NQS/Z2EKAN_Ablations_L10_H128_S100_T500_Seeds101_103_20260825/ablation_model.py": {
+      "sha256": "60405ebb8acf234642edf028089c0a0d1c5021f4d97406ea4f94116e41cb3367",
+      "role": "unchanged five-branch LayerNorm Z2-EKAN TKAN-NQS"
+    },
+    "TKAN/TKAN_NQS/EKAN_Z2_Option05_NoChunk_L10_H128_S100_T200_Seeds101_103_20260824/ekan_tf.py": {
+      "sha256": "f8ef1fa4a338a88becd629be011f9797d40eb5ef8c4ec4677bb0f5b12264c744",
+      "role": "unchanged TensorFlow EKAN lift and basis implementation"
+    },
+    "TKAN/TKAN_NQS/EKAN_Z2_Option05_NoChunk_L10_H128_S100_T200_Seeds101_103_20260824/z2_ekan.py": {
+      "sha256": "50408b2b64d9dfe7bc4642a03b47ec1adcf017760db4783c2e7615b28e40d4a5",
+      "role": "unchanged Z2 representations and equivariant projections"
+    },
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/physics.py": {
+      "sha256": "9d0ec0574343009f7d5b2b611c3260cebdf102ea903fe7dcfb174fa9aa9c560c",
+      "role": "unchanged full-batch periodic Heisenberg local energy"
+    },
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/train.py": {
+      "sha256": "8f132462fab4807f8d89840e9bcc0d6cc229d94492f6575ce7b96a549e9ad169",
+      "role": "unchanged full-batch VMC update implementation"
+    }
+  },
+  "started_at": "2026-08-25T20:59:43.619516+08:00",
+  "python_version": "3.12.3",
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.14.0",
+  "cuda_visible_devices": "0",
+  "visible_gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "print_every": 10
+}

@@ -1,0 +1,72 @@
+{
+  "summaries": {
+    "parent": {
+      "model": "parent",
+      "parameter_count": 56540,
+      "first_energy_per_site": 0.01578074336051941,
+      "final_energy_per_site": -0.5000183486938476,
+      "best_energy_per_site": -0.5166176605224609,
+      "best_energy_step": 401,
+      "last_10_mean_energy_per_site": -0.49972172927856445,
+      "last_20_mean_energy_per_site": -0.49968139266967776,
+      "last_50_mean_energy_per_site": -0.4994587516784668,
+      "last_50_sd_across_steps": 0.0004255243077769589,
+      "final_entropy_proxy_nats": 0.47770336270332336,
+      "last_10_mean_entropy_proxy_nats": 0.5921465039253235,
+      "training_seconds": 157.9671390336007,
+      "wall_seconds": 161.01297994609922,
+      "first_step_seconds": 82.50437624100596,
+      "post_trace_mean_step_seconds": 0.15122798154828604,
+      "post_trace_median_step_seconds": 0.15068839211016893
+    },
+    "branch_d12": {
+      "model": "branch_d12",
+      "parameter_count": 59880,
+      "first_energy_per_site": 0.05517006874084473,
+      "final_energy_per_site": -0.4992245101928711,
+      "best_energy_per_site": -0.5028824234008789,
+      "best_energy_step": 402,
+      "last_10_mean_energy_per_site": -0.4996015167236328,
+      "last_20_mean_energy_per_site": -0.49954949951171884,
+      "last_50_mean_energy_per_site": -0.4995295219421386,
+      "last_50_sd_across_steps": 0.0003046822518088123,
+      "final_entropy_proxy_nats": 0.7823907732963562,
+      "last_10_mean_entropy_proxy_nats": 0.6292288422584533,
+      "training_seconds": 162.7225808640942,
+      "wall_seconds": 165.91077403817326,
+      "first_step_seconds": 84.13206352572888,
+      "post_trace_mean_step_seconds": 0.157496026730191,
+      "post_trace_median_step_seconds": 0.15689736604690552
+    },
+    "hidden_h66": {
+      "model": "hidden_h66",
+      "parameter_count": 59832,
+      "first_energy_per_site": 0.06597797870635987,
+      "final_energy_per_site": -0.4994791412353516,
+      "best_energy_per_site": -0.5060764694213867,
+      "best_energy_step": 341,
+      "last_10_mean_energy_per_site": -0.49988839340209956,
+      "last_20_mean_energy_per_site": -0.4997864151000978,
+      "last_50_mean_energy_per_site": -0.4997487983703613,
+      "last_50_sd_across_steps": 0.0005442856223106063,
+      "final_entropy_proxy_nats": 0.8711186051368713,
+      "last_10_mean_entropy_proxy_nats": 0.8139562010765076,
+      "training_seconds": 161.23315850971267,
+      "wall_seconds": 164.33845968870446,
+      "first_step_seconds": 84.13366171438247,
+      "post_trace_mean_step_seconds": 0.15450800960988015,
+      "post_trace_median_step_seconds": 0.15386521304026246
+    }
+  },
+  "comparison": {
+    "primary_metric": "last_10_mean_energy_per_site",
+    "lower_is_better": true,
+    "seed_count_per_model": 1,
+    "branch_minus_parent_last_10": 0.0001202125549316646,
+    "hidden_minus_parent_last_10": -0.00016666412353510962,
+    "branch_minus_hidden_last_10": 0.0002868766784667742,
+    "branch_time_ratio_over_parent": 1.0301039941571772,
+    "hidden_time_ratio_over_parent": 1.0206753094098722,
+    "inferential_statistics": false
+  }
+}

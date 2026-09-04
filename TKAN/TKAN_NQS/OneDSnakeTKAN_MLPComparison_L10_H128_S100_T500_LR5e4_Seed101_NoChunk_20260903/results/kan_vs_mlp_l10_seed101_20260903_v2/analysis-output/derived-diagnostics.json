@@ -1,0 +1,21 @@
+{
+  "native_kan": {
+    "opposite_bond_fraction_from_diagonal": 0.8932050168514252,
+    "amplitude_weighted_phase_cosine": -0.9168920363240386,
+    "first_training_step_below_zero": 118,
+    "first_training_step_below_minus_half": 456
+  },
+  "matched_mlp": {
+    "opposite_bond_fraction_from_diagonal": 0.5675200074911118,
+    "amplitude_weighted_phase_cosine": -0.12381103945231327,
+    "first_training_step_below_zero": 203,
+    "first_training_step_below_minus_half": null
+  },
+  "comparison": {
+    "fresh_total_energy_mlp_minus_kan": 0.4298335462808609,
+    "combined_fixed_checkpoint_mc_se": 0.001374992545490964,
+    "delta_in_combined_mc_se_units": 312.6079102686202,
+    "training_time_ratio_mlp_over_kan": 0.6503075280658067
+  },
+  "interpretation": "derived fixed-checkpoint and trajectory diagnostics; not independent training-seed inference"
+}

@@ -1,0 +1,21 @@
+[
+  {
+    "arm": "baseline",
+    "seed": 991,
+    "lattice_size": 2,
+    "units": 128,
+    "parameters": 199428,
+    "steps": 1,
+    "best_train_energy_per_site": 0.4591042995452881,
+    "final_train_energy_per_site": 0.4591042995452881,
+    "samples": 100,
+    "energy": 1.7568864274024962,
+    "energy_imaginary": 0.008167011439800262,
+    "energy_std": 0.35252283424990266,
+    "energy_per_site": 0.43922160685062406,
+    "energy_imaginary_per_site": 0.0020417528599500656,
+    "energy_std_per_site": 0.08813070856247567,
+    "energy_stderr_per_site": 0.008813070856247567,
+    "stage_seconds": 12.69403600692749
+  }
+]

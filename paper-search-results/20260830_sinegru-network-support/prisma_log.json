@@ -1,0 +1,84 @@
+{
+  "1_database_information": {
+    "databases": [
+      "openalex"
+    ],
+    "primary": "OpenAlex",
+    "note": "OpenAlex polite pool + Semantic Scholar (supplement). Audit may add PubMed/arXiv."
+  },
+  "2_multi_database_searching": {
+    "performed": false,
+    "rationale": "Multi-database search reduces single-source bias (Bramer 2018: 98.3% recall achievable with >=2 databases)."
+  },
+  "3_study_registries": {
+    "queried": false,
+    "note": "Not queried by default. Available via audit tier add-ons if user enables Cochrane/ClinicalTrials."
+  },
+  "4_online_resources_browsing": {
+    "performed": false,
+    "note": "Out of scope for this skill; pre-supplied via user citation seeds when relevant."
+  },
+  "5_citation_searching": {
+    "performed": false,
+    "method": "OpenAlex forward+backward citation chase up to configured max_hops.",
+    "max_hops": 0,
+    "seeds_count": 0
+  },
+  "6_contacts": {
+    "performed": false,
+    "note": "Skill does not contact authors; relies on published records only."
+  },
+  "7_other_methods": {
+    "performed": false,
+    "methods": []
+  },
+  "8_full_search_strategies": {
+    "queries": [],
+    "boolean_expressions": [],
+    "note": "Strategy reproducible; same boolean expressions executed against each database."
+  },
+  "9_limits_and_restrictions": {
+    "filters_applied": [],
+    "language": null,
+    "publication_type": null,
+    "note": "No restrictive filters by default; tier budget bounds the number of records returned."
+  },
+  "10_search_filters": {
+    "validated_filters_used": [],
+    "note": "No pre-validated hedges used; query plan uses LLM-decomposed terms."
+  },
+  "11_prior_work": {
+    "force_includes": [],
+    "note": "User-supplied force_include DOIs (config force_include) are merged into the result set."
+  },
+  "12_updates": {
+    "incremental_search": false,
+    "note": "Not incremental within a single run; checkpoint enables manual re-run on demand."
+  },
+  "13_dates_of_searches": {
+    "search_started_at": null,
+    "search_ended_at": null,
+    "wall_clock_seconds": 60.0
+  },
+  "14_total_records": {
+    "records_screened": 37,
+    "papers_in_kg": 37,
+    "highly_relevant_count": 2,
+    "coverage_estimate": 0.667
+  },
+  "15_deduplication": {
+    "performed": true,
+    "method": "FederatedKG dedup: DOI (Level 1) -> arXiv ID (Level 2) -> PMID/OpenAlex/SS fallback -> (normalized_title, year) (last resort). E5b guard prevents same-title-different-DOI collapse.",
+    "note": "Provenance preserved per paper in sources[]."
+  },
+  "16_record_management": {
+    "tool": "paper-search-pro/2.0",
+    "format": "JSONL append-only checkpoint + materialized JSON outputs",
+    "outputs_produced": []
+  },
+  "_meta": {
+    "search_id": "20260830_sinegru-network-support",
+    "user_query": "Evidence that SineKAN, official TKAN, and recurrent-KAN modifications alleviate SineGRU trapping in a specific wrong state",
+    "tier": "quick"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "comparison": "fresh_l6_parityaffect_rnn64_vs_corrected_tkan128",
+  "model": "tkan",
+  "lattice_size": 6,
+  "boundary_condition": "periodic",
+  "hamiltonian": "square_heisenberg",
+  "j1": 1.0,
+  "j2": 0.0,
+  "seed": 101,
+  "steps": 100,
+  "samples_per_step": 100,
+  "energy_sample_chunk": 2,
+  "bond_chunk": 32,
+  "learning_rate": 0.0005,
+  "rnn_units": 64,
+  "tkan_units": 128,
+  "tkan_branch_configs": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "tkan_sub_input_dim": 2,
+  "tkan_sub_output_dim": 2
+}

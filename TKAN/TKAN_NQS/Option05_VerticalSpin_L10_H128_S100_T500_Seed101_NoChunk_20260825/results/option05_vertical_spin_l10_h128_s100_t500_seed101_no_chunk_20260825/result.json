@@ -1,0 +1,131 @@
+{
+  "experiment": "option05_vertical_spin_l10_h128_s100_t500_seed101_no_chunk_20260825",
+  "model": "option_05_wide_sine_vertical_spin",
+  "source_model_modified": false,
+  "isolated_change": {
+    "location": "two-component input passed to the unchanged TKAN cell",
+    "baseline": "previous_chain_spin_one_hot",
+    "variant": "previous_chain_spin_one_hot + causal_upper_spin_one_hot",
+    "coefficient": 1.0,
+    "trainable_parameters_added": 0,
+    "unchanged": [
+      "chain hidden, cell, and branch states",
+      "cell and candidate equations",
+      "five SineKAN branches",
+      "branch aggregation and output gate",
+      "probability and phase heads",
+      "snake order and autoregressive factorization"
+    ]
+  },
+  "lattice_size": 10,
+  "num_spins": 100,
+  "num_bonds": 200,
+  "boundary_condition": "periodic",
+  "hamiltonian": "square_nearest_neighbour_af_heisenberg",
+  "j1": 1.0,
+  "j2": 0.0,
+  "units": 128,
+  "samples_per_step": 100,
+  "steps": 500,
+  "learning_rate": 0.0005,
+  "learning_rate_schedule": "constant",
+  "optimizer": "Adam",
+  "gradient_clip": [
+    -10.0,
+    10.0
+  ],
+  "seed": 101,
+  "local_energy_batching": "all_samples_all_bonds",
+  "connected_configurations_per_step": 20000,
+  "parameter_count": 57828,
+  "use_complex": true,
+  "apply_marshall_sign": false,
+  "h_symmetries_u1": false,
+  "l_symmetries_c4v": false,
+  "spin_parity": false,
+  "evaluation_performed": false,
+  "primary_metric": "last_10_mean_energy_per_site",
+  "advance_gate": {
+    "beat_option05_baseline": -0.5744965286254883,
+    "complete_stage1_beat_moss": -0.6533686981201171,
+    "direction": "lower_is_better"
+  },
+  "energy_row_semantics": "row k is sampled before optimizer update k; row 500 is after 499 updates",
+  "source_dependencies": {
+    "TKAN/2502.17144v3.pdf": {
+      "sha256": "e3e68ab0eed9e97bd69b71340e4b5e806306fe9e07abf603beb2b223d3e2c55e",
+      "role": "local Moss paper defining causal 2D hidden and spin flow"
+    },
+    "Moss/Square/RNN.py": {
+      "sha256": "e0c9d9948808dca5db7265d387ec1836a01c937ff1bbad76f38fc9bdf51ae65f",
+      "role": "unchanged Moss directional recurrence reference"
+    },
+    "TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/model.py": {
+      "sha256": "62718326d926b8a4d0ac18d10d23f82313e4f7534ba7e8eacbbc1e6479d2c1e8",
+      "role": "unchanged parent snake NQS and option-5 model"
+    },
+    "TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/experimental_tkan.py": {
+      "sha256": "1493c6d06c0fca75d5f54ce052468661591540fb5263b6fe540f048bc2cf949c",
+      "role": "unchanged parent TKAN cell and SineKAN branches"
+    },
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/physics.py": {
+      "sha256": "9d0ec0574343009f7d5b2b611c3260cebdf102ea903fe7dcfb174fa9aa9c560c",
+      "role": "unchanged full-batch Heisenberg local energy"
+    },
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/train.py": {
+      "sha256": "8f132462fab4807f8d89840e9bcc0d6cc229d94492f6575ce7b96a549e9ad169",
+      "role": "unchanged full-batch VMC update"
+    },
+    "TKAN/TKAN_NQS/BSpline_vs_SineKAN_L10_H128_S100_T500_Seed101_NoChunk_20260825/results/bspline_vs_sinekan_l10_h128_s100_t500_seed101_no_chunk_20260825/wide_sinekan/training.csv": {
+      "sha256": "63199380384f99e0a85e6e2da9bbc442f960ef539f40025ef8ca5d7b6d318049",
+      "role": "locked parent training trajectory"
+    },
+    "TKAN/TKAN_NQS/BSpline_vs_SineKAN_L10_H128_S100_T500_Seed101_NoChunk_20260825/results/bspline_vs_sinekan_l10_h128_s100_t500_seed101_no_chunk_20260825/wide_sinekan/result.json": {
+      "sha256": "ce5363cd5c96c09f3af51d21b1008aeee4b5b586050876fc2adaa8fe501fa7ff",
+      "role": "locked parent result"
+    },
+    "TKAN/TKAN_NQS/MossSquareBaseline_L10_H70_S100_T200_Seed101_NoChunk/results/l10_h70_s100_t500_seed101_bare_no_marshall_20260825/training.csv": {
+      "sha256": "ff618237868a66a3ed8722ad74edd7854a8f52f8dae0352dc7d0f6a4f4644275",
+      "role": "locked bare Moss training trajectory"
+    },
+    "TKAN/TKAN_NQS/MossSquareBaseline_L10_H70_S100_T200_Seed101_NoChunk/results/l10_h70_s100_t500_seed101_bare_no_marshall_20260825/result.json": {
+      "sha256": "18e977b3a4523ed9437478acb09eb116384d5f23187039c8e6ae32b30a5f7db5",
+      "role": "locked bare Moss result"
+    }
+  },
+  "started_at": "2026-08-25T22:27:27.941799+08:00",
+  "python_version": "3.12.3",
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.14.0",
+  "cuda_visible_devices": "0",
+  "visible_gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "print_every": 10,
+  "training_rows": 500,
+  "preflight_sample_shape": [
+    2,
+    100
+  ],
+  "first_energy_per_site": 0.4594248199462891,
+  "final_energy_per_site": -0.53275146484375,
+  "best_energy_per_site": -0.5382144165039062,
+  "best_energy_step": 452,
+  "last_10_mean_energy_per_site": -0.5203741073608399,
+  "last_20_mean_energy_per_site": -0.5211106204986572,
+  "final_minus_first_energy_per_site": -0.992176284790039,
+  "final_sampled_entropy_proxy_nats": 5.751065254211426,
+  "last_10_mean_sampled_entropy_proxy_nats": 6.135505199432373,
+  "training_seconds": 92.50844323867932,
+  "training_wall_seconds": 92.52884435420856,
+  "first_step_seconds": 4.225793275050819,
+  "post_trace_median_step_seconds": 0.17573839519172907,
+  "wall_seconds": 95.17616768181324,
+  "finished_at": "2026-08-25T22:29:03.117976+08:00",
+  "checkpoint": "results/option05_vertical_spin_l10_h128_s100_t500_seed101_no_chunk_20260825/checkpoint/model",
+  "trainable_variable_devices": [
+    "/job:localhost/replica:0/task:0/device:GPU:0"
+  ],
+  "beat_option05_baseline": false,
+  "stage1_gate_beat_moss": false
+}

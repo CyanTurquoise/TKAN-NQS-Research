@@ -1,0 +1,56 @@
+{
+  "comparisons": [
+    {
+      "comparison": "direct_h70_minus_moss_h70",
+      "left_arm": "direct_gru_h70",
+      "right_arm": "original_moss_h70",
+      "parameter_difference_left_minus_right": 20230,
+      "parameter_ratio_left_over_right": 1.3352445976401963,
+      "final_energy_difference_left_minus_right": 0.15631515502929688,
+      "last_10_energy_difference_left_minus_right": 0.16005792617797865,
+      "last_50_energy_difference_left_minus_right": 0.1621724670410155,
+      "recorded_training_time_ratio_left_over_right": 1.2777682141385238,
+      "post_trace_median_ratio_left_over_right": 1.3554314554332774,
+      "comparison_scope": "same H=70 width; direct GRU has 33.52% more parameters and a reset gate"
+    },
+    {
+      "comparison": "direct_h60_minus_moss_h70",
+      "left_arm": "direct_gru_h60",
+      "right_arm": "original_moss_h70",
+      "parameter_difference_left_minus_right": -880,
+      "parameter_ratio_left_over_right": 0.9854169428609306,
+      "final_energy_difference_left_minus_right": 0.15606891632080083,
+      "last_10_energy_difference_left_minus_right": 0.16001490020751957,
+      "last_50_energy_difference_left_minus_right": 0.16240464706420898,
+      "recorded_training_time_ratio_left_over_right": 1.1811187728541253,
+      "post_trace_median_ratio_left_over_right": 1.1965827927993586,
+      "comparison_scope": "near parameter budget; hidden width and recurrence differ"
+    },
+    {
+      "comparison": "direct_h70_minus_direct_h60",
+      "left_arm": "direct_gru_h70",
+      "right_arm": "direct_gru_h60",
+      "parameter_difference_left_minus_right": 21110,
+      "parameter_ratio_left_over_right": 1.3550047087313333,
+      "final_energy_difference_left_minus_right": 0.00024623870849604934,
+      "last_10_energy_difference_left_minus_right": 4.30259704590763e-05,
+      "last_50_energy_difference_left_minus_right": -0.00023218002319347342,
+      "recorded_training_time_ratio_left_over_right": 1.0818287233305497,
+      "post_trace_median_ratio_left_over_right": 1.1327519195410611,
+      "comparison_scope": "same direct cell; hidden width and capacity differ"
+    },
+    {
+      "comparison": "direct_h70_minus_merge_first_h70",
+      "left_arm": "direct_gru_h70",
+      "right_arm": "normal_gru_h70",
+      "parameter_difference_left_minus_right": 44100,
+      "parameter_ratio_left_over_right": 2.209080440861984,
+      "final_energy_difference_left_minus_right": 0.0010737228393554732,
+      "last_10_energy_difference_left_minus_right": 0.0009928169250488783,
+      "last_50_energy_difference_left_minus_right": 0.0008376548767089487,
+      "recorded_training_time_ratio_left_over_right": 1.1132702904100815,
+      "post_trace_median_ratio_left_over_right": 1.1516603452279588,
+      "comparison_scope": "same H=70 width; routing and parameter count differ"
+    }
+  ]
+}

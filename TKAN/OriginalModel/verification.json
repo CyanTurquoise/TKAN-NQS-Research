@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "verified_at": "2026-08-15T03:48:32+08:00",
+  "scope": "original_tkan_baseline_only",
+  "source": {
+    "upstream_commit": "600e133de48428c9c21d40c8eb883dce03d1ad90",
+    "pypi_version": "0.4.3",
+    "model_sha256": "8e82d5655eb709e2b354c45ebc81f3c26d0f7a7a4a2bed486a6f7c0cf5ceaed5",
+    "byte_identical_to_upstream": true
+  },
+  "environment": {
+    "path": "TKAN/Env/TKANQS",
+    "python": "3.12.3",
+    "backend": "tensorflow",
+    "tensorflow": "2.21.0",
+    "tensorflow_extra": "and-cuda",
+    "built_with_cuda": true,
+    "cuda_build": "12.5.1",
+    "cudnn_build": "9",
+    "keras": "3.14.0",
+    "keras_efficient_kan": "0.1.10",
+    "numpy": "2.4.4",
+    "pip_check": "pass"
+  },
+  "gpu_validation": {
+    "status": "pass",
+    "driver": "580.126.16",
+    "physical_gpus": [
+      "NVIDIA GeForce RTX 4090 D",
+      "NVIDIA GeForce RTX 4090 D"
+    ],
+    "memory_mib_per_gpu": 49140,
+    "compute_capability": "8.9",
+    "tensorflow_devices": [
+      "/physical_device:GPU:0",
+      "/physical_device:GPU:1"
+    ],
+    "matrix_multiplication_on_each_gpu": true
+  },
+  "smoke_test": {
+    "status": "pass",
+    "sequence_shape": [2, 10, 8],
+    "state_shapes": [[2, 8], [2, 8], [2, 3], [2, 3], [2, 3], [2, 3], [2, 3]],
+    "trainable_parameters": 971,
+    "all_outputs_finite": true,
+    "sequence_device": "/job:localhost/replica:0/task:0/device:GPU:0"
+  },
+  "multi_gpu_smoke_test": {
+    "status": "pass",
+    "strategy": "tf.distribute.MirroredStrategy",
+    "replicas_in_sync": 2,
+    "training_step_finite": true
+  },
+  "pytest": {
+    "status": "pass",
+    "passed": 9,
+    "failed": 0,
+    "warnings": 20,
+    "warning_summary": "Keras TensorFlow backend NumPy 2 copy-keyword deprecation",
+    "gpus_visible": 2
+  },
+  "not_implemented": [
+    "autoregressive_spin_conditionals",
+    "ancestral_sampling",
+    "wavefunction_amplitude_or_phase",
+    "vmc_or_hamiltonian"
+  ]
+}

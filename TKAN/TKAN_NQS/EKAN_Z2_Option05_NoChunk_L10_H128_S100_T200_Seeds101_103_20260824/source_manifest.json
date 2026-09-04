@@ -1,0 +1,32 @@
+{
+  "paper": {
+    "title": "Incorporating Arbitrary Matrix Group Equivariance into KANs",
+    "arxiv_id": "2410.00435v4",
+    "arxiv_url": "https://arxiv.org/abs/2410.00435v4",
+    "published_url": "https://proceedings.mlr.press/v267/hu25w.html"
+  },
+  "official_implementation": {
+    "repository": "https://github.com/hulx2002/EKAN",
+    "commit": "5608595e771131375499787d5d35533a1778e69a",
+    "license": "MIT",
+    "files": {
+      "EKAN.py": "065ff0b4bba5de75b401b6bcc047d6c60f4454af5d4f97b9a17519f837a899e7",
+      "EKANLayer.py": "ea04324b233837e7576c5c4882d11d1f76106b6332575a564d57af5bdfd1a111",
+      "spline.py": "cb3755335b21a408d02663ae12d7bf9ba43e43c0b65991b13229c7a34cdd7da3",
+      "representation.py": "5e4b624b18d65a608908f0754a1262436215d5f6e28422ea8dae5af06ad1f583",
+      "groups.py": "9a0cc7ceab2715d74998fe7611282227b4a79385e63c7abf716010ed3e93b38a"
+    }
+  },
+  "locked_option05_sources": {
+    "TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/model.py": "62718326d926b8a4d0ac18d10d23f82313e4f7534ba7e8eacbbc1e6479d2c1e8",
+    "TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/experimental_tkan.py": "1493c6d06c0fca75d5f54ce052468661591540fb5263b6fe540f048bc2cf949c",
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/physics.py": "9d0ec0574343009f7d5b2b611c3260cebdf102ea903fe7dcfb174fa9aa9c560c",
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/train.py": "8f132462fab4807f8d89840e9bcc0d6cc229d94492f6575ce7b96a549e9ad169",
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/results/option05_no_chunk_seed101_20260822/option_05_wide_sine_no_chunk/training.csv": "90f454f1fdeb5c1184e5363b7631bca053438bf9f268baf73bd2c9b2ea590f63"
+  },
+  "local_z2_reference": {
+    "scope": "Moss C4v orbit with optional global bit flip; not an EKAN layer",
+    "Moss/Square/symmetries.py": "15ae776423ae295eb4e1859729bc5cd164bbe77d2defe336cc0cf4cfb6618c04",
+    "Moss/Square/RNN.py": "e0c9d9948808dca5db7265d387ec1836a01c937ff1bbad76f38fc9bdf51ae65f"
+  }
+}

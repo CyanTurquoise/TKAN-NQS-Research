@@ -1,0 +1,2 @@
+step,energy_per_site,energy_std_per_site,energy_imaginary_per_site,loss,mean_log_probability,learning_rate,step_seconds,arm,seed,lattice_size
+1,0.24905157089233398,0.01879311932457818,0.012540817260742188,-10.345475196838379,-24.676530838012695,0.0005000000237487257,14.666295289993286,neel,991,6

@@ -1,0 +1,2 @@
+arm,seed,lattice_size,units,parameters,steps,best_train_energy_per_site,final_train_energy_per_site,samples,energy,energy_imaginary,energy_std,energy_per_site,energy_imaginary_per_site,energy_std_per_site,energy_stderr_per_site,stage_seconds
+baseline,991,2,128,199428,1,0.4591042995452881,0.4591042995452881,100,1.7568864274024962,0.008167011439800262,0.35252283424990266,0.43922160685062406,0.0020417528599500656,0.08813070856247567,0.008813070856247567,12.69403600692749

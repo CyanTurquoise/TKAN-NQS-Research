@@ -1,0 +1,12 @@
+implementation,energy_sample_chunk,steps_completed,step1_seconds,step2_seconds,outcome
+tensorflow_static,2,0,,,manual_stop_no_step
+tensorflow_static,10,0,,,manual_stop_no_step
+tensorflow_static,20,0,,,manual_stop_no_step
+tensorflow_while_loop,10,0,,,manual_stop_no_step
+tensorflow_eager,10,0,,,resource_exhausted_45p47_GiB
+pytorch_checkpointed,2,2,80.472,77.549,exit_0
+pytorch_checkpointed,3,1,54.216,,exit_0
+pytorch_checkpointed,10,1,16.687,,exit_0
+pytorch_checkpointed,20,1,8.907,,exit_0
+pytorch_checkpointed,50,1,4.264,,exit_0
+pytorch_checkpointed,100,1,2.161,,exit_0

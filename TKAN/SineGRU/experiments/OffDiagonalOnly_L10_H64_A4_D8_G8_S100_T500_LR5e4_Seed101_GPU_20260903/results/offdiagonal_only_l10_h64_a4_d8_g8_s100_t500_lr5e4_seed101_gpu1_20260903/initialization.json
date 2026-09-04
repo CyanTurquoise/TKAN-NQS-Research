@@ -1,0 +1,198 @@
+{
+  "sine_gru_cell/candidate_hidden_kernel": {
+    "shape": [
+      256,
+      64
+    ],
+    "sha256": "38dcd3fedbf267627da61a327518eb714f657072b7ec7e0ec3ce5b7e2c186db0"
+  },
+  "sine_gru_cell/update_hidden_kernel": {
+    "shape": [
+      256,
+      64
+    ],
+    "sha256": "703d127ffe81a6dccd17487f10610e74a7b9867a62478774f203227d5b0824b0"
+  },
+  "sine_gru_cell/candidate_bias": {
+    "shape": [
+      64
+    ],
+    "sha256": "f27fd87dac137ca3773f086a629f2ca82377054da789006cfd3521f196071f9a"
+  },
+  "sine_gru_cell/update_bias": {
+    "shape": [
+      64
+    ],
+    "sha256": "b8572c2391f99206b3454e6d4c1823d07106292692d385c6aaf9ff74e5b8136a"
+  },
+  "sine_gru_cell/merge_kernel": {
+    "shape": [
+      256,
+      64
+    ],
+    "sha256": "2f8ece3e0a71489a43c7624cc68f3f6a65de17c9ef5271997663d47d7fea51d6"
+  },
+  "sine_gru_cell/branch_spin_kernel": {
+    "shape": [
+      5,
+      8,
+      4
+    ],
+    "sha256": "81a1a21b6dd706f6b10953b6f4001e1b2746150155d216fc3c3c1d14d23abfa6"
+  },
+  "sine_gru_cell/branch_state_kernel": {
+    "shape": [
+      5,
+      8,
+      4
+    ],
+    "sha256": "75910b2fd8bff982ff389a30ec8b451b3714e77e5bf788905771af5bb964b066"
+  },
+  "sine_gru_cell/branch_state_coefficients": {
+    "shape": [
+      5,
+      16
+    ],
+    "sha256": "6d1e43f598e2e8160638f284a6b1450e05b86f21b06519687fd4398f5d4b7688"
+  },
+  "sine_gru_cell/candidate_spin_weight": {
+    "shape": [
+      40,
+      64
+    ],
+    "sha256": "33310de3e2b49e264d049b35f5f21f14682a06a74b44a7ae096f43a39f3f5d9d"
+  },
+  "sine_gru_cell/update_spin_weight": {
+    "shape": [
+      40,
+      64
+    ],
+    "sha256": "e65364e2a90b0d31a7f9529bf10d0b5e1824b29a2e5ccbfa2892cb769199bf06"
+  },
+  "sine_gru_cell/sine_branch_0/frequency": {
+    "shape": [
+      4,
+      8
+    ],
+    "sha256": "7882a5df4244fddc29bdfc3f8ddaefc78a8eabdc08d006492c36c58ab967dd47"
+  },
+  "sine_gru_cell/sine_branch_0/amplitudes/kernel": {
+    "shape": [
+      32,
+      8
+    ],
+    "sha256": "e84462991f7277712258b0e4dfdefea2bcf81aca6e31b46a7b93550fac18cfdb"
+  },
+  "sine_gru_cell/sine_branch_0/amplitudes/bias": {
+    "shape": [
+      8
+    ],
+    "sha256": "66687aadf862bd776c8fc18b8e9f8e20089714856ee233b3902a591d0d5f2925"
+  },
+  "sine_gru_cell/sine_branch_1/frequency": {
+    "shape": [
+      4,
+      8
+    ],
+    "sha256": "7882a5df4244fddc29bdfc3f8ddaefc78a8eabdc08d006492c36c58ab967dd47"
+  },
+  "sine_gru_cell/sine_branch_1/amplitudes/kernel": {
+    "shape": [
+      32,
+      8
+    ],
+    "sha256": "46471cc4c39c0618b7f8aec89ae8ae094354f93fd8c34d3ed16f82315a2f9835"
+  },
+  "sine_gru_cell/sine_branch_1/amplitudes/bias": {
+    "shape": [
+      8
+    ],
+    "sha256": "66687aadf862bd776c8fc18b8e9f8e20089714856ee233b3902a591d0d5f2925"
+  },
+  "sine_gru_cell/sine_branch_2/frequency": {
+    "shape": [
+      4,
+      8
+    ],
+    "sha256": "7882a5df4244fddc29bdfc3f8ddaefc78a8eabdc08d006492c36c58ab967dd47"
+  },
+  "sine_gru_cell/sine_branch_2/amplitudes/kernel": {
+    "shape": [
+      32,
+      8
+    ],
+    "sha256": "23f3119a9650dafb63182451cca766a13409ddc988a10e678a0ed40385f7de3d"
+  },
+  "sine_gru_cell/sine_branch_2/amplitudes/bias": {
+    "shape": [
+      8
+    ],
+    "sha256": "66687aadf862bd776c8fc18b8e9f8e20089714856ee233b3902a591d0d5f2925"
+  },
+  "sine_gru_cell/sine_branch_3/frequency": {
+    "shape": [
+      4,
+      8
+    ],
+    "sha256": "7882a5df4244fddc29bdfc3f8ddaefc78a8eabdc08d006492c36c58ab967dd47"
+  },
+  "sine_gru_cell/sine_branch_3/amplitudes/kernel": {
+    "shape": [
+      32,
+      8
+    ],
+    "sha256": "af519d5e13fff714f776078a292cabe7b60a41e92f734fbe24099658ea943b6e"
+  },
+  "sine_gru_cell/sine_branch_3/amplitudes/bias": {
+    "shape": [
+      8
+    ],
+    "sha256": "66687aadf862bd776c8fc18b8e9f8e20089714856ee233b3902a591d0d5f2925"
+  },
+  "sine_gru_cell/sine_branch_4/frequency": {
+    "shape": [
+      4,
+      8
+    ],
+    "sha256": "7882a5df4244fddc29bdfc3f8ddaefc78a8eabdc08d006492c36c58ab967dd47"
+  },
+  "sine_gru_cell/sine_branch_4/amplitudes/kernel": {
+    "shape": [
+      32,
+      8
+    ],
+    "sha256": "7379ac7d1ed84f36bf396625b764572e6b1c3040c421517a414c58b761cf2343"
+  },
+  "sine_gru_cell/sine_branch_4/amplitudes/bias": {
+    "shape": [
+      8
+    ],
+    "sha256": "66687aadf862bd776c8fc18b8e9f8e20089714856ee233b3902a591d0d5f2925"
+  },
+  "spin_readout/kernel": {
+    "shape": [
+      64,
+      2
+    ],
+    "sha256": "316bd6af108af6f30bc599b930e07e6a16100f90470ca02dec549a64eb034c28"
+  },
+  "spin_readout/bias": {
+    "shape": [
+      2
+    ],
+    "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+  },
+  "RNNWF_dense_phase/kernel": {
+    "shape": [
+      64,
+      2
+    ],
+    "sha256": "c9e3637faa325f15335c965d13296d2d5461c30c53d9fd4cfaabcc1b697032f5"
+  },
+  "RNNWF_dense_phase/bias": {
+    "shape": [
+      2
+    ],
+    "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+  }
+}

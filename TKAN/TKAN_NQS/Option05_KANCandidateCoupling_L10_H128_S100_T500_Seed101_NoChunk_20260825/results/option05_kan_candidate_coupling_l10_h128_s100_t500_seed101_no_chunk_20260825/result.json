@@ -1,0 +1,168 @@
+{
+  "experiment": "option05_kan_candidate_coupling_l10_h128_s100_t500_seed101_no_chunk_20260825",
+  "model": "option05_context_aware_branches_scalar_kan_candidate_coupling",
+  "source_model_modified": false,
+  "isolated_change": {
+    "location": "main candidate preactivation",
+    "baseline": "candidate = sigmoid(main_candidate_logit)",
+    "variant": "candidate = sigmoid(main_candidate_logit + alpha * kan_aggregate_logit)",
+    "alpha_shape": [],
+    "alpha_initial_value": 0.0,
+    "trainable_parameters_added": 1,
+    "initial_function": "exact context-aware-branch winner because alpha is zero",
+    "paper_transfer_boundary": "original TKAN routes the KAN aggregate only to the output gate; candidate coupling is a new NQS hypothesis, not an upstream correction",
+    "unchanged": [
+      "fixed vertical traversal and branch hidden-context projections",
+      "input and forget gates",
+      "five SineKAN functions and branch state updates",
+      "KAN output gate",
+      "probability and phase heads"
+    ]
+  },
+  "lattice_size": 10,
+  "num_spins": 100,
+  "num_bonds": 200,
+  "boundary_condition": "periodic",
+  "hamiltonian": "square_nearest_neighbour_af_heisenberg",
+  "j1": 1.0,
+  "j2": 0.0,
+  "units": 128,
+  "samples_per_step": 100,
+  "steps": 500,
+  "learning_rate": 0.0005,
+  "learning_rate_schedule": "constant",
+  "optimizer": "Adam",
+  "gradient_clip": [
+    -10.0,
+    10.0
+  ],
+  "seed": 101,
+  "local_energy_batching": "all_samples_all_bonds",
+  "connected_configurations_per_step": 20000,
+  "chunking": false,
+  "parameter_count": 60389,
+  "moss_parameter_count": 60344,
+  "parameter_difference_vs_moss": 45,
+  "use_complex": true,
+  "apply_marshall_sign": false,
+  "h_symmetries_u1": false,
+  "l_symmetries_c4v": false,
+  "spin_parity": false,
+  "global_spin_flip_z2": false,
+  "evaluation_performed": false,
+  "primary_metric": "last_10_mean_energy_per_site",
+  "advance_gate": {
+    "beat_previous_winner": -0.5942239990234375,
+    "complete_stage1_beat_moss": -0.6533686981201171,
+    "direction": "lower_is_better"
+  },
+  "energy_row_semantics": "row k is sampled before optimizer update k; row 500 is after 499 updates",
+  "source_dependencies": {
+    "TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/model.py": {
+      "sha256": "62718326d926b8a4d0ac18d10d23f82313e4f7534ba7e8eacbbc1e6479d2c1e8",
+      "role": "unchanged parent snake NQS and Option-5 model",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/experimental_tkan.py": {
+      "sha256": "1493c6d06c0fca75d5f54ce052468661591540fb5263b6fe540f048bc2cf949c",
+      "role": "unchanged parent TKAN cell and SineKAN branches",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_VerticalHidden_L10_H128_S100_T500_Seed101_NoChunk_20260825/vertical_hidden_model.py": {
+      "sha256": "ea645d678b1ab33819a7208eeb06e6c01207f3a1855f4551888030c26935b4ab",
+      "role": "unchanged best bare fixed vertical-hidden model",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ContextAwareKANBranches_L10_H128_S100_T500_Seed101_NoChunk_20260825/context_branch_model.py": {
+      "sha256": "8f461d26746e649963faecfe271cd6f1c58f6bb40aff349a905192f90568ae06",
+      "role": "unchanged previous-winner model",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/physics.py": {
+      "sha256": "9d0ec0574343009f7d5b2b611c3260cebdf102ea903fe7dcfb174fa9aa9c560c",
+      "role": "unchanged full-batch Heisenberg local energy",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/train.py": {
+      "sha256": "8f132462fab4807f8d89840e9bcc0d6cc229d94492f6575ce7b96a549e9ad169",
+      "role": "unchanged full-batch VMC update",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ContextAwareKANBranches_L10_H128_S100_T500_Seed101_NoChunk_20260825/results/option05_context_aware_kan_branches_l10_h128_s100_t500_seed101_no_chunk_20260825/training.csv": {
+      "sha256": "c9ece83570e7b9693b8a843c06c1f13a3702ec32266c1ed690d42e940b2ea2af",
+      "role": "locked previous-winner trajectory",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ContextAwareKANBranches_L10_H128_S100_T500_Seed101_NoChunk_20260825/results/option05_context_aware_kan_branches_l10_h128_s100_t500_seed101_no_chunk_20260825/result.json": {
+      "sha256": "20e1c4acb7150548e0f491bcaa523a0f22707bddc1bc4e24d552da6421bafcd4",
+      "role": "locked previous-winner result",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/MossSquareBaseline_L10_H70_S100_T200_Seed101_NoChunk/results/l10_h70_s100_t500_seed101_bare_no_marshall_20260825/training.csv": {
+      "sha256": "ff618237868a66a3ed8722ad74edd7854a8f52f8dae0352dc7d0f6a4f4644275",
+      "role": "locked bare Moss trajectory",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/MossSquareBaseline_L10_H70_S100_T200_Seed101_NoChunk/results/l10_h70_s100_t500_seed101_bare_no_marshall_20260825/result.json": {
+      "sha256": "18e977b3a4523ed9437478acb09eb116384d5f23187039c8e6ae32b30a5f7db5",
+      "role": "locked bare Moss result",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_KANCandidateCoupling_L10_H128_S100_T500_Seed101_NoChunk_20260825/kan_candidate_model.py": {
+      "sha256": "9bc086ca42b051b309b55abcbbc2963457e7e59a3df228d795f808ad52b895e6",
+      "role": "executed scalar KAN-candidate model",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/Option05_KANCandidateCoupling_L10_H128_S100_T500_Seed101_NoChunk_20260825/protocol.py": {
+      "sha256": "f759cc4e703901d7ad3b73255b9202311717b3927f7d2bc1f044eba976115c70",
+      "role": "executed locked protocol",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/Option05_KANCandidateCoupling_L10_H128_S100_T500_Seed101_NoChunk_20260825/run_experiment.py": {
+      "sha256": "17a20437af28080e735ad05f6ce3b26600a3ea56be1596f34d7aac6aaf58814f",
+      "role": "executed full-batch runner",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/Option05_KANCandidateCoupling_L10_H128_S100_T500_Seed101_NoChunk_20260825/LITERATURE_RATIONALE.md": {
+      "sha256": "6f32f616e1e29e779e44828e76078b649eff59e213c956682764db2658c28b4b",
+      "role": "verified literature and transfer boundaries",
+      "verification": "recorded_at_launch"
+    }
+  },
+  "started_at": "2026-08-25T23:38:32.252437+08:00",
+  "python_version": "3.12.3",
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.14.0",
+  "cuda_visible_devices": "0",
+  "visible_gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "print_every": 10,
+  "training_rows": 500,
+  "preflight_sample_shape": [
+    2,
+    100
+  ],
+  "first_energy_per_site": 0.49131839752197265,
+  "final_energy_per_site": -0.6072818756103515,
+  "best_energy_per_site": -0.61293701171875,
+  "best_energy_step": 497,
+  "last_10_mean_energy_per_site": -0.6064274368286133,
+  "last_20_mean_energy_per_site": -0.6052235450744627,
+  "final_minus_first_energy_per_site": -1.0986002731323241,
+  "final_sampled_entropy_proxy_nats": 57.08358383178711,
+  "last_10_mean_sampled_entropy_proxy_nats": 57.48449935913086,
+  "training_seconds": 103.24701341288164,
+  "training_wall_seconds": 103.26222421508282,
+  "first_step_seconds": 4.670988299883902,
+  "post_trace_median_step_seconds": 0.19681640388444066,
+  "wall_seconds": 106.06866277381778,
+  "finished_at": "2026-08-25T23:40:18.321111+08:00",
+  "checkpoint": "results/option05_kan_candidate_coupling_l10_h128_s100_t500_seed101_no_chunk_20260825/checkpoint/model",
+  "final_candidate_kan_scale": 0.07786794751882553,
+  "trainable_variable_devices": [
+    "/job:localhost/replica:0/task:0/device:GPU:0"
+  ],
+  "beat_previous_winner": true,
+  "stage1_gate_beat_moss": false
+}

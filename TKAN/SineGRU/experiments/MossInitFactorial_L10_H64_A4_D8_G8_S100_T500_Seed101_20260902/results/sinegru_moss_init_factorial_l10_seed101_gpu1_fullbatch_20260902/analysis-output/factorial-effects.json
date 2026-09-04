@@ -1,0 +1,20 @@
+{
+  "fresh_evaluation": {
+    "metric": "total_energy_per_site_mean",
+    "moss_recurrent_effect_with_native_heads_B_minus_A": 8.374452590942383e-06,
+    "moss_recurrent_effect_with_moss_heads_D_minus_C": 4.231929779052734e-06,
+    "moss_head_effect_with_native_recurrent_C_minus_A": -0.00028005242347717285,
+    "moss_head_effect_with_moss_recurrent_D_minus_B": -0.0002841949462890625,
+    "full_moss_package_effect_D_minus_A": -0.0002758204936981201,
+    "interaction_D_minus_C_minus_B_minus_A": -4.1425228118896484e-06
+  },
+  "training_last10": {
+    "metric": "last_10_mean_energy_per_site",
+    "moss_recurrent_effect_with_native_heads_B_minus_A": -0.00013427352905276413,
+    "moss_recurrent_effect_with_moss_heads_D_minus_C": 0.0010612411499023033,
+    "moss_head_effect_with_native_recurrent_C_minus_A": -0.0009146118164062855,
+    "moss_head_effect_with_moss_recurrent_D_minus_B": 0.00028090286254878194,
+    "full_moss_package_effect_D_minus_A": 0.0001466293334960178,
+    "interaction_D_minus_C_minus_B_minus_A": 0.0011955146789550675
+  }
+}

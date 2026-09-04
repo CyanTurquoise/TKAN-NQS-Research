@@ -1,0 +1,8 @@
+arm_id,analysis_status,failure_reason,mean_late_401_500_slope_per_step,slope_sd,bootstrap_95_lower,bootstrap_95_upper,bootstrap_resamples,descending_seeds,status
+original_bspline_1branch,evaluated,,-0.0013947811289040598,0.001181940450333906,-0.002278932480128698,-0.0004448612044823049,27,3,still_descending
+z2_1branch_dropin,not_evaluable,z2_1branch_dropin/seed_102=completed_nonfinite,,,,,,,not_evaluable_due_nonfinite_or_incomplete_run
+z2_1branch_full,evaluated,,-0.001110388474798713,0.0018488172119041997,-0.0025549913562923836,-3.346536195138659e-05,27,3,still_descending
+z2_5branch_full,evaluated,,-1.5767183407796599e-06,2.982402247486686e-06,-3.953736743303367e-06,3.037075825195198e-07,27,2,inconclusive
+z2_5branch_layernorm,evaluated,,-5.759522950891334e-05,5.19294536274474e-05,-9.921870259383174e-05,-1.84163635594219e-05,27,3,still_descending
+z2_5branch_pure_basis,evaluated,,-4.7113971956308575e-07,2.4204437079383173e-06,-2.11709233972694e-06,1.4824859294085203e-06,27,2,inconclusive
+z2_5branch_marshall,evaluated,,-1.691219186005632e-05,2.1807404753522304e-05,-3.455153834093845e-05,-1.613346290227236e-06,27,2,still_descending

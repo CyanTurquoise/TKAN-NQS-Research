@@ -1,0 +1,47 @@
+{
+  "arms": [
+    "direct_gru_h70",
+    "direct_gru_h60"
+  ],
+  "execution": "sequential on the same visible CUDA GPU",
+  "cuda_visible_devices": "1",
+  "started_at": "2026-09-02T06:34:01.637931+08:00",
+  "finished_at": "2026-09-02T06:35:55.866300+08:00",
+  "total_wall_seconds": 114.22836221382022,
+  "runs": [
+    {
+      "arm": "direct_gru_h70",
+      "output": "results/direct_directional_gru_l10_seed101_gpu1_20260902/direct_gru_h70",
+      "command": [
+        "/path/to/local-home/\u684c\u9762/TKAN/TKAN/Env/MossTF217/bin/python",
+        "-u",
+        "-B",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/DirectDirectionalGRU_L10_S100_T500_LR5e4_Seed101_GPU_20260902/run_experiment.py",
+        "--arm",
+        "direct_gru_h70",
+        "--output",
+        "results/direct_directional_gru_l10_seed101_gpu1_20260902/direct_gru_h70"
+      ],
+      "started_at": "2026-09-02T06:34:01.637960+08:00",
+      "finished_at": "2026-09-02T06:35:00.971324+08:00",
+      "process_wall_seconds": 59.333372882567346
+    },
+    {
+      "arm": "direct_gru_h60",
+      "output": "results/direct_directional_gru_l10_seed101_gpu1_20260902/direct_gru_h60",
+      "command": [
+        "/path/to/local-home/\u684c\u9762/TKAN/TKAN/Env/MossTF217/bin/python",
+        "-u",
+        "-B",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/DirectDirectionalGRU_L10_S100_T500_LR5e4_Seed101_GPU_20260902/run_experiment.py",
+        "--arm",
+        "direct_gru_h60",
+        "--output",
+        "results/direct_directional_gru_l10_seed101_gpu1_20260902/direct_gru_h60"
+      ],
+      "started_at": "2026-09-02T06:35:00.971371+08:00",
+      "finished_at": "2026-09-02T06:35:55.866283+08:00",
+      "process_wall_seconds": 54.89491874631494
+    }
+  ]
+}

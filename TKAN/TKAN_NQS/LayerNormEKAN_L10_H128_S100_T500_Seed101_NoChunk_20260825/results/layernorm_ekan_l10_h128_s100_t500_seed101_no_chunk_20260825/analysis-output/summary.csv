@@ -1,0 +1,2 @@
+arm_id,seed,training_rows,raw_parameter_count,effective_parameter_count,first_energy_per_site,final_energy_per_site,best_energy_per_site,best_energy_step,last_10_mean_energy_per_site,last_10_sd_across_rows,training_seconds,training_duration,training_wall_seconds,first_step_seconds,post_trace_median_step_seconds
+z2_5branch_layernorm,101,500,57648,28824,0.49968833923339845,-0.5765058898925781,-0.5860982894897461,469,-0.5756541938781738,0.0040727107323085595,376.6765925665386,6 min 16.7 s,376.6936046713963,10.899550463072956,0.7322413153015077

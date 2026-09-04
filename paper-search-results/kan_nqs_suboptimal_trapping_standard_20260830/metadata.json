@@ -1,0 +1,18 @@
+{
+  "search_id": "kan_nqs_suboptimal_trapping_standard_20260830",
+  "query": "Whether KANs, neural quantum states, and their intersection favor and become trapped in suboptimal states, with relevance to a TKAN-inspired 2D Moss RNN collapsing toward a classical Neel state",
+  "tier": "standard",
+  "wall_clock_total_s": 71.7,
+  "papers_evaluated": 279,
+  "papers_in_kg": 279,
+  "highly_relevant_count": 24,
+  "closely_related_count": 12,
+  "coverage_estimate": 0.667,
+  "coverage_ci": [
+    0.58,
+    0.784
+  ],
+  "generated_at": "2026-08-30T20:49:46.870003",
+  "skill_version": "paper-search-pro/2.0",
+  "stop_reason": "budget_max_papers; discovery curve fit failed"
+}

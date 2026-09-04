@@ -1,0 +1,9 @@
+{
+  "parameter_count_difference_sine_minus_bspline": 440,
+  "parameter_count_relative_difference": 0.007667108106224285,
+  "final_energy_sine_minus_bspline": -0.06671741485595706,
+  "last_10_energy_sine_minus_bspline": -0.07516914749145515,
+  "training_time_sine_over_bspline": 0.47347853969072284,
+  "seed_count_per_model": 1,
+  "inferential_statistics": false
+}

@@ -1,0 +1,69 @@
+{
+  "framework": "open-ended three-stream scoping search",
+  "language": "en",
+  "year_scope": "No lower bound for neural-quantum-state work; 2024-2026 for KAN because the named architecture was introduced in 2024",
+  "concept_blocks": {
+    "kan_family": [
+      "Kolmogorov-Arnold network",
+      "KAN",
+      "TKAN",
+      "FourierKAN",
+      "SineKAN",
+      "Wav-KAN",
+      "Chebyshev KAN"
+    ],
+    "nqs_family": [
+      "neural quantum state",
+      "neural-network quantum state",
+      "autoregressive quantum state",
+      "variational neural wavefunction",
+      "variational Monte Carlo"
+    ],
+    "failure_modes": [
+      "local minimum",
+      "suboptimal state",
+      "metastability",
+      "optimization stagnation",
+      "mode collapse",
+      "training instability",
+      "sampling failure",
+      "ergodicity"
+    ],
+    "physics_context": [
+      "Heisenberg model",
+      "J1-J2 model",
+      "frustrated magnet",
+      "Neel state",
+      "ordered state",
+      "sign structure"
+    ]
+  },
+  "strategies": [
+    {
+      "name": "pure_kan_optimization_failures",
+      "query": "Kolmogorov-Arnold network KAN optimization convergence local minima suboptimal stagnation training instability limitations",
+      "purpose": "Find direct evidence of optimization trapping or closely related failure modes in KAN applications outside quantum-state modeling."
+    },
+    {
+      "name": "pure_nqs_suboptimal_states",
+      "query": "neural quantum state variational Monte Carlo local minima suboptimal state metastability mode collapse optimization sampling failure Heisenberg frustrated",
+      "purpose": "Find NQS-only evidence and separate variational-landscape, ansatz, optimizer, and sampler mechanisms."
+    },
+    {
+      "name": "kan_nqs_intersection",
+      "query": "Kolmogorov-Arnold network KAN neural quantum state variational Monte Carlo quantum many-body wavefunction",
+      "purpose": "Find direct KAN-NQS studies and check whether they report suboptimal-state trapping or a classical-order preference."
+    }
+  ],
+  "inclusion_criteria": [
+    "Primary research papers or authoritative preprints with accessible methods or results.",
+    "A reported observation must concern optimization, sampling, learned-state bias, or failure to reach the best-known state; merely having lower accuracy is not enough.",
+    "For the intersection stream, KAN must be part of a variational many-body wavefunction or NQS workflow; quantum computing, quantum machine learning, and PDE solvers alone do not qualify."
+  ],
+  "classification_axes": [
+    "direct versus adjacent evidence",
+    "ansatz bias versus optimizer trapping versus sampling/ergodicity versus physical near-degeneracy",
+    "reported observation versus author-proposed mechanism versus our inference",
+    "model reaches a wrong eigenstate or phase versus merely converging slowly or underperforming"
+  ]
+}

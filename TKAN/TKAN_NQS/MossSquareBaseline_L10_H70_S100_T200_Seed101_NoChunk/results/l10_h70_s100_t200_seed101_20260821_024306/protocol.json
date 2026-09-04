@@ -1,0 +1,70 @@
+{
+  "experiment": "moss_square_baseline_l10_h70_s100_t200_seed101_no_chunk",
+  "source_model": "Moss/Square/RNN.py:periodic_cMDRNNWavefunction",
+  "rnn_cell": "MDPeriodic",
+  "source_model_modified": false,
+  "lattice_size": 10,
+  "num_spins": 100,
+  "boundary_condition": "periodic",
+  "hamiltonian": "square_nearest_neighbour_af_heisenberg",
+  "j": 1.0,
+  "units": 70,
+  "expected_parameter_count": 60344,
+  "samples_per_step": 100,
+  "steps": 200,
+  "learning_rate": 0.0005,
+  "learning_rate_schedule": "constant",
+  "optimizer": "Adam",
+  "seed": 101,
+  "chunk_size": null,
+  "chunking_enabled": false,
+  "local_energy_execution": "one vectorized call over all samples and bonds",
+  "gradient_clip": [
+    -10.0,
+    10.0
+  ],
+  "use_complex": true,
+  "apply_marshall_sign": false,
+  "h_symmetries_u1": false,
+  "l_symmetries_c4v": false,
+  "spin_parity": false,
+  "tf_dtype": "float32",
+  "tensorflow_version_required": "2.17.1",
+  "keras_runtime": "legacy tf.keras via TF_USE_LEGACY_KERAS=1",
+  "gpu_memory_growth": true,
+  "print_every": 1,
+  "evaluation_performed": false,
+  "energy_row_semantics": "row k is sampled before optimizer update k; row 200 is after 199 updates",
+  "moss_native_chunk_audit": {
+    "model_contains_chunking": false,
+    "trainer_default_chunk_size": null,
+    "supplied_scaling_launcher_enables_chunking_from_lattice_size": 32
+  },
+  "source_dependencies": {
+    "Moss/Square/RNN.py": {
+      "sha256": "e0c9d9948808dca5db7265d387ec1836a01c937ff1bbad76f38fc9bdf51ae65f",
+      "role": "unchanged periodic Moss RNN and MDPeriodic cell"
+    },
+    "Moss/Square/energy.py": {
+      "sha256": "a59890e5f61a6d6e6318b4f9fda576dfe2608cc97d36d0eb004d632ef76064ce",
+      "role": "unchanged vectorized square Heisenberg local energy"
+    },
+    "Moss/Square/interactions.py": {
+      "sha256": "63c466615b3f118ee2c4c4777611ff9e24af6149ef5bef30489136e1fecc9021",
+      "role": "unchanged periodic square bond builder"
+    },
+    "Moss/Square/symmetries.py": {
+      "sha256": "15ae776423ae295eb4e1859729bc5cd164bbe77d2defe336cc0cf4cfb6618c04",
+      "role": "unchanged imported Moss symmetry definitions"
+    },
+    "Moss/Square/train.py": {
+      "sha256": "9e9059fe36c7f4f2bfc5e42c7b13ed1b60d6d84f8cfe555e120dd2ecb94bd6ee",
+      "role": "audited native optional chunk behavior"
+    }
+  },
+  "started_at": "2026-08-21T02:43:54.430194+08:00",
+  "tensorflow_version": "2.17.1",
+  "visible_gpus": [
+    "/physical_device:GPU:0"
+  ]
+}

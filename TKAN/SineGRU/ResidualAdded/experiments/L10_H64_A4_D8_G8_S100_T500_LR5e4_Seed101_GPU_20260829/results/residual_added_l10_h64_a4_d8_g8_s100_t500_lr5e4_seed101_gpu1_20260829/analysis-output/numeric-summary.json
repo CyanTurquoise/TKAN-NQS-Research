@@ -1,0 +1,53 @@
+{
+  "summaries": {
+    "parent": {
+      "model": "parent",
+      "parameter_count": 56540,
+      "first_energy_per_site": 0.01578074336051941,
+      "final_energy_per_site": -0.5000183486938476,
+      "best_energy_per_site": -0.5166176605224609,
+      "best_energy_step": 401,
+      "last_10_mean_energy_per_site": -0.49972172927856445,
+      "last_20_mean_energy_per_site": -0.49968139266967776,
+      "last_50_mean_energy_per_site": -0.4994587516784668,
+      "last_50_sd_across_steps": 0.0004255243077769589,
+      "final_entropy_proxy_nats": 0.47770336270332336,
+      "last_10_mean_entropy_proxy_nats": 0.5921465039253235,
+      "training_seconds": 157.9671390336007,
+      "wall_seconds": 161.01297994609922,
+      "first_step_seconds": 82.50437624100596,
+      "post_trace_mean_step_seconds": 0.15122798154828604,
+      "post_trace_median_step_seconds": 0.15068839211016893
+    },
+    "residual": {
+      "model": "residual_added",
+      "parameter_count": 57564,
+      "first_energy_per_site": 0.01578074336051941,
+      "final_energy_per_site": -0.49960105895996093,
+      "best_energy_per_site": -0.5147605895996094,
+      "best_energy_step": 231,
+      "last_10_mean_energy_per_site": -0.4995709037780761,
+      "last_20_mean_energy_per_site": -0.4996149024963378,
+      "last_50_mean_energy_per_site": -0.4996104850769043,
+      "last_50_sd_across_steps": 0.0008230485729912236,
+      "final_entropy_proxy_nats": 0.6542048454284668,
+      "last_10_mean_entropy_proxy_nats": 0.7110997259616851,
+      "training_seconds": 165.7801053794101,
+      "wall_seconds": 169.76856773532927,
+      "first_step_seconds": 87.00145744811743,
+      "post_trace_mean_step_seconds": 0.15787304194647828,
+      "post_trace_median_step_seconds": 0.15738572273403406
+    }
+  },
+  "comparison": {
+    "primary_metric": "last_10_mean_energy_per_site",
+    "lower_is_better": true,
+    "seed_count_per_model": 1,
+    "residual_minus_parent_last_10": 0.00015082550048833854,
+    "residual_minus_parent_last_50": -0.00015173339843749245,
+    "residual_minus_parent_final": 0.00041728973388671653,
+    "training_time_ratio_residual_over_parent": 1.0494594407014457,
+    "parameter_increase": 1024,
+    "inferential_statistics": false
+  }
+}

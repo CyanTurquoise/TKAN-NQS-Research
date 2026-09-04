@@ -1,0 +1,9 @@
+{
+  "comparison": "option05_chunked_vs_full_batch",
+  "seed_count_per_implementation": 1,
+  "final_energy_delta_no_chunk_minus_chunked": 0.0025234222412109375,
+  "trailing_10_energy_delta_no_chunk_minus_chunked": 0.00010684204101574224,
+  "training_time_speedup_chunked_over_no_chunk": 76.33080126708641,
+  "post_trace_step_speedup_chunked_over_no_chunk": 81.49992081580052,
+  "inferential_statistics": false
+}

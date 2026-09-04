@@ -1,0 +1,33 @@
+{
+  "arm": "original_moss_h70",
+  "seed": 3353,
+  "snapshot": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/initializations/moss_seed3353.npz",
+  "snapshot_sha256": "dfa2f15b936a878ebcef844ec3e334ac11491d5f61259917d4b81af0854a0cb1",
+  "manifest": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/initializations/moss_seed3353.json",
+  "manifest_sha256": "3040048054ed4cecfbfa5e7df17c50c5429a7aa59de8a456df172ec5506efc04",
+  "retained_keys": [
+    "cell_W",
+    "cell_b",
+    "cell_Wg",
+    "cell_bg",
+    "cell_Wmerge",
+    "amplitude_kernel",
+    "amplitude_bias",
+    "phase_kernel",
+    "phase_bias"
+  ],
+  "retained_tensor_sha256": {
+    "cell_W": "f97b3806480194d736a6a740f77cbf2560aff7a9cb369da9cd9a1e33b0a7d8da",
+    "cell_b": "c6ac0e99491f2dc7df5f2e18e41878e3f5d6a8e42360a2efa98c38d0dff32a40",
+    "cell_Wg": "f97b3806480194d736a6a740f77cbf2560aff7a9cb369da9cd9a1e33b0a7d8da",
+    "cell_bg": "c6ac0e99491f2dc7df5f2e18e41878e3f5d6a8e42360a2efa98c38d0dff32a40",
+    "cell_Wmerge": "6b072c2f3c57737f66b5faff57ae29dc4a6c04a5f2db9d1910b85e73e22ffb91",
+    "amplitude_kernel": "75342d950ef5c7b85a0d34194cdf04667d610e568f20188b189d2a94a24a23c0",
+    "amplitude_bias": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+    "phase_kernel": "7ccbb14485e59da3204a77fd29213a8c6717ae5b5934c5d16c043c1e8781fd25",
+    "phase_bias": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+  },
+  "wavkan_initializer_seed": null,
+  "wavkan_tensor_sha256": {},
+  "wavkan_tensor_shapes": {}
+}

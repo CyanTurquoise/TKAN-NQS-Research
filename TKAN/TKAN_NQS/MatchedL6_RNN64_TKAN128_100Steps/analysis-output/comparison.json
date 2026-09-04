@@ -1,0 +1,7 @@
+{
+  "tkan_minus_rnn_final": 0.4574841724501716,
+  "tkan_minus_rnn_best": 0.4464054372575548,
+  "tkan_minus_rnn_last10_mean": 0.4470533450444539,
+  "seed_count_per_model": 1,
+  "inferential_test": null
+}

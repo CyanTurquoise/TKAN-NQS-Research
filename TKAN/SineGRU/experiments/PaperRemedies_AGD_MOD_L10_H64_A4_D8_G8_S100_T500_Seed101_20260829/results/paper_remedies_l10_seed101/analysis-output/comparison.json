@@ -1,0 +1,16 @@
+{
+  "agd": {
+    "last_10_delta_vs_baseline": 0.010539264678955107,
+    "last_50_delta_vs_baseline": 0.019178453063964873,
+    "diagnostic_energy_delta_vs_baseline": 0.018621593713760376,
+    "training_time_ratio_vs_baseline": 1.0154487696039134,
+    "descriptive_last_10_improvement": false
+  },
+  "modulus": {
+    "last_10_delta_vs_baseline": -0.07527237319946295,
+    "last_50_delta_vs_baseline": -0.06790108718872062,
+    "diagnostic_energy_delta_vs_baseline": -0.07698023319244385,
+    "training_time_ratio_vs_baseline": 1.0316941381167926,
+    "descriptive_last_10_improvement": true
+  }
+}

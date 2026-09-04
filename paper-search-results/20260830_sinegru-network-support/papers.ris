@@ -1,0 +1,157 @@
+TY  - JOUR
+TI  - Kolmogorov-Arnold Networks Meet Science
+AU  - Ziming Liu
+AU  - Max Tegmark
+AU  - Pingchuan Ma
+AU  - Wojciech Matusik
+AU  - Yixuan Wang
+PY  - 2025
+JO  - Physical Review X
+DO  - 10.1103/4t7t-v19l
+UR  - https://doi.org/10.1103/4t7t-v19l
+AB  - A major challenge of AI plus science lies in its inherent incompatibility: Today’s AI is primarily based on connectionism, while science depends on symbolism. To bridge the two worlds, we propose a framework to seamlessly synergize Kolmogorov-Arnold networks (KANs) and science. The framework highlights KANs’ usage for three aspects of scientific discovery: identifying relevant features, revealing modular structures, and discovering symbolic formulas. The synergy is bidirectional: science to KAN (incorporating scientific knowledge into KANs), and KAN to science (extracting scientific insights from KANs). We highlight major new functionalities in : (1) MultKAN, KANs with multiplication nodes, (2) kanpiler, a KAN compiler that compiles symbolic formulas into KANs; (3) tree converter, convert KANs (or any neural networks) into tree graphs. Based on these tools, we demonstrate KANs’ capability to discover various types of physical laws, including conserved quantities, Lagrangians, symmetries, and constitutive laws.
+N1  - RCS=10; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - Probing quantum spin systems with Kolmogorov-Arnold neural network quantum states
+AU  - Mahmud Ashraf Shamim
+AU  - Eric A. F. Reinhardt
+AU  - Talal Ahmed Chowdhury
+AU  - Sergei Gleyzer
+AU  - Paulo T. Araújo
+PY  - 2026
+JO  - Physical review. B./Physical review. B
+DO  - 10.1103/3sxm-rwb2
+UR  - https://doi.org/10.1103/3sxm-rwb2
+N1  - RCS=9; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - Training deep physics-informed Kolmogorov–Arnold networks
+AU  - Spyros Rigas
+AU  - Fotios Anagnostopoulos
+AU  - Michalis Papachristou
+AU  - Georgios Alexandridis
+PY  - 2026
+JO  - Computer Methods in Applied Mechanics and Engineering
+DO  - 10.1016/j.cma.2026.118761
+UR  - https://doi.org/10.1016/j.cma.2026.118761
+AB  - Since their introduction, Kolmogorov-Arnold Networks (KANs) have been successfully applied across several domains, with physics-informed machine learning (PIML) emerging as one of the areas where they have thrived. In the PIML setting, Chebyshev-based physics-informed KANs (cPIKANs) have become the standard due to their computational efficiency. However, like their multilayer perceptron-based counterparts, cPIKANs face significant challenges when scaled to depth, leading to training instabilities that limit their applicability to several PDE problems. To address this, we propose a basis-agnostic, Glorot-like initialization scheme that preserves activation variance and yields substantial improvements in stability and accuracy over the default initialization of cPIKANs. Inspired by the PirateNet architecture, we further introduce Residual-Gated Adaptive KANs (RGA KANs), designed to mitigate divergence in deep cPIKANs where initialization alone is not sufficient. Through empirical tests and information bottleneck analysis, we show that RGA KANs successfully traverse all training phases, unlike baseline cPIKANs, which stagnate in the diffusion phase in specific PDE settings. Evaluations on nine standard forward PDE benchmarks under a fixed training pipeline with adaptive components demonstrate that RGA KANs consistently outperform parameter-matched cPIKANs and PirateNets - often by several orders of magnitude - while remaining stable in settings where the others diverge.
+N1  - RCS=6; discovery_path=n/a
+ER  -
+
+TY  - UNPD
+TI  - KAN: Kolmogorov-Arnold Networks
+AU  - Ziming Liu
+AU  - Yixuan Wang
+AU  - Sachin Vaidya
+AU  - Fabian Ruehle
+AU  - James Halverson
+AU  - Marin Soljačić
+AU  - Thomas Y. Hou
+AU  - Max Tegmark
+PY  - 2024
+JO  - arXiv (Cornell University)
+DO  - 10.48550/arxiv.2404.19756
+UR  - https://doi.org/10.48550/arxiv.2404.19756
+AB  - Inspired by the Kolmogorov-Arnold representation theorem, we propose Kolmogorov-Arnold Networks (KANs) as promising alternatives to Multi-Layer Perceptrons (MLPs). While MLPs have fixed activation functions on nodes ("neurons"), KANs have learnable activation functions on edges ("weights"). KANs have no linear weights at all -- every weight parameter is replaced by a univariate function parametrized as a spline. We show that this seemingly simple change makes KANs outperform MLPs in terms of accuracy and interpretability. For accuracy, much smaller KANs can achieve comparable or better accuracy than much larger MLPs in data fitting and PDE solving. Theoretically and empirically, KANs possess faster neural scaling laws than MLPs. For interpretability, KANs can be intuitively visualized and can easily interact with human users. Through two examples in mathematics and physics, KANs are shown to be useful collaborators helping scientists (re)discover mathematical and physical laws. In summary, KANs are promising alternatives for MLPs, opening opportunities for further improving today's deep learning models which rely heavily on MLPs.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - Adaptive Training of Grid-Dependent Physics-Informed Kolmogorov-Arnold Networks
+AU  - Spyros Rigas
+AU  - Michalis Papachristou
+AU  - Theofilos Papadopoulos
+AU  - Fotios K. Anagnostopoulos
+AU  - Georgios Alexandridis
+PY  - 2024
+JO  - IEEE Access
+DO  - 10.1109/access.2024.3504962
+UR  - https://doi.org/10.1109/access.2024.3504962
+AB  - Physics-Informed Neural Networks (PINNs) have emerged as a robust framework for solving Partial Differential Equations (PDEs) by approximating their solutions via neural networks and imposing physics-based constraints on the loss function. Traditionally, Multilayer Perceptrons (MLPs) have been the neural network of choice, with significant progress made in optimizing their training. Recently, Kolmogorov-Arnold Networks (KANs) were introduced as a viable alternative, with the potential of offering better interpretability and efficiency while requiring fewer parameters. In this paper, we present a fast JAX-based implementation of grid-dependent Physics-Informed Kolmogorov-Arnold Networks (PIKANs) for solving PDEs, achieving up to 84 times faster training times than the original KAN implementation. We propose an adaptive training scheme for PIKANs, introducing an adaptive state transition technique to avoid loss function peaks between grid extensions, and a methodology for designing PIKANs with alternative basis functions. Through comparative experiments, we demonstrate that the adaptive features significantly enhance solution accuracy, decreasing the L2 error relative to the reference solution by up to 43.02%. For the studied forward PDE problems, our methodology approaches or surpasses the results obtained from architectures that utilize up to 8.5 times more parameters, highlighting the potential of adaptive, grid-dependent PIKANs as a superior alternative in scientific and engineering applications.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - SineKAN: Kolmogorov-Arnold Networks using sinusoidal activation functions
+AU  - Eric A. F. Reinhardt
+AU  - Dinesh P. Ramakrishnan
+AU  - Sergei V Gleyzer
+PY  - 2025
+JO  - Frontiers in Artificial Intelligence
+DO  - 10.3389/frai.2024.1462952
+UR  - https://doi.org/10.3389/frai.2024.1462952
+AB  - Recent work has established an alternative to traditional multi-layer perceptron neural networks in the form of Kolmogorov-Arnold Networks (KAN). The general KAN framework uses learnable activation functions on the edges of the computational graph followed by summation on nodes. The learnable edge activation functions in the original implementation are basis spline functions (B-Spline). Here, we present a model in which learnable grids of B-Spline activation functions are replaced by grids of re-weighted sine functions (SineKAN). We evaluate numerical performance of our model on a benchmark vision task. We show that our model can perform better than or comparable to B-Spline KAN models and an alternative KAN implementation based on periodic cosine and sine functions representing a Fourier Series. Further, we show that SineKAN has numerical accuracy that could scale comparably to dense neural networks (DNNs). Compared to the two baseline KAN models, SineKAN achieves a substantial speed increase at all hidden layer sizes, batch sizes, and depths. Current advantage of DNNs due to hardware and software optimizations are discussed along with theoretical scaling. Additionally, properties of SineKAN compared to other KAN implementations and current limitations are also discussed.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - UNPD
+TI  - Kolmogorov-Arnold Networks: A Critical Assessment of Claims, Performance, and Practical Viability
+AU  - Hou, Yuntian
+AU  - Ji, Tianrui
+AU  - Zhang, Di
+AU  - Stefanidis, Angelos
+PY  - 2024
+JO  - arXiv (Cornell University)
+DO  - 10.48550/arxiv.2407.11075
+UR  - https://doi.org/10.48550/arxiv.2407.11075
+AB  - Kolmogorov-Arnold Networks (KANs) have gained significant attention as an alternative to traditional multilayer perceptrons, with proponents claiming superior interpretability and performance through learnable univariate activation functions. However, recent systematic evaluations reveal substantial discrepancies between theoretical claims and empirical evidence. This critical assessment examines KANs' actual performance across diverse domains using fair comparison methodologies that control for parameters and computational costs. Our analysis demonstrates that KANs outperform MLPs only in symbolic regression tasks, while consistently underperforming in machine learning, computer vision, and natural language processing benchmarks. The claimed advantages largely stem from B-spline activation functions rather than architectural innovations, and computational overhead (1.36-100x slower) severely limits practical deployment. Furthermore, theoretical claims about breaking the "curse of dimensionality" lack rigorous mathematical foundation. We systematically identify the conditions under which KANs provide value versus traditional approaches, establish evaluation standards for future research, and propose a priority-based roadmap for addressing fundamental limitations. This work provides researchers and practitioners with evidence-based guidance for the rational adoption of KANs while highlighting critical research gaps that must be addressed for broader applicability.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - UNPD
+TI  - TKAN: Temporal Kolmogorov-Arnold Networks
+AU  - Rémi Genet
+AU  - Hugo Inzirillo
+PY  - 2024
+JO  - arXiv (Cornell University)
+DO  - 10.48550/arxiv.2405.07344
+UR  - https://doi.org/10.48550/arxiv.2405.07344
+AB  - Recurrent Neural Networks (RNNs) have revolutionized many areas of machine learning, particularly in natural language and data sequence processing. Long Short-Term Memory (LSTM) has demonstrated its ability to capture long-term dependencies in sequential data. Inspired by the Kolmogorov-Arnold Networks (KANs) a promising alternatives to Multi-Layer Perceptrons (MLPs), we proposed a new neural networks architecture inspired by KAN and the LSTM, the Temporal Kolomogorov-Arnold Networks (TKANs). TKANs combined the strenght of both networks, it is composed of Recurring Kolmogorov-Arnold Networks (RKANs) Layers embedding memory management. This innovation enables us to perform multi-step time series forecasting with enhanced accuracy and efficiency. By addressing the limitations of traditional models in handling complex sequential patterns, the TKAN architecture offers significant potential for advancements in fields requiring more than one step ahead forecasting.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - Kolmogorov–Arnold Networks for Reduced-Order Modeling in Unsteady Aerodynamics and Aeroelasticity
+AU  - Yuchen Zhang
+AU  - Han Tang
+AU  - Lianyi Wei
+AU  - Guannan Zheng
+AU  - Guowei Yang
+PY  - 2025
+JO  - Applied Sciences
+DO  - 10.3390/app15115820
+UR  - https://doi.org/10.3390/app15115820
+AB  - Kolmogorov–Arnold Networks (KANs) are a recent development in machine learning, offering strong functional representation capabilities, enhanced interpretability, and reduced parameter complexity. Leveraging these advantages, this paper proposes a KAN-based reduced-order model (ROM) for unsteady aerodynamics and aeroelasticity. To effectively capture temporal dependencies inherent in nonlinear unsteady flow phenomena, an architecture termed Kolmogorov–Arnold Gated Recurrent Network (KAGRN) is introduced. By incorporating a recurrent structure and a gating mechanism, the proposed model effectively captures time-delay effects and enables the selective control and preservation of long-term temporal dependencies. This architecture provides high predictive accuracy, good generalization capability, and fast prediction speed. The performance of the model is evaluated using simulations of the NACA (National Advisory Committee for Aeronautics) 64A010 airfoil undergoing harmonic motion and limit cycle oscillations in transonic flow conditions. Results demonstrate that the proposed model can not only accurately and efficiently predict unsteady aerodynamic coefficients, but also effectively capture nonlinear aeroelastic responses.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - UNPD
+TI  - Empirical Stability Analysis of Kolmogorov-Arnold Networks in Hard-Constrained Recurrent Physics-Informed Discovery
+AU  - Enzo Nicolás Spotorno
+AU  - J. L. Ribeiro Filho
+AU  - Antônio Augusto Medeiros Fröhlich
+PY  - 2026
+JO  - arXiv (Cornell University)
+DO  - 10.48550/arxiv.2602.09988
+UR  - https://doi.org/10.48550/arxiv.2602.09988
+AB  - We investigate the integration of Kolmogorov-Arnold Networks (KANs) into hard-constrained recurrent physics-informed architectures (HRPINN) to evaluate the fidelity of learned residual manifolds in oscillatory systems. Motivated by the Kolmogorov-Arnold representation theorem and preliminary gray-box results, we hypothesized that KANs would enable efficient recovery of unknown terms compared to MLPs. Through initial sensitivity analysis on configuration sensitivity, parameter scale, and training paradigm, we found that while small KANs are competitive on univariate polynomial residuals (Duffing), they exhibit severe hyperparameter fragility, instability in deeper configurations, and consistent failure on multiplicative terms (Van der Pol), generally outperformed by standard MLPs. These empirical challenges highlight limitations of the additive inductive bias in the original KAN formulation for state coupling and provide preliminary empirical evidence of inductive bias limitations for future hybrid modeling.
+N1  - RCS=5; discovery_path=n/a
+ER  -
+
+TY  - JOUR
+TI  - TC-KAN: Time-Conditioned Kolmogorov–Arnold Networks with Time-Dependent Activations for Long-Term Time Series Forecasting
+AU  - Ziyu Shen
+AU  - Yifan Fu
+AU  - Liguo Weng
+AU  - Keji Han
+AU  - Yiqing Xu
+PY  - 2026
+JO  - Sensors
+DO  - 10.3390/s26082538
+UR  - https://doi.org/10.3390/s26082538
+AB  - Long-term time series forecasting (LTSF) is critical for modern power systems, energy management, and grid planning. Yet virtually all existing forecasting models employ stationary activation functions that apply identical nonlinear mappings regardless of temporal context-a fundamental mismatch with real-world load data, which exhibits strongly regime-dependent dynamics such as summer demand peaks, winter heating patterns, and overnight low-load periods. We address this gap by proposing TC-KAN (Time-Conditioned Kolmogorov-Arnold Network), the first forecasting architecture to augment KAN activation functions with position-aware coefficient parameterisation. The core innovation replaces the static polynomial coefficients in standard KAN activations with position-conditioned coefficients produced by a lightweight positional-embedding MLP, providing additional learnable capacity beyond standard KAN while adding negligible parameter overhead. TC-KAN further integrates a dual-pathway processing block-combining depthwise convolution for local temporal pattern extraction with the time-conditioned KAN layer for enhanced nonlinear transformation-within a channel-independent framework with Reversible Instance Normalisation. Experiments were conducted on four standard ETT benchmark datasets and the high-dimensional Weather dataset. TC-KAN achieves superior or competitive accuracy in most configurations while requiring merely 51K parameters-approximately 40% of DLinear and ∼100× fewer than iTransformer. On ETTh2, TC-KAN reduces the mean squared error by up to 61.4% over DLinear, and matches the current state-of-the-art iTransformer on ETTm2 at a fraction of the computational cost. This extreme parameter reduction circumvents the steep memory bottlenecks endemic to massive Transformer models, positioning TC-KAN as a highly practical architecture tailored precisely for resource-constrained edge deployments-such as on-device load forecasting inside smart grid sensors and industrial IoT controllers.
+N1  - RCS=5; discovery_path=n/a
+ER  -

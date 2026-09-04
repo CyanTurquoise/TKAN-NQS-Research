@@ -1,0 +1,48 @@
+{
+  "heisenberg": [
+    {
+      "label": "Former H128 zero-feature control",
+      "energy_per_site": -0.6706792439,
+      "reported_error": 0.00007169,
+      "kind": "former_local",
+      "comparability": "H128, 100 samples per update, 10000 evaluation samples, transferred from L8; learned zero-feature residual adapter remains"
+    },
+    {
+      "label": "Former H128 Neel arm",
+      "energy_per_site": -0.6707259883,
+      "reported_error": 0.00006939,
+      "kind": "former_local",
+      "comparability": "H128, 100 samples per update, 10000 evaluation samples, transferred from L8; includes Neel features"
+    },
+    {
+      "label": "SSE-QMC L10 PBC (refined)",
+      "energy_per_site": -0.67155267,
+      "reported_error": 0.00000005,
+      "kind": "research",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11392813/"
+    }
+  ],
+  "j1j2": [
+    {
+      "label": "Best former local single-seed record",
+      "energy_per_site": -0.4710756242,
+      "reported_error": 0.002465,
+      "kind": "former_local",
+      "comparability": "T03 seed101, L8-to-L10 transfer, H32, 20 samples per update, 80 evaluation samples, Nomura features; not parameter matched"
+    },
+    {
+      "label": "Hu et al. variance-extrapolated VMC, L10 torus",
+      "energy_per_site": -0.49781,
+      "reported_error": 0.00002,
+      "kind": "research",
+      "url": "https://arxiv.org/abs/1304.2630"
+    },
+    {
+      "label": "Gong et al. extrapolated DMRG, L10 torus",
+      "energy_per_site": -0.4988,
+      "kind": "research",
+      "url": "https://arxiv.org/abs/1311.5962",
+      "comparability": "truncation-error extrapolation; no reliable L10 error bar reported"
+    }
+  ]
+}

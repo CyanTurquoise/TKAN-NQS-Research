@@ -1,0 +1,72 @@
+{
+  "experiment": "option05_position_xy_l10_h128_s100_t200_seed101_no_chunk",
+  "arm_id": "option_05_position_xy",
+  "reference_arm": "option_05_wide_sine_no_chunk",
+  "structural_config": {
+    "name": "shallow_sine_k5_a4_d8_g8_position_xy",
+    "units": 128,
+    "sub_kan_input_dim": 4,
+    "sub_kan_output_dim": 8,
+    "branch_specs": [
+      {
+        "kind": "sine",
+        "grid_size": 8
+      },
+      {
+        "kind": "sine",
+        "grid_size": 8
+      },
+      {
+        "kind": "sine",
+        "grid_size": 8
+      },
+      {
+        "kind": "sine",
+        "grid_size": 8
+      },
+      {
+        "kind": "sine",
+        "grid_size": 8
+      }
+    ],
+    "independent_projection_initializers": false,
+    "phase_head": "dense",
+    "cell_input_dim": 4,
+    "cell_input_fields": [
+      "previous_spin_one_hot_0",
+      "previous_spin_one_hot_1",
+      "current_site_x_normalized",
+      "current_site_y_normalized"
+    ],
+    "position_encoding": "absolute_xy_linearly_normalized_to_minus1_plus1"
+  },
+  "lattice_size": 10,
+  "num_spins": 100,
+  "num_bonds": 200,
+  "boundary_condition": "periodic",
+  "hamiltonian": "square_heisenberg",
+  "j1": 1.0,
+  "j2": 0.0,
+  "units": 128,
+  "cell_input_dim": 4,
+  "cell_input_alignment": "previous_spin_plus_current_site_position",
+  "position_encoding": "absolute_xy_linearly_normalized_to_minus1_plus1",
+  "samples_per_step": 100,
+  "steps": 200,
+  "learning_rate": 0.0005,
+  "optimizer": "Adam",
+  "seed": 101,
+  "local_energy_batching": "all_samples_all_bonds",
+  "connected_configurations_per_update": 20000,
+  "print_every": 1,
+  "parameter_count": 58636,
+  "evaluation_performed": false,
+  "source_dependencies": {
+    "TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/model.py": "62718326d926b8a4d0ac18d10d23f82313e4f7534ba7e8eacbbc1e6479d2c1e8",
+    "TKAN/TKAN_NQS/SineKAN_Options_01_to_07_L10_H128_S100_T200_Seed101/experimental_tkan.py": "1493c6d06c0fca75d5f54ce052468661591540fb5263b6fe540f048bc2cf949c",
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/train.py": "8f132462fab4807f8d89840e9bcc0d6cc229d94492f6575ce7b96a549e9ad169",
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/physics.py": "9d0ec0574343009f7d5b2b611c3260cebdf102ea903fe7dcfb174fa9aa9c560c",
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/results/option05_no_chunk_seed101_20260822/option_05_wide_sine_no_chunk/training.csv": "90f454f1fdeb5c1184e5363b7631bca053438bf9f268baf73bd2c9b2ea590f63",
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/results/option05_no_chunk_seed101_20260822/option_05_wide_sine_no_chunk/result.json": "c135bd506a153c6d6e1aa2f87261346b22b21977db8aa92a4c48c7f8526b3fe7"
+  }
+}

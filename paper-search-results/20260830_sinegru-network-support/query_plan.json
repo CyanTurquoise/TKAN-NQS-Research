@@ -1,0 +1,66 @@
+{
+  "framework": "open-ended focused evidence search",
+  "language": "en",
+  "year_scope": "2024-2026, reflecting the introduction of modern KAN, TKAN, and SineKAN architectures",
+  "concept_blocks": {
+    "architectures": [
+      "SineKAN",
+      "Temporal Kolmogorov-Arnold Network",
+      "TKAN",
+      "recurrent KAN",
+      "KAN-GRU",
+      "KAGRN"
+    ],
+    "modifications": [
+      "residual gate",
+      "initialization",
+      "normalization",
+      "grid continuation",
+      "frequency continuation",
+      "symmetry",
+      "state gate",
+      "teacher initialization"
+    ],
+    "outcomes": [
+      "local minimum",
+      "wrong solution",
+      "specific-state trapping",
+      "mode collapse",
+      "stagnation",
+      "training instability",
+      "convergence"
+    ]
+  },
+  "strategies": [
+    {
+      "name": "sinekan_remedies",
+      "query": "SineKAN training stability initialization residual symmetry grid local minima",
+      "purpose": "Find SineKAN applications that connect a concrete architectural or initialization change to escape from a wrong solution or unstable basin."
+    },
+    {
+      "name": "tkan_recurrent_placement",
+      "query": "Temporal Kolmogorov Arnold Network TKAN recurrent gating initialization stability local minima",
+      "purpose": "Assess whether official TKAN or applications support preserving affine memory gates and limiting where KAN enters the recurrence."
+    },
+    {
+      "name": "gru_kan_stabilization",
+      "query": "KAN GRU recurrent network residual gate stability convergence local minima",
+      "purpose": "Find GRU-inspired KAN variants or recurrent applications with direct stabilization or basin-escape evidence."
+    }
+  ],
+  "inclusion_criteria": [
+    "Primary research or official code describing a SineKAN, TKAN, or recurrent KAN architecture.",
+    "Highest relevance requires a controlled modification and evidence of escape from a wrong solution, specific state, basin, stagnation, or instability.",
+    "Papers reporting only higher average accuracy without diagnosing convergence receive at most related status."
+  ],
+  "target_modifications_to_assess": [
+    "Moss-first affine route with zero-gated SineKAN correction",
+    "faithful published SineKAN initialization and phase scaling",
+    "candidate-versus-update-gate placement isolation",
+    "bounded recurrent q-state gate",
+    "causal symmetry or equivariant parameter tying",
+    "grid or frequency continuation",
+    "explicit multiplicative interaction branch",
+    "multi-start and teacher initialization"
+  ]
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "variant_arm": "wavkan_candidate_W",
+    "seeds": 3,
+    "matched_500_last_10_difference_mean": -0.05604724693298339,
+    "matched_500_last_10_difference_seed_sd": 0.09321402921424775,
+    "matched_500_last_50_difference_mean": -0.056124796676635724,
+    "matched_500_last_50_difference_seed_sd": 0.09147758179228116,
+    "requested_endpoint_last_10_difference_mean": 0.026168787638346347,
+    "requested_endpoint_last_10_difference_seed_sd": 0.011517054621322515,
+    "recorded_training_time_ratio_mean": 18.08964597344411,
+    "recorded_training_time_ratio_seed_sd": 1.1078891636307693,
+    "post_trace_step_time_ratio_mean": 78.50817091653794,
+    "post_trace_step_time_ratio_seed_sd": 5.524391734591062
+  },
+  {
+    "variant_arm": "wavkan_update_Wg",
+    "seeds": 3,
+    "matched_500_last_10_difference_mean": 0.0031538658142090115,
+    "matched_500_last_10_difference_seed_sd": 0.009687818036854945,
+    "matched_500_last_50_difference_mean": 0.0019286505381265935,
+    "matched_500_last_50_difference_seed_sd": 0.009598705306601285,
+    "requested_endpoint_last_10_difference_mean": 0.08536990038553875,
+    "requested_endpoint_last_10_difference_seed_sd": 0.09546404492161227,
+    "recorded_training_time_ratio_mean": 18.706941600775888,
+    "recorded_training_time_ratio_seed_sd": 2.1052416404571668,
+    "post_trace_step_time_ratio_mean": 81.17928155957351,
+    "post_trace_step_time_ratio_seed_sd": 9.719693886084716
+  },
+  {
+    "variant_arm": "wavkan_carry_Wmerge",
+    "seeds": 3,
+    "matched_500_last_10_difference_mean": -0.06002692985534669,
+    "matched_500_last_10_difference_seed_sd": 0.09407312114470101,
+    "matched_500_last_50_difference_mean": -0.05787468325297037,
+    "matched_500_last_50_difference_seed_sd": 0.09423920357480382,
+    "requested_endpoint_last_10_difference_mean": 0.02218910471598305,
+    "requested_endpoint_last_10_difference_seed_sd": 0.00998828599821083,
+    "recorded_training_time_ratio_mean": 18.283229272950702,
+    "recorded_training_time_ratio_seed_sd": 2.0868805942743394,
+    "post_trace_step_time_ratio_mean": 79.31567959570228,
+    "post_trace_step_time_ratio_seed_sd": 9.632491025137647
+  }
+]

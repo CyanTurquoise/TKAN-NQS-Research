@@ -1,0 +1,64 @@
+{
+  "framework": "open-ended scoping search",
+  "language": "en",
+  "year_scope": "2024-2026 for KAN work; earlier papers allowed for symmetry-aware autoregressive antecedents",
+  "concept_blocks": {
+    "model_family": [
+      "Kolmogorov-Arnold network",
+      "Kolmogorov-Arnold Networks",
+      "KAN",
+      "TKAN",
+      "recurrent KAN",
+      "transformer KAN"
+    ],
+    "autoregressive_or_sequential": [
+      "autoregressive",
+      "causal",
+      "recurrent",
+      "sequence model",
+      "time series",
+      "language model",
+      "neural quantum state"
+    ],
+    "target_property": [
+      "periodic",
+      "periodicity",
+      "parity",
+      "symmetry",
+      "equivariant",
+      "invariant",
+      "conservation law"
+    ],
+    "physics": [
+      "physics-informed",
+      "quantum",
+      "many-body",
+      "variational Monte Carlo",
+      "partial differential equation",
+      "Hamiltonian"
+    ]
+  },
+  "strategies": [
+    {
+      "name": "direct_ar_kan",
+      "query": "Kolmogorov-Arnold network autoregressive recurrent sequence model symmetry periodic parity",
+      "purpose": "Find direct AR-KAN and recurrent or causal KAN architectures."
+    },
+    {
+      "name": "property_encoding",
+      "query": "Kolmogorov-Arnold network periodic symmetry equivariant Fourier sine wavelet",
+      "purpose": "Find KAN basis or layer modifications that encode periodicity or symmetry."
+    },
+    {
+      "name": "physics_applications",
+      "query": "Kolmogorov-Arnold network physics quantum neural quantum state physics informed",
+      "purpose": "Find autoregressive and non-autoregressive KAN applications in physics."
+    }
+  ],
+  "screening_priorities": [
+    "Paper must expose enough architecture detail to identify where KAN replaces or augments the autoregressive backbone.",
+    "Prefer explicit mechanisms for periodicity, parity, invariance, equivariance, conservation, or boundary conditions.",
+    "Prefer official author code; distinguish source code from unofficial reproductions.",
+    "Classify direct AR-KAN evidence separately from adjacent sequential KAN and non-autoregressive physics KAN work."
+  ]
+}

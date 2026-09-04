@@ -1,0 +1,7 @@
+{
+  "protocol.py": "2c970f37abc99738d7ba13f5f7f4ed6f850cbb6185cda99ee95c5b4bf68f6ffd",
+  "train.py": "8f132462fab4807f8d89840e9bcc0d6cc229d94492f6575ce7b96a549e9ad169",
+  "physics.py": "9d0ec0574343009f7d5b2b611c3260cebdf102ea903fe7dcfb174fa9aa9c560c",
+  "run_experiment.py": "f27c346ddd01b4d0056676f765c9da885132eed5188bb18274d059cd86e36d5f",
+  "compare_results.py": "cdd390d26718562d3d3c3d948e353a3353f2dc2edb5a6e7b7a34eec39bc91737"
+}

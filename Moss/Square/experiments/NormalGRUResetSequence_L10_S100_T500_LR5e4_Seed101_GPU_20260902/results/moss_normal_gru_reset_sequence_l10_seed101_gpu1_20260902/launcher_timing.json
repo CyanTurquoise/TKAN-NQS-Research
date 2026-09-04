@@ -1,0 +1,83 @@
+{
+  "arms": [
+    "original_moss_h70",
+    "normal_gru_h70",
+    "normal_gru_h91",
+    "sine_reset_gru_h91"
+  ],
+  "execution": "sequential on the same visible CUDA GPU",
+  "cuda_visible_devices": "1",
+  "started_at": "2026-09-02T05:55:57.591697+08:00",
+  "finished_at": "2026-09-02T06:01:13.860897+08:00",
+  "total_wall_seconds": 316.2691930187866,
+  "runs": [
+    {
+      "arm": "original_moss_h70",
+      "output": "results/moss_normal_gru_reset_sequence_l10_seed101_gpu1_20260902/original_moss_h70",
+      "command": [
+        "/path/to/local-home/\u684c\u9762/TKAN/TKAN/Env/MossTF217/bin/python",
+        "-u",
+        "-B",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/NormalGRUResetSequence_L10_S100_T500_LR5e4_Seed101_GPU_20260902/run_experiment.py",
+        "--arm",
+        "original_moss_h70",
+        "--output",
+        "results/moss_normal_gru_reset_sequence_l10_seed101_gpu1_20260902/original_moss_h70"
+      ],
+      "started_at": "2026-09-02T05:55:57.591725+08:00",
+      "finished_at": "2026-09-02T05:56:44.773806+08:00",
+      "process_wall_seconds": 47.182088864035904
+    },
+    {
+      "arm": "normal_gru_h70",
+      "output": "results/moss_normal_gru_reset_sequence_l10_seed101_gpu1_20260902/normal_gru_h70",
+      "command": [
+        "/path/to/local-home/\u684c\u9762/TKAN/TKAN/Env/MossTF217/bin/python",
+        "-u",
+        "-B",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/NormalGRUResetSequence_L10_S100_T500_LR5e4_Seed101_GPU_20260902/run_experiment.py",
+        "--arm",
+        "normal_gru_h70",
+        "--output",
+        "results/moss_normal_gru_reset_sequence_l10_seed101_gpu1_20260902/normal_gru_h70"
+      ],
+      "started_at": "2026-09-02T05:56:44.773853+08:00",
+      "finished_at": "2026-09-02T05:57:38.548698+08:00",
+      "process_wall_seconds": 53.77485176268965
+    },
+    {
+      "arm": "normal_gru_h91",
+      "output": "results/moss_normal_gru_reset_sequence_l10_seed101_gpu1_20260902/normal_gru_h91",
+      "command": [
+        "/path/to/local-home/\u684c\u9762/TKAN/TKAN/Env/MossTF217/bin/python",
+        "-u",
+        "-B",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/NormalGRUResetSequence_L10_S100_T500_LR5e4_Seed101_GPU_20260902/run_experiment.py",
+        "--arm",
+        "normal_gru_h91",
+        "--output",
+        "results/moss_normal_gru_reset_sequence_l10_seed101_gpu1_20260902/normal_gru_h91"
+      ],
+      "started_at": "2026-09-02T05:57:38.548741+08:00",
+      "finished_at": "2026-09-02T05:58:36.031437+08:00",
+      "process_wall_seconds": 57.482701980508864
+    },
+    {
+      "arm": "sine_reset_gru_h91",
+      "output": "results/moss_normal_gru_reset_sequence_l10_seed101_gpu1_20260902/sine_reset_gru_h91",
+      "command": [
+        "/path/to/local-home/\u684c\u9762/TKAN/TKAN/Env/MossTF217/bin/python",
+        "-u",
+        "-B",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/NormalGRUResetSequence_L10_S100_T500_LR5e4_Seed101_GPU_20260902/run_experiment.py",
+        "--arm",
+        "sine_reset_gru_h91",
+        "--output",
+        "results/moss_normal_gru_reset_sequence_l10_seed101_gpu1_20260902/sine_reset_gru_h91"
+      ],
+      "started_at": "2026-09-02T05:58:36.031479+08:00",
+      "finished_at": "2026-09-02T06:01:13.860877+08:00",
+      "process_wall_seconds": 157.8294072896242
+    }
+  ]
+}

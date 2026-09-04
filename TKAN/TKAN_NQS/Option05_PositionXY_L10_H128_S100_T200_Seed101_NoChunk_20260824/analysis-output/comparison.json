@@ -1,0 +1,56 @@
+{
+  "comparison_unit": "one_seed_level_training_trajectory_per_arm",
+  "seed": 101,
+  "inferential_statistics_performed": false,
+  "reason_no_inference": "The 200 rows are autocorrelated optimizer states and there is one seed per arm.",
+  "former": {
+    "arm": "former",
+    "parameter_count": 57828,
+    "seed_count": 1,
+    "training_rows": 200,
+    "first_energy_per_site": 0.49146064758300784,
+    "final_energy_per_site": -0.5792973327636719,
+    "best_energy_per_site": -0.5792973327636719,
+    "mean_energy_per_site_across_steps": -0.33457241580747066,
+    "trailing_10_mean_energy_per_site": -0.5643660545349121,
+    "trailing_10_sd_across_rows": 0.007231167493782749,
+    "trailing_50_mean_energy_per_site": -0.5596368743896485,
+    "first_step_seconds": 4.17461085319519,
+    "post_trace_mean_step_seconds": 0.17417282914396506,
+    "post_trace_median_step_seconds": 0.17313551902770996,
+    "training_seconds": 38.83500385284424,
+    "wall_seconds": 40.34524846076965
+  },
+  "position_xy": {
+    "arm": "position_xy",
+    "parameter_count": 58636,
+    "seed_count": 1,
+    "training_rows": 200,
+    "first_energy_per_site": 0.46071849822998046,
+    "final_energy_per_site": -0.47256404876708985,
+    "best_energy_per_site": -0.4736075210571289,
+    "mean_energy_per_site_across_steps": -0.12553551936820148,
+    "trailing_10_mean_energy_per_site": -0.4665431556701661,
+    "trailing_10_sd_across_rows": 0.006305408410860268,
+    "trailing_50_mean_energy_per_site": -0.4016337917327881,
+    "first_step_seconds": 4.139874696731567,
+    "post_trace_mean_step_seconds": 0.175350360534898,
+    "post_trace_median_step_seconds": 0.17451214790344238,
+    "training_seconds": 39.03459644317627,
+    "wall_seconds": 40.0915949344635
+  },
+  "position_minus_former": {
+    "parameter_count": 808,
+    "final_energy_per_site": 0.10673328399658205,
+    "best_energy_per_site": 0.10568981170654301,
+    "trailing_10_mean_energy_per_site": 0.09782289886474599,
+    "trailing_50_mean_energy_per_site": 0.15800308265686036,
+    "training_seconds": 0.19959259033203125,
+    "training_time_ratio": 1.0051395022667782,
+    "post_trace_median_step_time_ratio": 1.0079511638250964
+  },
+  "training_sha256": {
+    "former": "90f454f1fdeb5c1184e5363b7631bca053438bf9f268baf73bd2c9b2ea590f63",
+    "position_xy": "27b1a2fbb310ace9ff6402838d89022221d02faa989aa991fb967c099d74700f"
+  }
+}

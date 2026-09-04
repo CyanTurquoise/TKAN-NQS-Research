@@ -1,0 +1,74 @@
+{
+  "original_query": "Research on autoregressive models related to Kolmogorov-Arnold Networks, with preference for LSTM- or GRU-inspired architectures",
+  "tier": "standard",
+  "language_space": "en",
+  "ui_language": "en",
+  "framework": "open-ended",
+  "year_range": "2024-2026 for broad retrieval because modern KAN research began in 2024; exact foundational records retained regardless of date",
+  "filters_applied": [
+    "English-language search space",
+    "Architecture or model-mechanism relevance prioritized over application-only keyword overlap",
+    "Peer-reviewed status tracked separately from preprints",
+    "Direct recurrent-cell modifications separated from serial GRU/LSTM plus KAN-head hybrids",
+    "Autoregressive factorization claims require causal or sequential conditioning, not merely time-series prediction"
+  ],
+  "source_routing": {
+    "primary": "OpenAlex",
+    "arxiv": "Enabled as a recent-preprint freshness sentinel for this core AI/ML topic",
+    "pubmed": "Not queried because the topic is non-medical",
+    "semantic_scholar": "Not used as primary because no API key is configured",
+    "crossref": "Reserved for top-paper metadata enrichment"
+  },
+  "concept_blocks": [
+    {
+      "concept": "Kolmogorov-Arnold network family",
+      "terms": ["Kolmogorov-Arnold Network", "KAN", "Temporal Kolmogorov-Arnold Network", "TKAN", "Kolmogorov-Arnold recurrent network", "KARN"]
+    },
+    {
+      "concept": "autoregressive or sequential modeling",
+      "terms": ["autoregressive", "causal sequence model", "recurrent neural network", "sequence modeling", "time-series forecasting", "generative model"]
+    },
+    {
+      "concept": "LSTM- or GRU-inspired gating",
+      "terms": ["LSTM", "long short-term memory", "GRU", "gated recurrent unit", "update gate", "reset gate", "forget gate", "output gate"]
+    }
+  ],
+  "strategies": [
+    {
+      "id": "direct_kan_autoregressive_recurrence",
+      "query": "Kolmogorov Arnold network autoregressive recurrent sequence model",
+      "purpose": "Find KAN-based models whose recurrent or causal equations directly parameterize sequential conditionals."
+    },
+    {
+      "id": "lstm_tkan_family",
+      "query": "Temporal Kolmogorov Arnold Network TKAN LSTM gated time series",
+      "purpose": "Find the original LSTM-inspired TKAN line and subsequent temporal or recurrent variants."
+    },
+    {
+      "id": "gru_kan_family",
+      "query": "KAN GRU gated recurrent KAGRN KARN KAN-GRU GRU-KAN",
+      "purpose": "Find GRU-inspired KAN cells and distinguish them from ordinary GRU encoders followed by KAN heads."
+    }
+  ],
+  "inclusion_criteria": [
+    "KAN or a KAN-derived layer participates in the recurrent state transition, gate, candidate state, or explicitly causal autoregressive conditional.",
+    "A temporal KAN is included when its equations are LSTM- or GRU-inspired even if the application calls the task forecasting rather than autoregressive generation.",
+    "Hybrid GRU/LSTM plus KAN models are retained as adjacent evidence only when their placement can be determined from the paper.",
+    "Primary papers and technically explicit preprints from 2024-2026 are eligible."
+  ],
+  "exclusion_criteria": [
+    "Static KAN classifiers or regressors with no sequential, recurrent, causal, or autoregressive mechanism.",
+    "Papers that mention KAN and GRU/LSTM only as unrelated baselines.",
+    "Application papers whose abstracts do not reveal whether KAN changes the recurrent cell or only the output head.",
+    "Generic autoregressive neural-network papers unrelated to KAN."
+  ],
+  "classification_taxonomy": [
+    "direct_autoregressive_kan",
+    "lstm_inspired_tkan",
+    "gru_inspired_kan_cell",
+    "ungated_recurrent_kan",
+    "serial_gru_lstm_plus_kan_head",
+    "forecasting_only_or_causality_unspecified",
+    "not_relevant"
+  ]
+}

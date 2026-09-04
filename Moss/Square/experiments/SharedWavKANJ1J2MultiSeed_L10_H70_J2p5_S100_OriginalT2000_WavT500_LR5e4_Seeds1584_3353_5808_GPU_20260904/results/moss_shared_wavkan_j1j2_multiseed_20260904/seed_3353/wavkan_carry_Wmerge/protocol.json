@@ -1,0 +1,267 @@
+{
+  "experiment": "moss_shared_wavkan_j1j2_j2p5_multiseed_l10_h70_s100_original_t2000_wav_t500_lr5e4_seeds1584_3353_5808_gpu_20260904",
+  "arm": "wavkan_carry_Wmerge",
+  "arm_order": [
+    "original_moss_h70",
+    "wavkan_candidate_W",
+    "wavkan_update_Wg",
+    "wavkan_carry_Wmerge"
+  ],
+  "cell": "MDPeriodic",
+  "source_directory": "arms/wavkan_carry_Wmerge/source",
+  "replacement": "Wmerge",
+  "isolated_change": "carry Wmerge replaced by shared-scale/translation Morlet WavKAN",
+  "parameter_formula": "12*H^2+24*H+4",
+  "parameter_count": 60484,
+  "nontrainable_count": 0,
+  "steps": 500,
+  "arms_are_independent_not_cumulative": true,
+  "source_model_modified": true,
+  "preserved_interface": "four_spin_inputs_and_four_hidden_states",
+  "preserved_recurrence": "h=u*tanh(candidate+b)+(1-u)*carry with only the declared map replaced",
+  "lattice_size_x": 10,
+  "lattice_size_y": 10,
+  "num_spins": 100,
+  "boundary_condition": "periodic",
+  "hamiltonian": "periodic square spin-1/2 J1-J2 Heisenberg",
+  "j1": 1.0,
+  "j2": 0.5,
+  "j2_over_j1": 0.5,
+  "j1_bonds": 200,
+  "j2_bonds": 200,
+  "num_bonds": 400,
+  "legacy_train_dispatch_label": "AFHeisenberg",
+  "legacy_dispatch_is_monkeypatched_to_j1j2": true,
+  "hidden_units": 70,
+  "local_hilbert_size": 2,
+  "samples_per_step": 100,
+  "original_steps": 2000,
+  "wavkan_steps": 500,
+  "mixed_step_budget_requested": true,
+  "matched_step_comparison": 500,
+  "learning_rate": 0.0005,
+  "learning_rate_schedule": "constant",
+  "optimizer": "Adam",
+  "gradient_clip": [
+    -10.0,
+    10.0
+  ],
+  "gradient_clip_semantics": "unchanged original Moss training behavior",
+  "probability_clip": [
+    1e-10,
+    1.0
+  ],
+  "probability_clip_semantics": "unchanged original Moss wavefunction behavior",
+  "chunk_size": null,
+  "chunking_active": false,
+  "local_energy_batching": "single full 100-sample by 400-bond call",
+  "connected_configurations_per_step": 40000,
+  "wavelet_family": "real_morlet",
+  "wavelets_per_edge": 1,
+  "morlet_omega0": 5.0,
+  "wavelet_initializer_seed": 6353,
+  "wavelet_initializer_rule": "run seed plus 3000; uniform amplitudes in +/-1/sqrt(input_dim)",
+  "wavelet_scale_parameterization": "direct trainable scale initialized to one",
+  "wavelet_parameter_sharing": "one trainable scale and translation per output, shared across all input edges",
+  "wavelet_amplitudes_per_edge": true,
+  "parameter_difference_from_original": 140,
+  "near_parameter_matched_to_original": true,
+  "wavelet_output_bias": false,
+  "wavelet_batch_normalization": false,
+  "wavelet_base_path": false,
+  "wavelet_defensive_epsilon": false,
+  "wavelet_clipping_or_repair": false,
+  "official_wavkan_deviations": [
+    "BatchNorm omitted to preserve autoregressive batch independence",
+    "registered but inactive weight1 omitted",
+    "output bias omitted because Moss candidate/update biases are retained and carry is bias-free",
+    "scale and translation tied across input edges within each output to match parameter budget"
+  ],
+  "seed_count": 3,
+  "seed_set": [
+    1584,
+    3353,
+    5808
+  ],
+  "seed_selection_method": "Python secrets.SystemRandom sample without replacement from integers 1000 through 9999; values sorted only for execution order",
+  "seed": 3353,
+  "same_seed_used_for_all_models": true,
+  "use_complex": true,
+  "apply_marshall_sign": false,
+  "h_symmetries_u1": false,
+  "l_symmetries_c4v": false,
+  "spin_parity": false,
+  "annealing": false,
+  "temperature": 0.0,
+  "energy_row_semantics": "row k is the local-energy sample used by optimizer update k; the final checkpoint is after update 500",
+  "independent_post_checkpoint_evaluation": false,
+  "initialization_metadata": {
+    "seed": 3353,
+    "snapshot": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/initializations/moss_seed3353.npz",
+    "snapshot_sha256": "dfa2f15b936a878ebcef844ec3e334ac11491d5f61259917d4b81af0854a0cb1",
+    "manifest": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/initializations/moss_seed3353.json",
+    "manifest_sha256": "3040048054ed4cecfbfa5e7df17c50c5429a7aa59de8a456df172ec5506efc04",
+    "original_rnn_sha256": "e0c9d9948808dca5db7265d387ec1836a01c937ff1bbad76f38fc9bdf51ae65f",
+    "candidate_update_kernel_exact_equal": true,
+    "retained_tensor_pairing": "bitwise assignment from the same seed-specific original-Moss snapshot before preflight sampling",
+    "wavkan_pairing": "candidate and update use identical seed-specific wavelet amplitudes; all WavKAN arms use the same run-seed-derived initializer rule"
+  },
+  "source_dependencies": {
+    "wavkan_carry_Wmerge/RNN.py": {
+      "sha256": "dd9cd7c87302901ecbaa71b809f5d561aae22b958f30c3f8a39e1d15669e5791",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/RNN.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/arms/wavkan_carry_Wmerge/source/RNN.py",
+      "byte_identical": false,
+      "intentionally_modified": true
+    },
+    "wavkan_carry_Wmerge/train.py": {
+      "sha256": "9e9059fe36c7f4f2bfc5e42c7b13ed1b60d6d84f8cfe555e120dd2ecb94bd6ee",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/train.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/arms/wavkan_carry_Wmerge/source/train.py",
+      "byte_identical": true,
+      "intentionally_modified": false
+    },
+    "wavkan_carry_Wmerge/energy.py": {
+      "sha256": "a59890e5f61a6d6e6318b4f9fda576dfe2608cc97d36d0eb004d632ef76064ce",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/energy.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/arms/wavkan_carry_Wmerge/source/energy.py",
+      "byte_identical": true,
+      "intentionally_modified": false
+    },
+    "wavkan_carry_Wmerge/interactions.py": {
+      "sha256": "63c466615b3f118ee2c4c4777611ff9e24af6149ef5bef30489136e1fecc9021",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/interactions.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/arms/wavkan_carry_Wmerge/source/interactions.py",
+      "byte_identical": true,
+      "intentionally_modified": false
+    },
+    "wavkan_carry_Wmerge/logger.py": {
+      "sha256": "ab639ff7c3bc53da827c0ed553718be3624c6ee1f85f9698f5c8a10d11c47b3f",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/logger.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/arms/wavkan_carry_Wmerge/source/logger.py",
+      "byte_identical": true,
+      "intentionally_modified": false
+    },
+    "wavkan_carry_Wmerge/symmetries.py": {
+      "sha256": "15ae776423ae295eb4e1859729bc5cd164bbe77d2defe336cc0cf4cfb6618c04",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/symmetries.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/arms/wavkan_carry_Wmerge/source/symmetries.py",
+      "byte_identical": true,
+      "intentionally_modified": false
+    },
+    "wavkan_carry_Wmerge/utils.py": {
+      "sha256": "8183cac85a04ae5c2a98306b67d48386aa2899e978a5312c176def8101c7ea3e",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/utils.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/arms/wavkan_carry_Wmerge/source/utils.py",
+      "byte_identical": true,
+      "intentionally_modified": false
+    },
+    "wavkan_carry_Wmerge/wavkan.py": {
+      "sha256": "a924223ea1a8fbb8c500e98e9deb46164f8c952e12ab8bc300f055966a5f0781",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/arms/wavkan_carry_Wmerge/source/wavkan.py",
+      "intentionally_modified": true
+    },
+    "experiment/initialization.py": {
+      "sha256": "cd18518d3e799a7fa564d1f1580da13c13e9b7c1cb2c669608dc9018c2491b9f",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/initialization.py",
+      "intentionally_modified": true
+    },
+    "experiment/prepare_initializations.py": {
+      "sha256": "f4bfeed05f64f9d156052b0ad7e9e992bbc6ce44c4ae0782d02b6186177e271b",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/prepare_initializations.py",
+      "intentionally_modified": true
+    },
+    "experiment/preflight_production.py": {
+      "sha256": "25b6eeeb85e61d8430e03d0903527ea5efe3b6f9aaa5a4c6e1e8ddbafbe403c9",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/preflight_production.py",
+      "intentionally_modified": true
+    },
+    "experiment/protocol.py": {
+      "sha256": "af3f776f00e38cbfd2b26373c9a1f0b0b01a5b1dda29f961d5a7cebc16b0a2fb",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/protocol.py",
+      "intentionally_modified": true
+    },
+    "experiment/run_experiment.py": {
+      "sha256": "759ebb8d4437bc444e91eedb160b26276ce422ba5935acc749c036d4a0dbf315",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/run_experiment.py",
+      "intentionally_modified": true
+    },
+    "experiment/run_all.py": {
+      "sha256": "082cbcf14c7ffb4bc5df8ef0d6dddf4859a54f2da3a5391d0c35afa2ab0c3b98",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/run_all.py",
+      "intentionally_modified": true
+    },
+    "experiment/resume_experiment.py": {
+      "sha256": "622299a06318518c5ec9569adfa75e2d31d1bd2d9495c22c99bc2fb0ec4b1c60",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/resume_experiment.py",
+      "intentionally_modified": true
+    },
+    "experiment/analyze_results.py": {
+      "sha256": "68aae4260b918a4ed43e5877a925618545747309ef7210d3d7315071786cf4a5",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/analyze_results.py",
+      "intentionally_modified": true
+    },
+    "experiment/j1j2_energy.py": {
+      "sha256": "34baa78d3e2fb6d5950f64fab5e88e031a04a2d5beb5398653815bd512b021b0",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/j1j2_energy.py",
+      "intentionally_modified": true
+    },
+    "experiment/seed-selection.json": {
+      "sha256": "91243cc6c517edd03e6eabe1536ccb9de9fcec9cec2587699a1824581e7b1ad9",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/seed-selection.json",
+      "intentionally_modified": true
+    }
+  },
+  "started_at": "2026-09-05T00:41:44.897731+08:00",
+  "command": [
+    "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/run_experiment.py",
+    "--arm",
+    "wavkan_carry_Wmerge",
+    "--seed",
+    "3353",
+    "--output",
+    "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/results/moss_shared_wavkan_j1j2_multiseed_20260904/seed_3353/wavkan_carry_Wmerge",
+    "--initialization",
+    "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/initializations/moss_seed3353.npz"
+  ],
+  "python_version": "3.12.3",
+  "tensorflow_version": "2.17.1",
+  "tf_use_legacy_keras": "1",
+  "source_repo_git_head": "5f5cffa5cb0ede524e72e8620afb6f6924abf109",
+  "raw_result_path": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/results/moss_shared_wavkan_j1j2_multiseed_20260904/seed_3353/wavkan_carry_Wmerge/raw/AFHeisenberg/Square_no_MS/periodic/moss_shared_wavkan_j1j2_j2p5_multiseed_wavkan_carry_Wmerge_seed3353/nh70_scale1.0_rate0.0/N_100/No_Annealing_NoSymmetries/seed_3353",
+  "nvidia_smi_before": [
+    "0, NVIDIA GeForce RTX 4090 D, 49140, 4386, 100, 36",
+    "1, NVIDIA GeForce RTX 4090 D, 49140, 5138, 100, 38"
+  ],
+  "cuda_visible_devices": "1",
+  "physical_gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "logical_gpus": [
+    "/device:GPU:0"
+  ],
+  "gpu_details": {
+    "compute_capability": [
+      8,
+      9
+    ],
+    "device_name": "NVIDIA GeForce RTX 4090 D"
+  },
+  "gpu_probe_device": "/job:localhost/replica:0/task:0/device:GPU:0",
+  "gpu_probe_sum": 1073741824.0,
+  "tensorflow_build_info": {
+    "cpu_compiler": "/usr/lib/llvm-17/bin/clang",
+    "cuda_compute_capabilities": [
+      "sm_60",
+      "sm_70",
+      "sm_80",
+      "sm_89",
+      "compute_90"
+    ],
+    "cuda_version": "12.3",
+    "cudnn_version": "8",
+    "is_cuda_build": true,
+    "is_rocm_build": false,
+    "is_tensorrt_build": true
+  }
+}

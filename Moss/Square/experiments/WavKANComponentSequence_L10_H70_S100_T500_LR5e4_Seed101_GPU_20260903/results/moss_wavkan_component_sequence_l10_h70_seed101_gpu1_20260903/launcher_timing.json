@@ -1,0 +1,101 @@
+{
+  "arms": [
+    "original_moss_h70",
+    "wavkan_candidate_W",
+    "wavkan_update_Wg",
+    "wavkan_carry_Wmerge"
+  ],
+  "execution": "sequential independent processes on the same visible CUDA GPU",
+  "cuda_visible_devices": "1",
+  "chunking_active": false,
+  "retry_or_fallback": false,
+  "started_at": "2026-09-03T06:36:19.505494+08:00",
+  "finished_at": "2026-09-03T08:10:59.530034+08:00",
+  "total_wall_seconds": 5680.024530255236,
+  "runs": [
+    {
+      "arm": "original_moss_h70",
+      "output": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/results/moss_wavkan_component_sequence_l10_h70_seed101_gpu1_20260903/original_moss_h70",
+      "command": [
+        "/path/to/local-home/\u684c\u9762/TKAN/TKAN/Env/MossTF217/bin/python",
+        "-u",
+        "-B",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/run_experiment.py",
+        "--arm",
+        "original_moss_h70",
+        "--output",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/results/moss_wavkan_component_sequence_l10_h70_seed101_gpu1_20260903/original_moss_h70",
+        "--initialization",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/MossResetInitFactorial_L10_S100_T500_LR5e4_Seed101_GPU_20260902/initializations/moss_factorial_seed101.npz"
+      ],
+      "started_at": "2026-09-03T06:36:19.505605+08:00",
+      "finished_at": "2026-09-03T06:37:27.313803+08:00",
+      "process_wall_seconds": 67.80820609256625,
+      "return_code": 0,
+      "completed": true
+    },
+    {
+      "arm": "wavkan_candidate_W",
+      "output": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/results/moss_wavkan_component_sequence_l10_h70_seed101_gpu1_20260903/wavkan_candidate_W",
+      "command": [
+        "/path/to/local-home/\u684c\u9762/TKAN/TKAN/Env/MossTF217/bin/python",
+        "-u",
+        "-B",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/run_experiment.py",
+        "--arm",
+        "wavkan_candidate_W",
+        "--output",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/results/moss_wavkan_component_sequence_l10_h70_seed101_gpu1_20260903/wavkan_candidate_W",
+        "--initialization",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/MossResetInitFactorial_L10_S100_T500_LR5e4_Seed101_GPU_20260902/initializations/moss_factorial_seed101.npz"
+      ],
+      "started_at": "2026-09-03T06:37:27.313922+08:00",
+      "finished_at": "2026-09-03T07:09:59.798612+08:00",
+      "process_wall_seconds": 1952.484699556604,
+      "return_code": 0,
+      "completed": true
+    },
+    {
+      "arm": "wavkan_update_Wg",
+      "output": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/results/moss_wavkan_component_sequence_l10_h70_seed101_gpu1_20260903/wavkan_update_Wg",
+      "command": [
+        "/path/to/local-home/\u684c\u9762/TKAN/TKAN/Env/MossTF217/bin/python",
+        "-u",
+        "-B",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/run_experiment.py",
+        "--arm",
+        "wavkan_update_Wg",
+        "--output",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/results/moss_wavkan_component_sequence_l10_h70_seed101_gpu1_20260903/wavkan_update_Wg",
+        "--initialization",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/MossResetInitFactorial_L10_S100_T500_LR5e4_Seed101_GPU_20260902/initializations/moss_factorial_seed101.npz"
+      ],
+      "started_at": "2026-09-03T07:09:59.798719+08:00",
+      "finished_at": "2026-09-03T07:40:28.442063+08:00",
+      "process_wall_seconds": 1828.6433532293886,
+      "return_code": 0,
+      "completed": true
+    },
+    {
+      "arm": "wavkan_carry_Wmerge",
+      "output": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/results/moss_wavkan_component_sequence_l10_h70_seed101_gpu1_20260903/wavkan_carry_Wmerge",
+      "command": [
+        "/path/to/local-home/\u684c\u9762/TKAN/TKAN/Env/MossTF217/bin/python",
+        "-u",
+        "-B",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/run_experiment.py",
+        "--arm",
+        "wavkan_carry_Wmerge",
+        "--output",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/WavKANComponentSequence_L10_H70_S100_T500_LR5e4_Seed101_GPU_20260903/results/moss_wavkan_component_sequence_l10_h70_seed101_gpu1_20260903/wavkan_carry_Wmerge",
+        "--initialization",
+        "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/MossResetInitFactorial_L10_S100_T500_LR5e4_Seed101_GPU_20260902/initializations/moss_factorial_seed101.npz"
+      ],
+      "started_at": "2026-09-03T07:40:28.442198+08:00",
+      "finished_at": "2026-09-03T08:10:59.530009+08:00",
+      "process_wall_seconds": 1831.0878143850714,
+      "return_code": 0,
+      "completed": true
+    }
+  ]
+}

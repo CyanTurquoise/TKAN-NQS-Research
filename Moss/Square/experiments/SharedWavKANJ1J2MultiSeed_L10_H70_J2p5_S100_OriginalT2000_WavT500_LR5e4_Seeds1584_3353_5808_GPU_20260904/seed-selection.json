@@ -1,0 +1,9 @@
+{
+  "seeds": [1584, 3353, 5808],
+  "selection_method": "Python secrets.SystemRandom sample without replacement from integers 1000 through 9999",
+  "selection_order": "Values were sorted only for execution and reporting order",
+  "excluded_prior_seed": 101,
+  "same_seed_used_for_all_models": true,
+  "selected_on": "2026-09-04",
+  "timezone": "Asia/Shanghai"
+}

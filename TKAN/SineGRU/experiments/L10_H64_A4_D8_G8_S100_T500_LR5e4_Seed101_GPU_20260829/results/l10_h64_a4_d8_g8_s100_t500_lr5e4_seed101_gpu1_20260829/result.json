@@ -1,0 +1,112 @@
+{
+  "experiment": "sinegru_l10_h64_a4_d8_g8_s100_t500_lr5e4_seed101_gpu_20260829",
+  "model": "PeriodicSineGRUNQS",
+  "source_model_modified": false,
+  "lattice_size": 10,
+  "num_spins": 100,
+  "boundary_condition": "periodic",
+  "hamiltonian": "square_nearest_neighbour_af_heisenberg",
+  "j": 1.0,
+  "num_bonds": 200,
+  "hidden_units": 64,
+  "branch_input_dim": 4,
+  "branch_output_dim": 8,
+  "grid_size": 8,
+  "num_branches": 5,
+  "samples_per_step": 100,
+  "steps": 500,
+  "learning_rate": 0.0005,
+  "learning_rate_schedule": "constant",
+  "optimizer": "Adam",
+  "gradient_clip": null,
+  "seed": 101,
+  "parameter_count": 56540,
+  "use_complex": true,
+  "apply_marshall_sign": false,
+  "h_symmetries_u1": false,
+  "l_symmetries_c4v": false,
+  "spin_parity": false,
+  "local_energy_batching": "all_samples_all_bonds",
+  "connected_configurations_per_step": 20000,
+  "probability_clipping": false,
+  "evaluation_performed": false,
+  "energy_row_semantics": "row k is sampled before optimizer update k; the final row is before the final update and the checkpoint is after it",
+  "source_dependencies": {
+    "SineGRU/model.py": "1789289d67a55c3a442cd8a885a95e1543c8359533c9fd746ce5637c973d5c1a",
+    "SineGRU/nqs.py": "989286fd8b83b62492b5f854f52183044fab2dfe842b7ac40853168b12e08967",
+    "experiment/physics.py": "c47e84d5b8fbb3e47ac90aae2fcd60a028327d81c6896031319ddbaf777c0c35",
+    "experiment/train.py": "0b4bca89de76fb929d41887e003189f2615c20817946d002c7ee544ccc603529",
+    "experiment/protocol.py": "f9a7c54b9a678fd42af6e9d61527eae618dcb8d3429dcce33a9194605c56e939",
+    "experiment/run_experiment.py": "fe35e16fa7f61b44fb156376cbfa87cd31ba6611dc3c8fa95b6b29aabce55b83"
+  },
+  "started_at": "2026-08-29T20:47:06.114430+08:00",
+  "command": [
+    "run_experiment.py",
+    "--lattice-size",
+    "10",
+    "--samples",
+    "100",
+    "--steps",
+    "500",
+    "--learning-rate",
+    "0.0005",
+    "--seed",
+    "101",
+    "--print-every",
+    "10",
+    "--output",
+    "results/l10_h64_a4_d8_g8_s100_t500_lr5e4_seed101_gpu1_20260829"
+  ],
+  "python_version": "3.12.3",
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.14.0",
+  "cuda_visible_devices": "1",
+  "visible_physical_gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "visible_logical_gpus": [
+    "/device:GPU:0"
+  ],
+  "gpu_details": {
+    "compute_capability": [
+      8,
+      9
+    ],
+    "device_name": "NVIDIA GeForce RTX 4090 D"
+  },
+  "gpu_probe_device": "/job:localhost/replica:0/task:0/device:GPU:0",
+  "gpu_probe_sum": 134217728.0,
+  "print_every": 10,
+  "training_rows": 500,
+  "preflight_sample_shape": [
+    2,
+    100
+  ],
+  "preflight_log_probability_shape": [
+    2
+  ],
+  "preflight_log_amplitude_shape": [
+    2
+  ],
+  "first_energy_per_site": 0.01578074336051941,
+  "final_energy_per_site": -0.5000183486938476,
+  "best_energy_per_site": -0.5166176605224609,
+  "best_energy_step": 401,
+  "last_10_mean_energy_per_site": -0.49972172927856445,
+  "last_20_mean_energy_per_site": -0.49968139266967776,
+  "last_50_mean_energy_per_site": -0.4994587516784668,
+  "final_minus_first_energy_per_site": -0.515799092054367,
+  "training_seconds": 157.9671390336007,
+  "training_wall_seconds": 158.54993087984622,
+  "setup_seconds": 2.4084851173684,
+  "first_step_seconds": 82.50437624100596,
+  "post_trace_mean_step_seconds": 0.15122798154828604,
+  "post_trace_median_step_seconds": 0.15068839211016893,
+  "post_trace_steps_per_second": 6.612532877592543,
+  "wall_seconds": 161.01297994609922,
+  "finished_at": "2026-08-29T20:49:47.127421+08:00",
+  "checkpoint": "results/l10_h64_a4_d8_g8_s100_t500_lr5e4_seed101_gpu1_20260829/checkpoint/model",
+  "trainable_variable_devices": [
+    "/job:localhost/replica:0/task:0/device:GPU:0"
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "contrasts": [
+    {
+      "contrast": "S0_to_S1_heads",
+      "metric": "total_energy_per_site_mean",
+      "from_arm": "moss_package",
+      "to_arm": "independent_heads",
+      "changed_tensor_group": "amplitude and phase head kernels",
+      "from_value": -0.6527135968208313,
+      "to_value": -0.49006029963493347,
+      "delta_to_minus_from": 0.16265329718589783,
+      "sequence_order_conditional": true
+    },
+    {
+      "contrast": "S1_to_S2_Wmerge",
+      "metric": "total_energy_per_site_mean",
+      "from_arm": "independent_heads",
+      "to_arm": "independent_heads_merge",
+      "changed_tensor_group": "Wmerge",
+      "from_value": -0.49006029963493347,
+      "to_value": -0.6536967754364014,
+      "delta_to_minus_from": -0.1636364758014679,
+      "sequence_order_conditional": true
+    },
+    {
+      "contrast": "S2_to_S3_candidate",
+      "metric": "total_energy_per_site_mean",
+      "from_arm": "independent_heads_merge",
+      "to_arm": "fully_independent_package",
+      "changed_tensor_group": "candidate kernel and bias",
+      "from_value": -0.6536967754364014,
+      "to_value": -0.4915449321269989,
+      "delta_to_minus_from": 0.16215184330940247,
+      "sequence_order_conditional": true
+    },
+    {
+      "contrast": "S0_to_S1_heads",
+      "metric": "last_10_mean_energy_per_site",
+      "from_arm": "moss_package",
+      "to_arm": "independent_heads",
+      "changed_tensor_group": "amplitude and phase head kernels",
+      "from_value": -0.6533972778320312,
+      "to_value": -0.4901749038696289,
+      "delta_to_minus_from": 0.16322237396240225,
+      "sequence_order_conditional": true
+    },
+    {
+      "contrast": "S1_to_S2_Wmerge",
+      "metric": "last_10_mean_energy_per_site",
+      "from_arm": "independent_heads",
+      "to_arm": "independent_heads_merge",
+      "changed_tensor_group": "Wmerge",
+      "from_value": -0.4901749038696289,
+      "to_value": -0.6527190704345703,
+      "delta_to_minus_from": -0.16254416656494142,
+      "sequence_order_conditional": true
+    },
+    {
+      "contrast": "S2_to_S3_candidate",
+      "metric": "last_10_mean_energy_per_site",
+      "from_arm": "independent_heads_merge",
+      "to_arm": "fully_independent_package",
+      "changed_tensor_group": "candidate kernel and bias",
+      "from_value": -0.6527190704345703,
+      "to_value": -0.4913990440368652,
+      "delta_to_minus_from": 0.16132002639770515,
+      "sequence_order_conditional": true
+    },
+    {
+      "contrast": "S0_to_S1_heads",
+      "metric": "off_diagonal_energy_per_site_mean",
+      "from_arm": "moss_package",
+      "to_arm": "independent_heads",
+      "changed_tensor_group": "amplitude and phase head kernels",
+      "from_value": -0.5044186782836914,
+      "to_value": -0.0027552667260169984,
+      "delta_to_minus_from": 0.5016634115576744,
+      "sequence_order_conditional": true
+    },
+    {
+      "contrast": "S1_to_S2_Wmerge",
+      "metric": "off_diagonal_energy_per_site_mean",
+      "from_arm": "independent_heads",
+      "to_arm": "independent_heads_merge",
+      "changed_tensor_group": "Wmerge",
+      "from_value": -0.0027552667260169984,
+      "to_value": -0.5029967117309571,
+      "delta_to_minus_from": -0.50024144500494,
+      "sequence_order_conditional": true
+    },
+    {
+      "contrast": "S2_to_S3_candidate",
+      "metric": "off_diagonal_energy_per_site_mean",
+      "from_arm": "independent_heads_merge",
+      "to_arm": "fully_independent_package",
+      "changed_tensor_group": "candidate kernel and bias",
+      "from_value": -0.5029967117309571,
+      "to_value": -0.004539938569068909,
+      "delta_to_minus_from": 0.49845677316188813,
+      "sequence_order_conditional": true
+    },
+    {
+      "contrast": "S0_to_S1_heads",
+      "metric": "exact_neel_fraction",
+      "from_arm": "moss_package",
+      "to_arm": "independent_heads",
+      "changed_tensor_group": "amplitude and phase head kernels",
+      "from_value": 0.0,
+      "to_value": 0.571,
+      "delta_to_minus_from": 0.571,
+      "sequence_order_conditional": true
+    },
+    {
+      "contrast": "S1_to_S2_Wmerge",
+      "metric": "exact_neel_fraction",
+      "from_arm": "independent_heads",
+      "to_arm": "independent_heads_merge",
+      "changed_tensor_group": "Wmerge",
+      "from_value": 0.571,
+      "to_value": 0.0,
+      "delta_to_minus_from": -0.571,
+      "sequence_order_conditional": true
+    },
+    {
+      "contrast": "S2_to_S3_candidate",
+      "metric": "exact_neel_fraction",
+      "from_arm": "independent_heads_merge",
+      "to_arm": "fully_independent_package",
+      "changed_tensor_group": "candidate kernel and bias",
+      "from_value": 0.0,
+      "to_value": 0.569,
+      "delta_to_minus_from": 0.569,
+      "sequence_order_conditional": true
+    },
+    {
+      "contrast": "S0_to_S1_heads",
+      "metric": "unique_fraction",
+      "from_arm": "moss_package",
+      "to_arm": "independent_heads",
+      "changed_tensor_group": "amplitude and phase head kernels",
+      "from_value": 1.0,
+      "to_value": 0.0625,
+      "delta_to_minus_from": -0.9375,
+      "sequence_order_conditional": true
+    },
+    {
+      "contrast": "S1_to_S2_Wmerge",
+      "metric": "unique_fraction",
+      "from_arm": "independent_heads",
+      "to_arm": "independent_heads_merge",
+      "changed_tensor_group": "Wmerge",
+      "from_value": 0.0625,
+      "to_value": 1.0,
+      "delta_to_minus_from": 0.9375,
+      "sequence_order_conditional": true
+    },
+    {
+      "contrast": "S2_to_S3_candidate",
+      "metric": "unique_fraction",
+      "from_arm": "independent_heads_merge",
+      "to_arm": "fully_independent_package",
+      "changed_tensor_group": "candidate kernel and bias",
+      "from_value": 1.0,
+      "to_value": 0.0905,
+      "delta_to_minus_from": -0.9095,
+      "sequence_order_conditional": true
+    },
+    {
+      "contrast": "S0_to_S1_heads",
+      "metric": "collision_effective_support_fraction",
+      "from_arm": "moss_package",
+      "to_arm": "independent_heads",
+      "changed_tensor_group": "amplitude and phase head kernels",
+      "from_value": 0.9999999999999998,
+      "to_value": 0.00234000234000234,
+      "delta_to_minus_from": -0.9976599976599975,
+      "sequence_order_conditional": true
+    },
+    {
+      "contrast": "S1_to_S2_Wmerge",
+      "metric": "collision_effective_support_fraction",
+      "from_arm": "independent_heads",
+      "to_arm": "independent_heads_merge",
+      "changed_tensor_group": "Wmerge",
+      "from_value": 0.00234000234000234,
+      "to_value": 0.9999999999999998,
+      "delta_to_minus_from": 0.9976599976599975,
+      "sequence_order_conditional": true
+    },
+    {
+      "contrast": "S2_to_S3_candidate",
+      "metric": "collision_effective_support_fraction",
+      "from_arm": "independent_heads_merge",
+      "to_arm": "fully_independent_package",
+      "changed_tensor_group": "candidate kernel and bias",
+      "from_value": 0.9999999999999998,
+      "to_value": 0.002902210032940085,
+      "delta_to_minus_from": -0.9970977899670597,
+      "sequence_order_conditional": true
+    }
+  ]
+}

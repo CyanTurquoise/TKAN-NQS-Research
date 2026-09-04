@@ -1,0 +1,46 @@
+{
+  "contrasts": [
+    {
+      "comparison": "wavkan_candidate_W_minus_original_moss_h70",
+      "variant_arm": "wavkan_candidate_W",
+      "reference_arm": "original_moss_h70",
+      "comparison_scope": "same H70 protocol; exactly one affine map is replaced by WavKAN",
+      "parameter_difference": 40320,
+      "parameter_ratio": 1.6681691634628133,
+      "final_energy_per_site_difference": -0.006138992309570268,
+      "last_10_mean_energy_per_site_difference": -0.005072708129882808,
+      "last_50_mean_energy_per_site_difference": -0.004848550415039177,
+      "recorded_training_seconds_difference": 1862.2307612895966,
+      "recorded_training_time_ratio": 29.97938163416319,
+      "post_trace_step_time_ratio": 50.85892858148165
+    },
+    {
+      "comparison": "wavkan_update_Wg_minus_original_moss_h70",
+      "variant_arm": "wavkan_update_Wg",
+      "reference_arm": "original_moss_h70",
+      "comparison_scope": "same H70 protocol; exactly one affine map is replaced by WavKAN",
+      "parameter_difference": 40320,
+      "parameter_ratio": 1.6681691634628133,
+      "final_energy_per_site_difference": -0.0014939117431640447,
+      "last_10_mean_energy_per_site_difference": -0.002713615417480386,
+      "last_50_mean_energy_per_site_difference": -0.002928373718261823,
+      "recorded_training_seconds_difference": 1758.3774237632751,
+      "recorded_training_time_ratio": 28.363252438621025,
+      "post_trace_step_time_ratio": 48.23508200376355
+    },
+    {
+      "comparison": "wavkan_carry_Wmerge_minus_original_moss_h70",
+      "variant_arm": "wavkan_carry_Wmerge",
+      "reference_arm": "original_moss_h70",
+      "comparison_scope": "same H70 protocol; exactly one affine map is replaced by WavKAN",
+      "parameter_difference": 39200,
+      "parameter_ratio": 1.6496089089221795,
+      "final_energy_per_site_difference": -0.004826049804687482,
+      "last_10_mean_energy_per_site_difference": -0.003737937927246082,
+      "last_50_mean_energy_per_site_difference": -0.0018520736694337403,
+      "recorded_training_seconds_difference": 1760.8117728233337,
+      "recorded_training_time_ratio": 28.401134924459328,
+      "post_trace_step_time_ratio": 48.30317621347954
+    }
+  ]
+}

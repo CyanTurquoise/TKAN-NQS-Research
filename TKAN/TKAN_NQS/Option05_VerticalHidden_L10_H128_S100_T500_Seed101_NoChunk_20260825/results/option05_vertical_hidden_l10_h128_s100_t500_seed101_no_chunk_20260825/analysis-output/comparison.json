@@ -1,0 +1,9 @@
+{
+  "primary_metric": "last_10_mean_energy_per_site",
+  "variant_minus_parent": -0.00863372421264652,
+  "variant_minus_moss": 0.07023844528198231,
+  "beat_parent": true,
+  "stage1_gate_beat_moss": false,
+  "seed_count_per_model": 1,
+  "inferential_statistics": false
+}

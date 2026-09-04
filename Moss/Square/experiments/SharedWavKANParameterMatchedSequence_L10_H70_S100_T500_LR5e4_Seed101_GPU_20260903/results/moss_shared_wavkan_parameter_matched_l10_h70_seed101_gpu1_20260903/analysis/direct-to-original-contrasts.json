@@ -1,0 +1,46 @@
+{
+  "contrasts": [
+    {
+      "comparison": "wavkan_candidate_W_minus_original_moss_h70",
+      "variant_arm": "wavkan_candidate_W",
+      "reference_arm": "original_moss_h70",
+      "comparison_scope": "same H70 protocol; one map replaced by per-output shared-scale/translation WavKAN; 140-parameter difference from original",
+      "parameter_difference": 140,
+      "parameter_ratio": 1.0023200318175791,
+      "final_energy_per_site_difference": -0.005565872192382804,
+      "last_10_mean_energy_per_site_difference": -0.005403465270996111,
+      "last_50_mean_energy_per_site_difference": -0.0026074417114256843,
+      "recorded_training_seconds_difference": 1713.7524797916412,
+      "recorded_training_time_ratio": 40.77313639061608,
+      "post_trace_step_time_ratio": 65.98507732344882
+    },
+    {
+      "comparison": "wavkan_update_Wg_minus_original_moss_h70",
+      "variant_arm": "wavkan_update_Wg",
+      "reference_arm": "original_moss_h70",
+      "comparison_scope": "same H70 protocol; one map replaced by per-output shared-scale/translation WavKAN; 140-parameter difference from original",
+      "parameter_difference": 140,
+      "parameter_ratio": 1.0023200318175791,
+      "final_energy_per_site_difference": -0.0020855712890625044,
+      "last_10_mean_energy_per_site_difference": -0.0037277908325197284,
+      "last_50_mean_energy_per_site_difference": -0.0013372497558592489,
+      "recorded_training_seconds_difference": 1712.0458071231842,
+      "recorded_training_time_ratio": 40.733527564010664,
+      "post_trace_step_time_ratio": 65.91971271888464
+    },
+    {
+      "comparison": "wavkan_carry_Wmerge_minus_original_moss_h70",
+      "variant_arm": "wavkan_carry_Wmerge",
+      "reference_arm": "original_moss_h70",
+      "comparison_scope": "same H70 protocol; one map replaced by per-output shared-scale/translation WavKAN; 140-parameter difference from original",
+      "parameter_difference": 140,
+      "parameter_ratio": 1.0023200318175791,
+      "final_energy_per_site_difference": 0.0037731170654297097,
+      "last_10_mean_energy_per_site_difference": 0.0031759033203124787,
+      "last_50_mean_energy_per_site_difference": 0.006405204772949369,
+      "recorded_training_seconds_difference": 1672.2862470149994,
+      "recorded_training_time_ratio": 39.81077913583275,
+      "post_trace_step_time_ratio": 64.39905120691425
+    }
+  ]
+}

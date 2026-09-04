@@ -1,0 +1,116 @@
+{
+  "experiment": "sinegru_offdiagonal_only_l10_h64_seed101_20260903",
+  "model": "PeriodicSineGRUNQS",
+  "source_model_modified": false,
+  "intervention": "remove diagonal energy from training objective only",
+  "training_hamiltonian": "square_nearest_neighbour_xy_exchange_offdiagonal_only",
+  "evaluation_hamiltonian": "square_nearest_neighbour_af_heisenberg_full",
+  "training_diagonal_weight": 0.0,
+  "training_off_diagonal_weight": 1.0,
+  "lattice_size": 10,
+  "num_spins": 100,
+  "boundary_condition": "periodic",
+  "j": 1.0,
+  "num_bonds": 200,
+  "hidden_units": 64,
+  "branch_input_dim": 4,
+  "branch_output_dim": 8,
+  "grid_size": 8,
+  "num_branches": 5,
+  "samples_per_step": 100,
+  "steps": 500,
+  "learning_rate": 0.0005,
+  "learning_rate_schedule": "constant",
+  "optimizer": "Adam",
+  "gradient_clip": null,
+  "probability_clipping": false,
+  "seed_count": 1,
+  "seed": 101,
+  "use_complex": true,
+  "apply_marshall_sign": false,
+  "h_symmetries_u1": false,
+  "l_symmetries_c4v": false,
+  "spin_parity": false,
+  "local_energy_batching": "single full 100-sample by 200-bond call",
+  "connected_configurations_per_step": 20000,
+  "energy_row_semantics": "row k is sampled before optimizer update k; off-diagonal energy is the training objective while diagonal and full energies are stop-gradient diagnostics on the same samples",
+  "independent_post_checkpoint_evaluation": true,
+  "evaluation_seed": 1901,
+  "evaluation_samples": 2000,
+  "evaluation_batching": "single full 2000-sample by 200-bond call",
+  "comparison_unit": "one independently trained seed",
+  "source_dependencies": {
+    "SineGRU/model.py": "1789289d67a55c3a442cd8a885a95e1543c8359533c9fd746ce5637c973d5c1a",
+    "SineGRU/nqs.py": "989286fd8b83b62492b5f854f52183044fab2dfe842b7ac40853168b12e08967",
+    "experiment/physics.py": "07cb6cf4fa5ecfd9f8e3a38aa74d86456c096350eef9057534fe8a08b8d88017",
+    "experiment/train.py": "bd4e2ebbe747f2ce8298c63059dbd41e32654528a9e37571891c7cc1dcc1ef8a",
+    "experiment/protocol.py": "e201406fc3be2595c532e06f4844fb6b20c6c3edaf1b376cc9917f6752861a56",
+    "experiment/run_experiment.py": "215ed11a246532a28925d4c66fdc1fad5bdda65593dbabe58e5681be5ed3c34f",
+    "experiment/evaluate_checkpoint.py": "ebadd39c8fbb1a0ab45418df17854b86c3690fd68f512ab61c064237bfabfdf7",
+    "experiment/analyze_results.py": "5d3fd31a7b1da4c6960044845418f0ff4c36095c59d6ea3ec4c76a1d72c14ce8"
+  },
+  "post_run_source_refresh": "training sources are unchanged; evaluator bookkeeping and analyzer plot indexing were corrected after numerical evaluation",
+  "started_at": "2026-09-03T06:51:25.461039+08:00",
+  "command": [
+    "run_experiment.py",
+    "--output",
+    "results/offdiagonal_only_l10_h64_a4_d8_g8_s100_t500_lr5e4_seed101_gpu1_20260903"
+  ],
+  "python_version": "3.12.3",
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.14.0",
+  "print_every": 10,
+  "cuda_visible_devices": "1",
+  "visible_physical_gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "visible_logical_gpus": [
+    "/device:GPU:0"
+  ],
+  "gpu_details": {
+    "compute_capability": [
+      8,
+      9
+    ],
+    "device_name": "NVIDIA GeForce RTX 4090 D"
+  },
+  "gpu_probe_device": "/job:localhost/replica:0/task:0/device:GPU:0",
+  "gpu_probe_sum": 134217728.0,
+  "parameter_count": 56540,
+  "training_rows": 500,
+  "preflight_sample_shape": [
+    2,
+    100
+  ],
+  "preflight_log_probability_shape": [
+    2
+  ],
+  "preflight_log_amplitude_shape": [
+    2
+  ],
+  "first_training_offdiagonal_energy_per_site": 0.05148073673248291,
+  "final_training_offdiagonal_energy_per_site": -0.03410960912704468,
+  "best_training_offdiagonal_energy_per_site": -0.03410960912704468,
+  "best_training_offdiagonal_step": 500,
+  "last_10_training_offdiagonal_energy_per_site": -0.02714838457107544,
+  "last_50_training_offdiagonal_energy_per_site": -0.023598517155647272,
+  "first_sampled_full_energy_per_site": 0.01578074336051941,
+  "final_sampled_full_energy_per_site": -0.1322096061706543,
+  "last_10_sampled_full_energy_per_site": -0.11961838436126711,
+  "last_50_sampled_full_energy_per_site": -0.10617451629638673,
+  "last_10_sampled_diagonal_energy_per_site": -0.09247000122070312,
+  "last_50_sampled_diagonal_energy_per_site": -0.08257600011825561,
+  "recorded_step_seconds": 232.7585769528523,
+  "first_step_seconds": 86.38236277271062,
+  "post_trace_mean_step_seconds": 0.2933391065734302,
+  "post_trace_median_step_seconds": 0.29283126164227724,
+  "checkpoint": "results/offdiagonal_only_l10_h64_a4_d8_g8_s100_t500_lr5e4_seed101_gpu1_20260903/checkpoint/model",
+  "evaluation_pending": false,
+  "evaluation_summary": "results/offdiagonal_only_l10_h64_a4_d8_g8_s100_t500_lr5e4_seed101_gpu1_20260903/evaluation/summary.json",
+  "evaluation_seconds": 5.912960397079587,
+  "trainable_variable_devices": [
+    "/job:localhost/replica:0/task:0/device:GPU:0"
+  ],
+  "wall_seconds": 238.03742428682745,
+  "finished_at": "2026-09-03T06:55:23.498464+08:00"
+}

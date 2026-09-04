@@ -1,0 +1,151 @@
+{
+  "comparison_identity": {
+    "option_05": "H128 shallow Sine K5 A4 D8 G8, 57,828 parameters",
+    "moss": "H70 MDPeriodic, 60,344 parameters",
+    "interpretation_of_user_h60": "approximately 60k-parameter Moss model; hidden width is H70",
+    "matched_fields": {
+      "lattice_size": [
+        10,
+        10
+      ],
+      "samples_per_step": [
+        100,
+        100
+      ],
+      "steps": [
+        200,
+        200
+      ],
+      "learning_rate": [
+        0.0005,
+        0.0005
+      ],
+      "seed": [
+        101,
+        101
+      ],
+      "boundary_condition": [
+        "periodic",
+        "periodic"
+      ]
+    },
+    "one_seed_only": true
+  },
+  "option_05": {
+    "parameter_count": 57828,
+    "first_energy_per_site": 0.49147281646728513,
+    "final_energy_per_site": -0.5818207550048828,
+    "best_energy_per_site": -0.5818207550048828,
+    "best_energy_step": 200,
+    "last_10_mean_energy_per_site": -0.5644728965759278,
+    "training_seconds": 2964.306961297989,
+    "post_trace_median_step_seconds": 14.186244249343872,
+    "first_threshold_steps": {
+      "0.0": 12,
+      "-0.05": 37,
+      "-0.1": 54,
+      "-0.2": 71,
+      "-0.3": 80,
+      "-0.4": 88,
+      "-0.5": 97,
+      "-0.55": 107,
+      "-0.57": 192
+    },
+    "segments": {
+      "1-20": {
+        "mean": 0.15155671965330839,
+        "delta": -0.4829850220680237,
+        "slope_per_step": -0.025420264319369668,
+        "mean_local_energy_sd_per_site": 0.048534531399607665,
+        "mean_log_probability": -66.66581726074219
+      },
+      "21-60": {
+        "mean": -0.06566900012642145,
+        "delta": -0.13466850250959397,
+        "slope_per_step": -0.0034530385258870248,
+        "mean_local_energy_sd_per_site": 0.05839715659618379,
+        "mean_log_probability": -66.3973762512207
+      },
+      "61-110": {
+        "mean": -0.36194588546752926,
+        "delta": -0.4229816532135009,
+        "slope_per_step": -0.008632278637010223,
+        "mean_local_energy_sd_per_site": 0.07324506912231446,
+        "mean_log_probability": -47.53708763122559
+      },
+      "111-200": {
+        "mean": -0.5546250004238553,
+        "delta": -0.02876232147216795,
+        "slope_per_step": -0.0003231721513726736,
+        "mean_local_energy_sd_per_site": 0.054806723541683616,
+        "mean_log_probability": -36.052528127034506
+      }
+    },
+    "mean_local_energy_sd_per_site_last_20": 0.05312500715255737,
+    "mean_log_probability_last_20": -38.0068395614624,
+    "result_training_seconds": 2964.306961297989
+  },
+  "moss_h70": {
+    "parameter_count": 60344,
+    "first_energy_per_site": 0.476469841003418,
+    "final_energy_per_site": -0.5782047271728515,
+    "best_energy_per_site": -0.579571533203125,
+    "best_energy_step": 198,
+    "last_10_mean_energy_per_site": -0.5743415260314941,
+    "training_seconds": 28.85805583000183,
+    "post_trace_median_step_seconds": 0.05546736717224121,
+    "first_threshold_steps": {
+      "0.0": 24,
+      "-0.05": 36,
+      "-0.1": 58,
+      "-0.2": 79,
+      "-0.3": 96,
+      "-0.4": 112,
+      "-0.5": 143,
+      "-0.55": 167,
+      "-0.57": 187
+    },
+    "segments": {
+      "1-20": {
+        "mean": 0.2168741202354431,
+        "delta": -0.4275266790390015,
+        "slope_per_step": -0.022501404159947447,
+        "mean_local_energy_sd_per_site": 0.03545484501123428,
+        "mean_log_probability": -69.09715766906739
+      },
+      "21-60": {
+        "mean": -0.04838124264031649,
+        "delta": -0.12969786167144776,
+        "slope_per_step": -0.0033255861967037884,
+        "mean_local_energy_sd_per_site": 0.05420748710632324,
+        "mean_log_probability": -68.05229320526124
+      },
+      "61-110": {
+        "mean": -0.24716391086578368,
+        "delta": -0.277966537475586,
+        "slope_per_step": -0.005672786479093591,
+        "mean_local_energy_sd_per_site": 0.06158241415023804,
+        "mean_log_probability": -66.07461982727051
+      },
+      "111-200": {
+        "mean": -0.5134823159111872,
+        "delta": -0.18193950653076169,
+        "slope_per_step": -0.002044264118323165,
+        "mean_local_energy_sd_per_site": 0.04390338171852959,
+        "mean_log_probability": -65.30615556504992
+      }
+    },
+    "mean_local_energy_sd_per_site_last_20": 0.035489140987396244,
+    "mean_log_probability_last_20": -64.02843399047852,
+    "result_training_seconds": 28.85805583000183
+  },
+  "comparison": {
+    "curve_correlation": 0.9738413067511213,
+    "curve_rmse": 0.08259211193521136,
+    "final_option05_minus_moss": -0.003616027832031299,
+    "last10_option05_minus_moss": 0.009868629455566325,
+    "parameter_option05_minus_moss": -2516,
+    "runtime_ratio_option05_over_moss": 102.72025872984115,
+    "fixed_sample_hamiltonian_max_abs_delta": 9.536744300930877e-07
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "run_root": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/results/moss_shared_wavkan_j1j2_multiseed_20260904",
+  "seeds": [
+    1584,
+    3353,
+    5808
+  ],
+  "arms": [
+    "original_moss_h70",
+    "wavkan_candidate_W",
+    "wavkan_update_Wg",
+    "wavkan_carry_Wmerge"
+  ],
+  "run_count": 12,
+  "original_steps": 2000,
+  "wavkan_steps": 500,
+  "matched_step": 500,
+  "total_training_rows": 10500,
+  "expected_total_training_rows": 10500,
+  "source_hashes_verified": true,
+  "retained_initialization_pairing_verified": true,
+  "candidate_update_wavelet_pairing_verified": true,
+  "seed_specific_snapshots_verified": true,
+  "seed_specific_wavelet_initializations_verified": true,
+  "chunking_active": false,
+  "independent_post_checkpoint_evaluation": false,
+  "inferential_statistics_performed": false,
+  "analyzer_sha256": "68aae4260b918a4ed43e5877a925618545747309ef7210d3d7315071786cf4a5"
+}

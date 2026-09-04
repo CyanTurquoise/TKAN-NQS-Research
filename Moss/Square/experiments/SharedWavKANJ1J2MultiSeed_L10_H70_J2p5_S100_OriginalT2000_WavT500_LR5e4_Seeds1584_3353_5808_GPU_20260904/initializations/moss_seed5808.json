@@ -1,0 +1,56 @@
+{
+  "seed": 5808,
+  "snapshot": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/initializations/moss_seed5808.npz",
+  "snapshot_sha256": "e6d84b47acb65fbb69b15239bedaa18215fae6d419c640c46b72e0222c591d14",
+  "original_rnn": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/arms/original_moss/source/RNN.py",
+  "original_rnn_sha256": "e0c9d9948808dca5db7265d387ec1836a01c937ff1bbad76f38fc9bdf51ae65f",
+  "generator": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/SharedWavKANJ1J2MultiSeed_L10_H70_J2p5_S100_OriginalT2000_WavT500_LR5e4_Seeds1584_3353_5808_GPU_20260904/prepare_initializations.py",
+  "parameter_count": 60344,
+  "candidate_update_kernel_exact_equal": true,
+  "candidate_update_bias_exact_equal": true,
+  "tensor_shapes": {
+    "cell_W": [
+      288,
+      70
+    ],
+    "cell_b": [
+      70
+    ],
+    "cell_Wg": [
+      288,
+      70
+    ],
+    "cell_bg": [
+      70
+    ],
+    "cell_Wmerge": [
+      280,
+      70
+    ],
+    "amplitude_kernel": [
+      70,
+      2
+    ],
+    "amplitude_bias": [
+      2
+    ],
+    "phase_kernel": [
+      70,
+      2
+    ],
+    "phase_bias": [
+      2
+    ]
+  },
+  "tensor_sha256": {
+    "cell_W": "19132741c69b3d7f2817454975c5dd97625ab9e3cfbb09e1e72a5215d03ef44c",
+    "cell_b": "89c0b1d892711874b68da4616b78abe18c93d45137424f77b525119a3daf7a82",
+    "cell_Wg": "19132741c69b3d7f2817454975c5dd97625ab9e3cfbb09e1e72a5215d03ef44c",
+    "cell_bg": "89c0b1d892711874b68da4616b78abe18c93d45137424f77b525119a3daf7a82",
+    "cell_Wmerge": "d4d9beb0617eb6dd600c01605ff72fbce989738c16aea11805e3a8e19ae073b7",
+    "amplitude_kernel": "566299283e271ba2203d0623f114d81bab78d9fa3c0dbb97b0d3c68995e4e971",
+    "amplitude_bias": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+    "phase_kernel": "7b01d7721d13effa0ccca10014d19e43b81f1fc648fa93e4ee3fe883c07be8b0",
+    "phase_bias": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+  }
+}

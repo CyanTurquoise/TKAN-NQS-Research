@@ -1,0 +1,319 @@
+{
+  "experiment": "moss_reset_initialization_factorial_l10_seed101_gpu_20260902",
+  "arm": "reset_off_independent",
+  "arm_order": [
+    "reset_off_tied",
+    "reset_off_independent",
+    "reset_on_tied",
+    "reset_on_independent"
+  ],
+  "reset_alpha": 0.0,
+  "initialization_mode": "independent",
+  "factorial_role": "initialization-only intervention",
+  "cell": "MDFactorialDirectGRU",
+  "hidden_units": 70,
+  "parameter_formula": "16*H^2+31*H+4",
+  "allocated_parameter_count": 80574,
+  "active_forward_parameter_count": 60344,
+  "nontrainable_parameter_count": 0,
+  "source_model_modified": true,
+  "isolated_factors": [
+    "fixed reset alpha in {0,1}",
+    "candidate-update initialization in {Moss-tied,independent}"
+  ],
+  "reset_equation": "r_eff = 1 + alpha * (sigmoid(C Wr + br) - 1)",
+  "preserved_interface": "four_spin_inputs_and_four_hidden_states",
+  "lattice_size_x": 10,
+  "lattice_size_y": 10,
+  "num_spins": 100,
+  "boundary_condition": "periodic",
+  "hamiltonian": "nearest-neighbour square AF Heisenberg",
+  "coupling_j": 1.0,
+  "num_bonds": 200,
+  "samples_per_step": 100,
+  "steps": 500,
+  "learning_rate": 0.0005,
+  "learning_rate_schedule": "constant",
+  "optimizer": "Adam",
+  "gradient_clip": [
+    -10.0,
+    10.0
+  ],
+  "seed_count": 1,
+  "seed": 101,
+  "use_complex": true,
+  "apply_marshall_sign": false,
+  "h_symmetries_u1": false,
+  "l_symmetries_c4v": false,
+  "spin_parity": false,
+  "annealing": false,
+  "temperature": 0.0,
+  "probability_clip": [
+    1e-10,
+    1.0
+  ],
+  "local_energy_batching": "all 100 samples by all 200 bonds",
+  "connected_configurations_per_step": 20000,
+  "energy_row_semantics": "row k is the local-energy sample used by optimizer update k; the final checkpoint is after update 500",
+  "independent_post_checkpoint_evaluation": true,
+  "evaluation_samples": 2000,
+  "evaluation_chunk_size": 100,
+  "initialization_metadata": {
+    "seed": 101,
+    "tensorflow_version": "2.17.1",
+    "python_version": "3.12.3",
+    "tf_use_legacy_keras": "1",
+    "original_rnn_source": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/RNN.py",
+    "original_rnn_sha256": "e0c9d9948808dca5db7265d387ec1836a01c937ff1bbad76f38fc9bdf51ae65f",
+    "snapshot": "initializations/moss_factorial_seed101.npz",
+    "snapshot_sha256": "3d53e05e1478bda8d275513252fa5069131dcb2a3377f5a1b8a84b220dcf9da6",
+    "candidate_update_kernel_exact_equal": true,
+    "candidate_update_bias_exact_equal": true,
+    "candidate_update_kernel_correlation": 0.9999999999999998,
+    "candidate_independent_update_correlation": -0.001291751483988438,
+    "tensor_metadata": {
+      "cell_W": {
+        "shape": [
+          288,
+          70
+        ],
+        "dtype": "float32",
+        "sha256": "08e9df21f902f88dd6c290ff56c5639848f5118b793f5e706c6bfee595d3bd68"
+      },
+      "cell_b": {
+        "shape": [
+          70
+        ],
+        "dtype": "float32",
+        "sha256": "486de880064274ccefe541c5f586c421a150be3c1426f83679377c5aa28c869a"
+      },
+      "cell_Wg": {
+        "shape": [
+          288,
+          70
+        ],
+        "dtype": "float32",
+        "sha256": "08e9df21f902f88dd6c290ff56c5639848f5118b793f5e706c6bfee595d3bd68"
+      },
+      "cell_bg": {
+        "shape": [
+          70
+        ],
+        "dtype": "float32",
+        "sha256": "486de880064274ccefe541c5f586c421a150be3c1426f83679377c5aa28c869a"
+      },
+      "cell_Wmerge": {
+        "shape": [
+          280,
+          70
+        ],
+        "dtype": "float32",
+        "sha256": "c5d4f363e58c0fed8fc06771b39e901b7a286a0197878f8fad00e04236ead50e"
+      },
+      "amplitude_kernel": {
+        "shape": [
+          70,
+          2
+        ],
+        "dtype": "float32",
+        "sha256": "f3a736416e853478042e892218f4d1ea971068e2ac23b5d9dd6ff15bdebc47b0"
+      },
+      "amplitude_bias": {
+        "shape": [
+          2
+        ],
+        "dtype": "float32",
+        "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+      },
+      "phase_kernel": {
+        "shape": [
+          70,
+          2
+        ],
+        "dtype": "float32",
+        "sha256": "41063a045b7b8867abccb6dfd4f57e473280915a12fe990ef1e12635058a3dbf"
+      },
+      "phase_bias": {
+        "shape": [
+          2
+        ],
+        "dtype": "float32",
+        "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+      },
+      "independent_update_kernel": {
+        "shape": [
+          288,
+          70
+        ],
+        "dtype": "float32",
+        "sha256": "6b01d8833e526dc929613b2ea43b50d803e73557f0881f937a2bcd0db471b207"
+      },
+      "independent_update_bias": {
+        "shape": [
+          70
+        ],
+        "dtype": "float32",
+        "sha256": "5bed5c417203c4581a614d3f59842aebfbf407cf7697e7920b2f7c4de0986963"
+      },
+      "reset_kernel": {
+        "shape": [
+          288,
+          70
+        ],
+        "dtype": "float32",
+        "sha256": "08aae20393272102152261e16f457f653d4ff2c2525eba8352891924c036152d"
+      },
+      "reset_bias": {
+        "shape": [
+          70
+        ],
+        "dtype": "float32",
+        "sha256": "04c6b80f2b6ebe39abbc89e2915065f7942c9cf0e9dd7e6e66a1f60c6d86c018"
+      }
+    },
+    "reference_configurations": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ]
+    ],
+    "reference_log_probability": [
+      -2.6035969257354736,
+      -2.8407044410705566
+    ],
+    "reference_log_psi_real": [
+      -1.3017984628677368,
+      -1.4203522205352783
+    ],
+    "reference_log_psi_imag": [
+      -0.6684674024581909,
+      -0.4581119120121002
+    ]
+  },
+  "source_dependencies": {
+    "RNN.py": {
+      "sha256": "6e6a1c9d1aa4e213dabab7a1bb98df3e6db51e8a69c32473179e2be9e88cb16a",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/RNN.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/MossResetInitFactorial_L10_S100_T500_LR5e4_Seed101_GPU_20260902/source/RNN.py",
+      "byte_identical": false,
+      "intentionally_modified": true
+    },
+    "train.py": {
+      "sha256": "1e07d96cd6df3a51d830f03d323bad926047aec82b069c158eeb35ad2f953aba",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/train.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/MossResetInitFactorial_L10_S100_T500_LR5e4_Seed101_GPU_20260902/source/train.py",
+      "byte_identical": false,
+      "intentionally_modified": true
+    },
+    "energy.py": {
+      "sha256": "a59890e5f61a6d6e6318b4f9fda576dfe2608cc97d36d0eb004d632ef76064ce",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/energy.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/MossResetInitFactorial_L10_S100_T500_LR5e4_Seed101_GPU_20260902/source/energy.py",
+      "byte_identical": true,
+      "intentionally_modified": false
+    },
+    "interactions.py": {
+      "sha256": "63c466615b3f118ee2c4c4777611ff9e24af6149ef5bef30489136e1fecc9021",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/interactions.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/MossResetInitFactorial_L10_S100_T500_LR5e4_Seed101_GPU_20260902/source/interactions.py",
+      "byte_identical": true,
+      "intentionally_modified": false
+    },
+    "logger.py": {
+      "sha256": "ab639ff7c3bc53da827c0ed553718be3624c6ee1f85f9698f5c8a10d11c47b3f",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/logger.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/MossResetInitFactorial_L10_S100_T500_LR5e4_Seed101_GPU_20260902/source/logger.py",
+      "byte_identical": true,
+      "intentionally_modified": false
+    },
+    "symmetries.py": {
+      "sha256": "15ae776423ae295eb4e1859729bc5cd164bbe77d2defe336cc0cf4cfb6618c04",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/symmetries.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/MossResetInitFactorial_L10_S100_T500_LR5e4_Seed101_GPU_20260902/source/symmetries.py",
+      "byte_identical": true,
+      "intentionally_modified": false
+    },
+    "utils.py": {
+      "sha256": "8183cac85a04ae5c2a98306b67d48386aa2899e978a5312c176def8101c7ea3e",
+      "original": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/utils.py",
+      "isolated_copy": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/MossResetInitFactorial_L10_S100_T500_LR5e4_Seed101_GPU_20260902/source/utils.py",
+      "byte_identical": true,
+      "intentionally_modified": false
+    },
+    "experiment/protocol.py": {
+      "sha256": "c1f81cf2304f1ab880699034082fe8415cf99198102dbefb3c8bf5527ee4f1e2",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/MossResetInitFactorial_L10_S100_T500_LR5e4_Seed101_GPU_20260902/protocol.py",
+      "intentionally_modified": true
+    },
+    "experiment/prepare_initialization.py": {
+      "sha256": "21100cdc182848edfb3bd2f23c70701cdb74f59ac529d8ca4aebe3192c6108bb",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/MossResetInitFactorial_L10_S100_T500_LR5e4_Seed101_GPU_20260902/prepare_initialization.py",
+      "intentionally_modified": true
+    },
+    "experiment/run_experiment.py": {
+      "sha256": "5ebf1db29447021847744f66e91f01dde6a84dfabe92d6ff9d00d663c58f92dc",
+      "path": "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/MossResetInitFactorial_L10_S100_T500_LR5e4_Seed101_GPU_20260902/run_experiment.py",
+      "intentionally_modified": true
+    }
+  },
+  "started_at": "2026-09-02T07:01:28.743081+08:00",
+  "command": [
+    "/path/to/local-home/\u684c\u9762/TKAN/Moss/Square/experiments/MossResetInitFactorial_L10_S100_T500_LR5e4_Seed101_GPU_20260902/run_experiment.py",
+    "--arm",
+    "reset_off_independent",
+    "--output",
+    "results/moss_reset_init_factorial_l10_seed101_gpu1_20260902/reset_off_independent",
+    "--initialization",
+    "initializations/moss_factorial_seed101.npz",
+    "--initialization-manifest",
+    "initializations/moss_factorial_seed101.json"
+  ],
+  "python_version": "3.12.3",
+  "tensorflow_version": "2.17.1",
+  "tf_use_legacy_keras": "1",
+  "source_repo_git_head": "5f5cffa5cb0ede524e72e8620afb6f6924abf109",
+  "raw_result_path": "results/moss_reset_init_factorial_l10_seed101_gpu1_20260902/reset_off_independent/raw/AFHeisenberg/Square_no_MS/periodic/moss_reset_init_factorial_reset_off_independent_seed101/nh70_scale1.0_rate0.0/N_100/No_Annealing_NoSymmetries/seed_101",
+  "nvidia_smi_before": [
+    "0, NVIDIA GeForce RTX 4090 D, 49140, 56, 0, 30",
+    "1, NVIDIA GeForce RTX 4090 D, 49140, 438, 0, 31"
+  ],
+  "cuda_visible_devices": "1",
+  "physical_gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "logical_gpus": [
+    "/device:GPU:0"
+  ],
+  "gpu_details": {
+    "compute_capability": [
+      8,
+      9
+    ],
+    "device_name": "NVIDIA GeForce RTX 4090 D"
+  },
+  "gpu_probe_device": "/job:localhost/replica:0/task:0/device:GPU:0",
+  "gpu_probe_sum": 1073741824.0,
+  "tensorflow_build_info": {
+    "cpu_compiler": "/usr/lib/llvm-17/bin/clang",
+    "cuda_compute_capabilities": [
+      "sm_60",
+      "sm_70",
+      "sm_80",
+      "sm_89",
+      "compute_90"
+    ],
+    "cuda_version": "12.3",
+    "cudnn_version": "8",
+    "is_cuda_build": true,
+    "is_rocm_build": false,
+    "is_tensorrt_build": true
+  }
+}

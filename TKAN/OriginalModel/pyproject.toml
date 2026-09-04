@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tkan-original-local"
+version = "0.4.3"
+description = "Provenance-locked snapshot of the authors' original TKAN model"
+readme = "README.md"
+requires-python = ">=3.9,<3.13"
+license = "CC-BY-NC-SA-4.0"
+license-files = ["LICENCE"]
+authors = [
+  {name = "Rémi Genet"},
+  {name = "Hugo Inzirillo"},
+]
+dependencies = [
+  "keras>=3.0.0,<4.0.0",
+  "keras-efficient-kan>=0.1.9,<0.2.0",
+]
+
+[project.urls]
+Paper = "https://arxiv.org/abs/2405.07344v4"
+Source = "https://github.com/remigenet/TKAN"
+
+[project.optional-dependencies]
+tensorflow = ["tensorflow[and-cuda]==2.21.0"]
+test = ["pytest==9.0.2"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["tkan*"]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]
+filterwarnings = [
+  "ignore:.*cuInit.*:UserWarning",
+]

@@ -1,0 +1,219 @@
+{
+  "experiment": "option05_forget_bias_half_probability_logit_scale_095_l10_h128_s100_t500_seed101_no_chunk_20260826",
+  "model": "option05_half_forget_bias_probability_logit_scale_095",
+  "source_model_modified": false,
+  "isolated_change": {
+    "location": "conditional probability logits only",
+    "equation": "logits_scaled = 0.95 * Dense_probability(hidden)",
+    "baseline_logit_scale": 1.0,
+    "variant_logit_scale": 0.95,
+    "softmax_temperature": 1.0526315789473684,
+    "trainable_parameters_added": 0,
+    "fixed_scale": true,
+    "probability_kernel_initial_scale": 0.12,
+    "forget_bias_initial_value": 0.5,
+    "frozen_checkpoint_calibration": {
+      "method": "checkpoint iteration 500; TensorFlow seed 20260825; 100 self-sampled configurations; 200 bonds; full 20000 connected configurations",
+      "parent": {
+        "logit_scale": 1.0,
+        "energy_per_site": -0.6478632092475891,
+        "diagonal_per_site": -0.1467999964952469,
+        "offdiagonal_real_per_site": -0.5010632872581482,
+        "opposite_bond_fraction": 0.6467999815940857,
+        "mean_ratio_magnitude_opposite": 0.777042031288147,
+        "rms_circular_error_to_pi_radians": 0.07672549039125443
+      },
+      "scaled": {
+        "logit_scale": 0.95,
+        "energy_per_site": -0.647337019443512,
+        "diagonal_per_site": -0.14079999923706055,
+        "offdiagonal_real_per_site": -0.5065370202064514,
+        "opposite_bond_fraction": 0.6407999992370605,
+        "mean_ratio_magnitude_opposite": 0.7928724884986877,
+        "rms_circular_error_to_pi_radians": 0.07704667001962662
+      },
+      "moss_ratio_reference": 0.7882153391838074
+    },
+    "evidence_boundary": "the frozen calibration proves that 0.95 raises connected-state ratio magnitude and restores off-diagonal energy at fixed weights; it does not prove a fresh VMC run will lower total energy because the self-sampled opposite-bond fraction and diagonal term changed",
+    "literature_boundary": "autoregressive-NQS work shows that broad outputs combined with softmax localize amplitudes, but does not prescribe fixed 0.95 temperature scaling for TKAN or this Hamiltonian",
+    "unchanged": [
+      "+0.5 forget-bias initialization",
+      "0.12 probability-head kernel initialization",
+      "all trainable variables and parameter count",
+      "all recurrent spatial and KAN equations",
+      "phase-head input and equation",
+      "autoregressive traversal and conditional softmax normalization",
+      "optimizer Hamiltonian and full-batch VMC estimator"
+    ]
+  },
+  "lattice_size": 10,
+  "num_spins": 100,
+  "num_bonds": 200,
+  "boundary_condition": "periodic",
+  "hamiltonian": "square_nearest_neighbour_af_heisenberg",
+  "j1": 1.0,
+  "j2": 0.0,
+  "units": 128,
+  "samples_per_step": 100,
+  "steps": 500,
+  "learning_rate": 0.0005,
+  "learning_rate_schedule": "constant",
+  "optimizer": "Adam",
+  "gradient_clip": [
+    -10.0,
+    10.0
+  ],
+  "seed": 101,
+  "local_energy_batching": "all_samples_all_bonds",
+  "connected_configurations_per_step": 20000,
+  "chunking": false,
+  "parameter_count": 60475,
+  "parent_parameter_count": 60475,
+  "moss_parameter_count": 60344,
+  "parameter_difference_vs_parent": 0,
+  "parameter_difference_vs_moss": 131,
+  "use_complex": true,
+  "apply_marshall_sign": false,
+  "h_symmetries_u1": false,
+  "l_symmetries_c4v": false,
+  "spin_parity": false,
+  "global_spin_flip_z2": false,
+  "evaluation_performed": false,
+  "primary_metric": "last_10_mean_energy_per_site",
+  "advance_gate": {
+    "beat_half_forget_bias_parent": -0.649488410949707,
+    "complete_stage1_beat_moss": -0.6533686981201171,
+    "direction": "lower_is_better"
+  },
+  "energy_row_semantics": "row k is sampled before optimizer update k; row 500 is after 499 updates",
+  "source_dependencies": {
+    "TKAN/TKAN_NQS/Option05_ProbabilityHeadInitFine_L10_H128_S100_T500_Seed101_NoChunk_20260826/init_models.py": {
+      "sha256": "49a53b97840a3e9de6979f0d8d3dee60e30b8941f3ab9df1bf11104deb10c420",
+      "role": "unchanged 0.12 probability-head source",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ProbabilityHeadInitFine_L10_H128_S100_T500_Seed101_NoChunk_20260826/protocol.py": {
+      "sha256": "f083c7cbc190d3bad48a185f11f5a1255316d7e2b5924aacf7cca5be89053d0a",
+      "role": "locked 0.12 protocol",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ForgetBiasInitHalf_L10_H128_S100_T500_Seed101_NoChunk_20260826/forget_bias_model.py": {
+      "sha256": "001c727c0dce711bc9710d4fd59c4676c7247ff289f15070293575d9ccc3d986",
+      "role": "unchanged half-forget-bias parent model",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ForgetBiasInitHalf_L10_H128_S100_T500_Seed101_NoChunk_20260826/protocol.py": {
+      "sha256": "5e790d2101a5a3b17db5c67192285476625f99d18dade11f3465c98fb98afa3a",
+      "role": "locked half-forget-bias protocol",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ForgetBiasInitHalf_L10_H128_S100_T500_Seed101_NoChunk_20260826/run_experiment.py": {
+      "sha256": "916561d3575b44b6122f4e64613d1a72828d35177205fc17c2c0a30bd60c0796",
+      "role": "locked half-forget-bias runner",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ForgetBiasInitHalf_L10_H128_S100_T500_Seed101_NoChunk_20260826/results/option05_forget_bias_init_half_l10_h128_s100_t500_seed101_no_chunk_20260826/training.csv": {
+      "sha256": "d97117eb2ef70872a43e439980862cb86831a04a75bb7e5163607af0bbdde473",
+      "role": "locked half-forget-bias trajectory",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ForgetBiasInitHalf_L10_H128_S100_T500_Seed101_NoChunk_20260826/results/option05_forget_bias_init_half_l10_h128_s100_t500_seed101_no_chunk_20260826/result.json": {
+      "sha256": "ddaec04c4b43e5782dbfb56a54f725ded7fd53c5dbee00477885dff531f9a29f",
+      "role": "locked half-forget-bias result",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_KANCellWriteResidual_L10_H128_S100_T500_Seed101_NoChunk_20260825/cell_write_model.py": {
+      "sha256": "f4304d6b06ef203ab1d1574ca27d31ba0dc16e3b8d4124d64ada5c285034ef20",
+      "role": "unchanged signed cell-write source",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_VerticalWrapSpinHidden_L10_H128_S100_T500_Seed101_NoChunk_20260826/vertical_wrap_hidden_model.py": {
+      "sha256": "8e7d68a9aedba679b171e99f2f941d6f02fc3fb617e61d55ca51d16342415879",
+      "role": "unchanged periodic hidden source",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/physics.py": {
+      "sha256": "9d0ec0574343009f7d5b2b611c3260cebdf102ea903fe7dcfb174fa9aa9c560c",
+      "role": "unchanged full-batch Heisenberg local energy",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_NoChunk_L10_H128_S100_T200_Seed101_20260822/train.py": {
+      "sha256": "8f132462fab4807f8d89840e9bcc0d6cc229d94492f6575ce7b96a549e9ad169",
+      "role": "unchanged full-batch VMC update",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ProbabilityHeadInitFine_L10_H128_S100_T500_Seed101_NoChunk_20260826/results/option05_probability_head_init_fine_l10_h128_s100_t500_seed101_no_chunk_20260826/twelve_hundredths_probability_head/result.json": {
+      "sha256": "cafdba15739d130ecf2d78519ca69343a1c3ccf5ae90b3018a203e15f17b3d07",
+      "role": "locked old-winner result",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/MossSquareBaseline_L10_H70_S100_T200_Seed101_NoChunk/results/l10_h70_s100_t500_seed101_bare_no_marshall_20260825/result.json": {
+      "sha256": "18e977b3a4523ed9437478acb09eb116384d5f23187039c8e6ae32b30a5f7db5",
+      "role": "locked bare Moss result",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Stage1_BareTKAN_Diagnosis_20260826/checkpoint_diagnostics.csv": {
+      "sha256": "3ad60481fcbee3c5355772944662cb8ee5025945453d737cd9c8321f08cdb592",
+      "role": "locked frozen calibration table",
+      "verification": "matched_predeclared_sha256"
+    },
+    "TKAN/TKAN_NQS/Option05_ForgetBiasHalf_ProbabilityLogitScale095_L10_H128_S100_T500_Seed101_NoChunk_20260826/probability_logit_scale_model.py": {
+      "sha256": "171cedb5e55b418b5f8a544ef2b591342fa812d4e2d90ff71cab9b7367b18c58",
+      "role": "executed fixed-logit-scale model",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/Option05_ForgetBiasHalf_ProbabilityLogitScale095_L10_H128_S100_T500_Seed101_NoChunk_20260826/protocol.py": {
+      "sha256": "947434680cbc01b81f2c212392444e8dcc726a6b59db34521a60d283aeae5de2",
+      "role": "executed locked protocol",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/Option05_ForgetBiasHalf_ProbabilityLogitScale095_L10_H128_S100_T500_Seed101_NoChunk_20260826/run_experiment.py": {
+      "sha256": "447cd9c5732374f77ab497e5c4392c1379f52d284b4d295159d0f7fc7a0056bf",
+      "role": "executed full-batch runner",
+      "verification": "recorded_at_launch"
+    },
+    "TKAN/TKAN_NQS/Option05_ForgetBiasHalf_ProbabilityLogitScale095_L10_H128_S100_T500_Seed101_NoChunk_20260826/LITERATURE_RATIONALE.md": {
+      "sha256": "c6a549236fa3599926c5ea8d15182e4f996abd519d39a095e73eca7eabc5f61b",
+      "role": "verified literature and calibration boundary",
+      "verification": "recorded_at_launch"
+    }
+  },
+  "started_at": "2026-08-26T03:54:04.243230+08:00",
+  "python_version": "3.12.3",
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.14.0",
+  "cuda_visible_devices": "0",
+  "visible_gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "print_every": 10,
+  "training_rows": 500,
+  "preflight_sample_shape": [
+    2,
+    100
+  ],
+  "first_energy_per_site": 0.49129398345947267,
+  "final_energy_per_site": -0.6348697280883789,
+  "best_energy_per_site": -0.6392292022705078,
+  "best_energy_step": 495,
+  "last_10_mean_energy_per_site": -0.6353198738098145,
+  "last_20_mean_energy_per_site": -0.6339454460144044,
+  "final_minus_first_energy_per_site": -1.1261637115478516,
+  "final_sampled_entropy_proxy_nats": 59.36935043334961,
+  "last_10_mean_sampled_entropy_proxy_nats": 59.1887565612793,
+  "training_seconds": 145.50408863043413,
+  "training_wall_seconds": 145.5193864298053,
+  "first_step_seconds": 5.206146265845746,
+  "post_trace_median_step_seconds": 0.27992393635213375,
+  "wall_seconds": 149.59060353320092,
+  "finished_at": "2026-08-26T03:56:33.833844+08:00",
+  "checkpoint": "results/option05_forget_bias_half_probability_logit_scale_095_l10_h128_s100_t500_seed101_no_chunk_20260826/checkpoint/model",
+  "probability_logit_scale": 0.95,
+  "softmax_temperature": 1.0526315789473684,
+  "trainable_variable_devices": [
+    "/job:localhost/replica:0/task:0/device:GPU:0"
+  ],
+  "beat_half_forget_bias_parent": false,
+  "beat_previous_winner": false,
+  "stage1_gate_beat_moss": false
+}

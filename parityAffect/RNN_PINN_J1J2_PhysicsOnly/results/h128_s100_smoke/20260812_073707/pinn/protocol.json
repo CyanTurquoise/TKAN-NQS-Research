@@ -1,0 +1,19 @@
+{
+  "model": "coupling_conditioned_periodic_rnn",
+  "hamiltonian": "square_j1_j2",
+  "j1": 1.0,
+  "couplings": [
+    0.0,
+    0.5
+  ],
+  "units": 128,
+  "samples": 100,
+  "energy_sample_chunk": 2,
+  "variance_weight": 0.01,
+  "gradient_weight": 0.001,
+  "dmrg_loss_enabled": false,
+  "apply_ms": false,
+  "h_symmetries": false,
+  "l_symmetries": false,
+  "seed": 991
+}
